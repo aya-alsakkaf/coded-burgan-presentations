@@ -1,0 +1,1259 @@
+[
+{
+"n": 1,
+"id": "cover2",
+"kind": "cover",
+"title": "Cover",
+"topic": "open",
+"kit": [
+"CODED × Burgan Bank",
+"Thursday 17 Dec",
+"08:00-14:00",
+"AI-Powered Presentations for Professionals",
+"Persuade, practice, showcase",
+"Shape the deck for its audience, test it with hard questions, open with a hook, close with an ask, and present it.",
+"CODED Academy Campus, Morning Legacy",
+"Kuwait"
+],
+"chrome": [
+"Day",
+"of",
+"We start shortly",
+"Press → to begin",
+"Kuwait",
+"×"
+]
+},
+{
+"n": 2,
+"id": "outcomes2",
+"kind": "outcomes",
+"title": "Outcomes",
+"topic": "open",
+"kit": [
+"Shape one deck for different audiences: the detail and the ask change.",
+"Use Claude as a skeptical CFO to test the deck before the room does.",
+"Open with a hook and close with one clear ask and a date.",
+"Give and use specific feedback, then present your finished deck."
+],
+"chrome": [
+"Outcomes for today",
+"By the end of Day",
+"you will be able to:"
+]
+},
+{
+"n": 3,
+"id": "road2",
+"kind": "road",
+"title": "Today's map",
+"topic": "open",
+"kit": [
+"One bank. One story both days.",
+"Both days use Liwan Bank, a fictional Kuwaiti retail bank: its branch report, its data and its memos. One break and one Dhuhr break each day.",
+"08:00-08:15",
+"Callback · The one-line ask",
+"Three questions on Day 1, then pairs",
+"08:15-09:00",
+"Block 1 · Know your audience",
+"The audience map and a skeptical CFO · Task 2.1",
+"09:00-09:50",
+"Block 2 · Openings, closes and delivery",
+"TED bingo, hooks and your voice · Task 2.2",
+"10:05-11:15",
+"Block 3 · Practice rounds and coaching",
+"Trios with feedback cards · Task 2.3",
+"11:15-11:45",
+"Block 4 · Cold brief speed round",
+"An unseen memo in 20 minutes · Task 2.4",
+"12:05-13:35",
+"Final showcase",
+"Everyone presents: 3 minutes, then 1 minute of feedback",
+"13:35-13:45",
+"Post-MAP test",
+"Scan the QR code",
+"13:45-13:50",
+"Final survey",
+"The second QR code",
+"13:50-14:00",
+"Close",
+"Awards and your 5-step AI deck workflow"
+],
+"chrome": [
+"The shape of Day"
+]
+},
+{
+"n": 4,
+"id": "c0rule",
+"kind": "rule",
+"title": "AI drafts. You check and decide.",
+"topic": "c0",
+"kit": [
+"Callback · Day 1",
+"AI drafts. You check and decide.",
+"Yesterday: four kinds of mistake found, a storyline of headline titles, deck v1. Three quick questions."
+],
+"chrome": []
+},
+{
+"n": 5,
+"id": "c0chk1",
+"kind": "check",
+"title": "Quick check",
+"topic": "c0",
+"kit": [
+"Turn the topic title “New Accounts” into a headline. Which is best?",
+"New Accounts: Q3 Figures",
+"Salmiya opened the fewest new accounts in Q3: 310",
+"New Accounts Overview and Analysis"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 6,
+"id": "c0chk2",
+"kind": "check",
+"title": "Quick check",
+"topic": "c0",
+"kit": [
+"In SCQA, what comes right after the Complication?",
+"The Answer",
+"The Question it raises",
+"The Situation"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 7,
+"id": "c0chk3",
+"kind": "check",
+"title": "Quick check",
+"topic": "c0",
+"kit": [
+"Customer names and account numbers are which color?",
+"Green",
+"Amber",
+"Red"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 8,
+"id": "c0ask",
+"kind": "timer",
+"title": "After my deck, the audience must ___.",
+"topic": "c0",
+"kit": [
+"Callback · the one-line ask",
+"After my deck, the audience must ___.",
+"Complete the sentence for your deck v1. Say it to your partner. They ask: by when?"
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 9,
+"id": "c1story",
+"kind": "story",
+"title": "Block 1 · Know your audience",
+"topic": "c1",
+"kit": [
+"Block 1 · Know your audience",
+"Tuesday, 09:00",
+"Bader presents the same deck to the board, then to his own team. The board asks about risk. The team asks who does what. The deck answered neither.",
+"One deck, two rooms.",
+"Shape a deck for its audience and test it with hard questions.",
+"01"
+],
+"chrome": [
+"The starting point",
+"By the end of this block:"
+]
+},
+{
+"n": 10,
+"id": "c1an",
+"kind": "rule",
+"title": "A tailor, not a shop rack.",
+"topic": "c1",
+"kit": [
+"Block 1 · the picture",
+"A tailor, not a shop rack.",
+"The same cloth, cut to fit each person. The same facts, cut to fit each room."
+],
+"chrome": []
+},
+{
+"n": 11,
+"id": "c1hasson",
+"kind": "rule",
+"title": "A clear story syncs brains.",
+"topic": "c1",
+"kit": [
+"Block 1 · clip · Uri Hasson",
+"A clear story syncs brains.",
+"When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not."
+],
+"chrome": []
+},
+{
+"n": 12,
+"id": "c1map",
+"kind": "cards",
+"title": "Four rooms, four questions.",
+"topic": "c1",
+"kit": [
+"Block 1 · the audience map",
+"Four rooms, four questions.",
+"The detail and the ask change. The message stays.",
+"Board",
+"Is it safe and worth it?",
+"Risk, return, one decision.",
+"3 slides",
+"Senior management",
+"What do you need from me?",
+"The answer, the cost, the date.",
+"5 slides",
+"Client",
+"What is in it for me?",
+"Benefit, price, next step.",
+"No internal data",
+"Team",
+"Who does what?",
+"Owners, dates, how.",
+"Detail is fine"
+],
+"chrome": []
+},
+{
+"n": 13,
+"id": "c1chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c1",
+"kit": [
+"Your audience is the Salmiya branch tellers. What do they need most from your deck?",
+"The full cost breakdown of the campaign",
+"What changes in their work, and what to do on Sunday",
+"The board's strategy slides"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 14,
+"id": "c1pp",
+"kind": "player",
+"title": "Demo 2.1 · playback",
+"topic": "c1",
+"kit": [
+"Demo 2.1",
+"Claude plays a skeptical CFO",
+"Claude",
+"Fix the weak slides. Prepare one-sentence answers.",
+"Role",
+"You are Khaled Al-Mutairi, the chief financial officer of Liwan Bank. You are skeptical and careful with money.",
+"Task",
+"Read the attached deck. Ask the 5 hardest questions you would ask before you approve it. Focus on numbers, risks and who owns the result.",
+"Audience",
+"The presenter, who will answer you in the meeting.",
+"Format",
+"A numbered list of 5 short questions. After each, name the slide it challenges. Do not answer the questions.",
+"#",
+"Question",
+"Slide",
+"1",
+"How do you know the deposits went to other banks, and not to other Liwan branches?",
+"4",
+"2",
+"Why KWD 45,000? What does each dinar buy?",
+"8",
+"3",
+"What happens if we win back only half of the KWD 2.5 million?",
+"7",
+"4",
+"Why 90 days? Why not wait until the new tellers start?",
+"9",
+"5",
+"Who owns the result, and how will we measure it each month?",
+"9",
+"Numbers: where they come from.",
+"Money: what each dinar buys, and the downside.",
+"Owner: who answers for the result.",
+"liwan-deck-v1-sample.pptx"
+],
+"chrome": [
+"Prompt playback",
+"Example",
+"typical result",
+"the perfect run",
+"fictional data",
+"Press",
+"to build the prompt, one part at a time",
+"file attached",
+"files attached",
+"Message",
+"The formula",
+"Send",
+"Result",
+"Decision",
+"Back",
+"Replay",
+"Next",
+"next step",
+"back",
+"replay",
+"Space",
+"Enter",
+"R",
+"Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.",
+"Word",
+"Excel",
+"PowerPoint",
+"PDF",
+"Email",
+"Text",
+"file",
+"W",
+"X",
+"P",
+"CSV",
+"T",
+"F"
+]
+},
+{
+"n": 15,
+"id": "c1task",
+"kind": "task",
+"title": "Your turn 2.1",
+"topic": "c1",
+"kit": [
+"Task 2.1",
+"in pairs",
+"Claude + a partner",
+"If you cannot answer in two sentences, fix the slide.",
+"Ask Claude to play Dana, the head of Compliance, and answer her 3 questions.",
+"liwan-deck-v1-sample.pptx",
+"Run the CFO prompt on your deck v1.",
+"Your partner plays the CFO and asks the 5 questions, one at a time. Answer in one or two sentences.",
+"Swap roles after 8 minutes.",
+"Fix the 3 weakest slides.",
+"CFO prompt",
+"You are Khaled Al-Mutairi, the chief financial officer of Liwan Bank. You are skeptical and careful with money. Read the attached deck. Ask the 5 hardest questions you would ask before you approve it. Focus on numbers, risks and who owns the result. The presenter, who will answer you in the meeting. A numbered list of 5 short questions. After each, name the slide it challenges. Do not answer the questions.",
+"Tool slow, or a free account at its limit? Continue from the backup.",
+"Your turn: hot seat: answer the CFO.",
+"Block 1 · Know your audience"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"B4",
+"Show"
+]
+},
+{
+"n": 16,
+"id": "c1chk2",
+"kind": "check",
+"title": "Quick check",
+"topic": "c1",
+"kit": [
+"Claude asks: “Why KWD 45,000?” You cannot answer in two sentences. What now?",
+"Remove the cost from the deck",
+"Fix the cost slide so it shows what the money buys",
+"Talk more about the campaign idea"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 17,
+"id": "c1deb",
+"kind": "list",
+"title": "What the hot seat taught you.",
+"topic": "c1",
+"kit": [
+"Block 1 · debrief",
+"What the hot seat taught you.",
+"Test the deck before the room tests you.",
+"Short answers win. One or two sentences.",
+"A long answer means a slide is missing something.",
+"Name the owner of the result on a slide.",
+"Numbers answer money questions faster than words."
+],
+"chrome": []
+},
+{
+"n": 18,
+"id": "c2story",
+"kind": "story",
+"title": "Block 2 · Openings, closes and delivery",
+"topic": "c2",
+"kit": [
+"Block 2 · Openings, closes and delivery",
+"Tuesday, 10:05",
+"A second meeting starts. The presenter says: “Good morning, today I will present our Q3 results.” Three people open their email.",
+"The first 20 seconds decide if they listen.",
+"Open with a hook and close with one clear ask.",
+"02"
+],
+"chrome": [
+"The starting point",
+"By the end of this block:"
+]
+},
+{
+"n": 19,
+"id": "c2bingo",
+"kind": "widget",
+"title": "Demo 2.2",
+"topic": "c2",
+"kit": [
+"Block 2 · TED bingo",
+"Spot the techniques. Tap the squares.",
+"Delivery without a message is a show.",
+"Two TED clips",
+"A clear one-line message A pause before a key point A number that surprises A question to the room A short story Eye contact, not the slides Slides with one idea A clear ask at the end Jargon with no meaning"
+],
+"chrome": []
+},
+{
+"n": 20,
+"id": "c2t1",
+"kind": "term",
+"title": "Make it stick.",
+"topic": "c2",
+"kit": [
+"Block 2 · the idea",
+"Make it stick.",
+"Made to Stick",
+"Chip and Dan Heath: ideas stick when they are simple, unexpected, concrete, credible, emotional and told as stories.",
+"“Deposits declined in one branch.”…",
+"…“Salmiya lost KWD 4.0 million in one quarter.”",
+"Concrete and unexpected beats general."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 21,
+"id": "c2t2",
+"kind": "term",
+"title": "Start strong. End strong.",
+"topic": "c2",
+"kit": [
+"Block 2 · the idea",
+"Start strong. End strong.",
+"Primacy and recency",
+"People remember the first and the last things best. The middle fades.",
+"Agenda first, a summary last…",
+"…a hook first, the ask and a date last.",
+"Spend your effort on the start and the end."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 22,
+"id": "c2chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c2",
+"kit": [
+"Which opening fits a wide room of branch staff?",
+"A table of Q3 deposits by branch",
+"A short story about one customer they can picture",
+"The agenda for the next 20 minutes"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 23,
+"id": "c2pp",
+"kind": "player",
+"title": "Demo 2.2 · playback",
+"topic": "c2",
+"kit": [
+"Demo 2.2",
+"Three hooks from Claude",
+"Claude",
+"Pick one. Rewrite it in your words. Check the facts.",
+"Role",
+"You are a speech coach for senior bankers.",
+"Task",
+"Write 3 different opening lines for a 3-minute talk with this main message: Salmiya deposits fell 12% after the refit while every other branch grew. Use only facts from the attached storyline.",
+"Audience",
+"Senior managers who have heard many branch reviews this week.",
+"Format",
+"Three options, under 20 words each: one starts with a number, one with a question, one with a short customer story. No customer names. No greetings.",
+"Type",
+"Hook",
+"A number",
+"“Salmiya lost KWD 4.0 million in deposits in one quarter.”",
+"A question",
+"“What would you do if one of your largest branches lost one dinar in eight in one quarter?”",
+"A customer story",
+"“For six weeks this summer, our Salmiya customers were sent to Sharq. Some moved their salary to another bank.”",
+"A number for a finance room.",
+"A question to make them think.",
+"A story to make them care."
+],
+"chrome": [
+"Prompt playback",
+"Example",
+"typical result",
+"the perfect run",
+"fictional data",
+"Press",
+"to build the prompt, one part at a time",
+"file attached",
+"files attached",
+"Message",
+"The formula",
+"Send",
+"Result",
+"Decision",
+"Back",
+"Replay",
+"Next",
+"next step",
+"back",
+"replay",
+"Space",
+"Enter",
+"R",
+"Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.",
+"Word",
+"Excel",
+"PowerPoint",
+"PDF",
+"Email",
+"Text",
+"file",
+"W",
+"X",
+"P",
+"CSV",
+"T",
+"F"
+]
+},
+{
+"n": 24,
+"id": "c2hooks",
+"kind": "table",
+"title": "A number, a question, a story.",
+"topic": "c2",
+"kit": [
+"Block 2 · three kinds of hook",
+"A number, a question, a story.",
+"Pick the one you can say with conviction.",
+"Kind",
+"Example",
+"A number",
+"“Salmiya lost KWD 4.0 million in deposits in one quarter.”",
+"A question",
+"“What would you do if one of your largest branches lost one dinar in eight in one quarter?”",
+"A customer story",
+"“For six weeks this summer, our Salmiya customers were sent to Sharq. Some moved their salary to another bank.”"
+],
+"chrome": []
+},
+{
+"n": 25,
+"id": "c2task",
+"kind": "task",
+"title": "Your turn 2.2",
+"topic": "c2",
+"kit": [
+"Task 2.2",
+"on your own",
+"Claude",
+"Your close should answer: what do you want, how much, by when?",
+"Write the first 20 words you will say. Then cut them to 12.",
+"Run the hook prompt with your own main message.",
+"Rewrite your first slide: one hook, one line, no agenda.",
+"Rewrite your last slide: one action, an amount if any, and a date.",
+"Say both aloud to your neighbor.",
+"Hook prompt",
+"You are a speech coach for senior bankers. Write 3 different opening lines for a 3-minute talk with this main message: Salmiya deposits fell 12% after the refit while every other branch grew. Use only facts from the attached storyline. Senior managers who have heard many branch reviews this week. Three options, under 20 words each: one starts with a number, one with a question, one with a short customer story. No customer names. No greetings.",
+"Closing ask",
+"Here is my main message and what I need from the audience: [paste]. Write 3 versions of a closing slide: one sentence that states the action, the amount and the date. No “Thank you” and no “Questions?”.",
+"Tool slow, or a free account at its limit? Continue from the backup.",
+"Your turn: rewrite your opening and your close.",
+"Block 2 · Openings, closes and delivery"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"B4",
+"Show"
+]
+},
+{
+"n": 26,
+"id": "c2close",
+"kind": "rule",
+"title": "End with an action and a date.",
+"topic": "c2",
+"kit": [
+"Block 2 · the close",
+"End with an action and a date.",
+"Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027."
+],
+"chrome": []
+},
+{
+"n": 27,
+"id": "c2voice",
+"kind": "cards",
+"title": "Three tools you always carry.",
+"topic": "c2",
+"kit": [
+"Block 2 · your voice",
+"Three tools you always carry.",
+"Your voice is part of the slide.",
+"Pace",
+"Slow down",
+"Nerves make you fast. Slow is confident.",
+"Julian Treasure",
+"Pause",
+"Stop before the number",
+"Silence makes the next line land.",
+"Two seconds",
+"Pitch",
+"Go down at the end",
+"A falling end sounds sure. A rising end sounds like a question.",
+"Say your ask"
+],
+"chrome": []
+},
+{
+"n": 28,
+"id": "c2drill",
+"kind": "timer",
+"title": "Say your opening three ways.",
+"topic": "c2",
+"kit": [
+"Block 2 · voice drill",
+"Say your opening three ways.",
+"Fast. Then slow. Then slow with a pause before the key number. Your partner says which one they believe."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 29,
+"id": "c3rule",
+"kind": "rule",
+"title": "Feedback is a gift with a structure.",
+"topic": "c3",
+"kit": [
+"Block 3 · Practice rounds",
+"Feedback is a gift with a structure.",
+"“Nice deck” helps nobody. Ask what worked, what to change, and where they got lost."
+],
+"chrome": []
+},
+{
+"n": 30,
+"id": "c3card",
+"kind": "table",
+"title": "Four things to listen for.",
+"topic": "c3",
+"kit": [
+"Block 3 · the feedback card",
+"Four things to listen for.",
+"One thing that worked. One thing to change.",
+"Area",
+"Ask yourself",
+"Message",
+"Can I say the main message in one line?",
+"Story",
+"Did I know where we were going? Where did I get lost?",
+"Visuals",
+"Could I read each slide in a few seconds?",
+"Delivery",
+"Pace, pauses, eye contact. Was the ask clear?"
+],
+"chrome": []
+},
+{
+"n": 31,
+"id": "c3trio",
+"kind": "table",
+"title": "Three rounds. Everyone presents.",
+"topic": "c3",
+"kit": [
+"Block 3 · how the trios run",
+"Three rounds. Everyone presents.",
+"Feedback first on what worked.",
+"Round",
+"Presenter",
+"Feedback",
+"1",
+"Person A, 4 minutes",
+"B and C fill the card, 4 minutes",
+"2",
+"Person B, 4 minutes",
+"A and C",
+"3",
+"Person C, 4 minutes",
+"A and B"
+],
+"chrome": []
+},
+{
+"n": 32,
+"id": "c3chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c3",
+"kit": [
+"Your peer's slides have too much text. Which feedback helps most?",
+"“Too much text.”",
+"“Slide 3 has 60 words. Can the title carry the point, with the rest in your notes?”",
+"“It is fine, everyone does it.”"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 33,
+"id": "c3task",
+"kind": "task",
+"title": "Your turn 2.3",
+"topic": "c3",
+"kit": [
+"Task 2.3",
+"trios",
+"Your deck and the feedback card",
+"Ask: what one message do you remember, and where did you get lost?",
+"Rehearse your opening without looking at the slides.",
+"presentation-feedback-card.docx",
+"Print or open presentation-feedback-card.docx. Form a trio.",
+"Each person presents for 4 minutes. The other two fill the card.",
+"4 minutes of feedback: one thing that worked, one thing to change, where you got lost.",
+"Rotate until all three have presented. Then revise for 20 minutes.",
+"Two filled feedback cards received, and a revised deck.",
+"Your turn: practice trios with feedback cards.",
+"Block 3 · Practice rounds and coaching"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"You hand in",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"B4",
+"Show"
+]
+},
+{
+"n": 34,
+"id": "c3rev",
+"kind": "timer",
+"title": "Use the cards. Fix the deck.",
+"topic": "c3",
+"kit": [
+"Block 3 · revise",
+"Use the cards. Fix the deck.",
+"Change at least one slide and your opening line. Aya coaches one trio at a time."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 35,
+"id": "c3rerun",
+"kind": "timer",
+"title": "Two volunteers. Opening again.",
+"topic": "c3",
+"kit": [
+"Block 3 · re-runs",
+"Two volunteers. Opening again.",
+"Two people run their opening again, in front of the room. What changed?"
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 36,
+"id": "c3deb",
+"kind": "list",
+"title": "What changed after feedback.",
+"topic": "c3",
+"kit": [
+"Block 3 · debrief",
+"What changed after feedback.",
+"Rehearse with real people before the real room.",
+"Openings got shorter and sharper.",
+"Slides lost words.",
+"Asks got a date.",
+"Voices slowed down."
+],
+"chrome": []
+},
+{
+"n": 37,
+"id": "c4story",
+"kind": "story",
+"title": "Block 4 · Cold brief",
+"topic": "c4",
+"kit": [
+"Block 4 · Cold brief",
+"Tuesday, 11:15",
+"A memo lands on your desk: Liwan Pay, a digital wallet. The Executive Committee meets in 20 minutes. Nobody has seen the memo.",
+"New material. Same method.",
+"Use the workflow on material you have never seen.",
+"04"
+],
+"chrome": [
+"The starting point",
+"By the end of this block:"
+]
+},
+{
+"n": 38,
+"id": "c4chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "c4",
+"kit": [
+"You get an unseen memo and 20 minutes. What do you find first?",
+"The nicest picture for slide 1",
+"The decision the memo asks for",
+"Every number, to put on the slides"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 39,
+"id": "c4task",
+"kind": "task",
+"title": "Your turn 2.4",
+"topic": "c4",
+"kit": [
+"Task 2.4",
+"teams of 4",
+"A tool you did not use for your deck",
+"Find the decision in the memo first. Build backwards from it.",
+"Add one native chart from the memo's numbers.",
+"liwan-wallet-launch-memo.docx",
+"Open liwan-wallet-launch-memo.docx. Read it fresh, as if it arrived on your desk today.",
+"Use a different tool from your own deck.",
+"Build a 5-slide deck: storyline first, then slides.",
+"Two teams pitch in 2 minutes.",
+"Storyline first",
+"Read the attached memo about Liwan Pay. Write a 5-slide storyline for the Executive Committee: each title a full sentence with one finding, answer first, last slide the decision. Use only facts from the memo.",
+"Tool slow, or a free account at its limit? Continue from the backup.",
+"Your turn: cold brief: a new memo, 20 minutes.",
+"Block 4 · Cold brief speed round"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"prompt sheet",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"B4",
+"Show"
+]
+},
+{
+"n": 40,
+"id": "c4pitch",
+"kind": "timer",
+"title": "Two teams. Two minutes each.",
+"topic": "c4",
+"kit": [
+"Block 4 · pitches",
+"Two teams. Two minutes each.",
+"Pitch your five slides. The room asks one hard question."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 41,
+"id": "c4deb",
+"kind": "list",
+"title": "The method travels.",
+"topic": "c4",
+"kit": [
+"Block 4 · debrief",
+"The method travels.",
+"Storyline, then slides, then check.",
+"Find the decision in the memo first.",
+"Storyline before slides, even in 20 minutes.",
+"Check that no number is invented.",
+"A new tool is fine when the method is yours."
+],
+"chrome": []
+},
+{
+"n": 42,
+"id": "c5rule",
+"kind": "rule",
+"title": "Your deck. Your room.",
+"topic": "c5",
+"kit": [
+"Final showcase · 12:05",
+"Your deck. Your room.",
+"Three minutes each. Open with your hook. Close with your ask and a date."
+],
+"chrome": []
+},
+{
+"n": 43,
+"id": "c5rules",
+"kind": "table",
+"title": "Twenty talks. Ninety minutes.",
+"topic": "c5",
+"kit": [
+"Final showcase · how it runs",
+"Twenty talks. Ninety minutes.",
+"Stop at 3:00. Respect the next speaker.",
+"Step",
+"Time",
+"Talk",
+"3 minutes, the timekeeper shows a card at 1 and 0",
+"Feedback",
+"1 minute: one thing that worked, one question",
+"Next presenter",
+"Ready at the side",
+"Votes",
+"Dots at the end, three categories"
+],
+"chrome": []
+},
+{
+"n": 44,
+"id": "c5ready",
+"kind": "list",
+"title": "Four checks in your seat.",
+"topic": "c5",
+"kit": [
+"Final showcase · before you stand up",
+"Four checks in your seat.",
+"Then stand up and make them act.",
+"Your hook: the first line, without notes.",
+"Your ask: the action, the amount, the date.",
+"Your slides: open and on slide 1.",
+"Your breath: slow down for the first sentence."
+],
+"chrome": []
+},
+{
+"n": 45,
+"id": "c5talk",
+"kind": "timer",
+"title": "Three minutes. Make them act.",
+"topic": "c5",
+"kit": [
+"Final showcase · the talk timer",
+"Three minutes. Make them act.",
+"Press R to reset the timer for each presenter."
+],
+"chrome": [
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 46,
+"id": "c5vote",
+"kind": "cards",
+"title": "Three awards. Your dots decide.",
+"topic": "c5",
+"kit": [
+"Final showcase · the peer vote",
+"Three awards. Your dots decide.",
+"Vote for the talk, not the friend.",
+"Clearest story",
+"The titles told the story",
+"You could retell it from memory.",
+"One dot",
+"Best visual",
+"One chart, one message",
+"You saw the point in seconds.",
+"One dot",
+"Strongest close",
+"The ask was clear",
+"You knew what to do, and by when.",
+"One dot"
+],
+"chrome": []
+},
+{
+"n": 47,
+"id": "c6map",
+"kind": "map",
+"title": "MAP test · after",
+"topic": "c6",
+"kit": [
+"Post-MAP test",
+"Final satisfaction survey",
+"Day 2 · Thu 17 Dec · 13:35",
+"Day 2 · Thu 17 Dec · 13:45",
+"14 questions, the same as on Day 1. Not graded. Phone only: no notes, no search, no AI. Then scan the second code for the final survey.",
+"after"
+],
+"chrome": [
+"MAP test",
+"Scan the QR code.",
+"minutes",
+"Scan with your phone",
+"Time",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time"
+]
+},
+{
+"n": 48,
+"id": "c6flow",
+"kind": "list",
+"title": "My AI deck workflow in 5 steps.",
+"topic": "c6",
+"kit": [
+"Close · your workflow",
+"My AI deck workflow in 5 steps.",
+"AI drafts the deck. You own the message.",
+"Message: Write the ask and the main message in one line.",
+"Storyline: Build 6 to 10 headline titles with Claude. Edit them yourself.",
+"Draft: Build the slides in the tool for the job.",
+"Check: Check every number and claim against the source.",
+"Rehearse: Test with hard questions and a partner, then present."
+],
+"chrome": []
+},
+{
+"n": 49,
+"id": "c6awards",
+"kind": "rule",
+"title": "Clearest story, best visual, strongest close.",
+"topic": "c6",
+"kit": [
+"Close · the awards",
+"Clearest story, best visual, strongest close.",
+"Three winners from your votes. Every person in this room presented."
+],
+"chrome": []
+},
+{
+"n": 50,
+"id": "c6take",
+"kind": "cards",
+"title": "Three pages to keep.",
+"topic": "c6",
+"kit": [
+"Close · what you take home",
+"Three pages to keep.",
+"All three are on the workshop site.",
+"Cheat sheet",
+"The workflow and the rules",
+"Five steps, seven rules, five prompts, three tools.",
+"Print it",
+"Safe-use card",
+"Green, amber, red",
+"What may go into which tool.",
+"Keep it near your screen",
+"Take-home guide",
+"First week, first month",
+"And the books and TED talks.",
+"Start this week"
+],
+"chrome": []
+},
+{
+"n": 51,
+"id": "w2",
+"kind": "wrap",
+"title": "Wrap-up",
+"topic": "close",
+"kit": [
+"From a deck to a decision.",
+"This closes the Digital and Data Enablement Academy. Thank you.",
+"Built",
+"Your finished deck",
+"Tested by a CFO, a trio and a room.",
+"Practiced",
+"Hook and ask",
+"A strong start and a clear end.",
+"The habit",
+"You own the message",
+"AI drafts, you decide."
+],
+"chrome": [
+"Today",
+"wrap-up",
+"Next"
+]
+},
+{
+"n": 52,
+"id": "close2",
+"kind": "close",
+"title": "Close",
+"topic": "close",
+"kit": [
+"AI drafts the deck. You own the message.",
+"Thank you, and congratulations on finishing the Academy."
+],
+"chrome": [
+"Day",
+"close",
+"×"
+]
+}
+]

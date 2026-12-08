@@ -1,0 +1,907 @@
+{
+ "name": "CODED × Burgan AI-Powered Presentations for Professionals: MAP Test PRE (Day 1)",
+ "description": "Burgan WS6, the closing workshop of the Digital and Data Enablement Academy. Cohort BURWS6-Dec/Dec-26. MAP Skills Test for CODED × Burgan Bank \"AI-Powered Presentations for Professionals\", 2 days, Wed 16 and Thu 17 December 2026, 08:00-14:00. Day 1: From raw material to a first draft · Day 2: Persuade, practice, showcase. PRE sitting: Day 1 · Wed 16 Dec · 08:10. The POST sitting (Day 2 · Thu 17 Dec · 13:35) has the identical questions. Part 1: 7 confidence self-ratings (never scored). Part 2: 14 knowledge questions (Day 1: 8, Day 2: 6). About 10 minutes. Not graded. Answer key: 1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c.",
+ "audience": "teacher_student",
+ "isAnonymous": false,
+ "folderId": "fb77a307-9960-4e5e-a8d4-9822d1787afd",
+ "sections": [
+  {
+   "id": "s_1",
+   "title": {
+    "en": "Before you start",
+    "ar": "قبل أن تبدأ"
+   },
+   "description": {
+    "en": "Please read this, then give us your name, work email and department so that we can match your two sittings.",
+    "ar": "يُرجى قراءة ما يلي، ثم تزويدنا باسمك وبريدك الإلكتروني للعمل والإدارة التي تعمل بها لكي نطابق بين محاولتيك."
+   },
+   "order": 0
+  },
+  {
+   "id": "s_2",
+   "title": {
+    "en": "Part 1: Confidence",
+    "ar": "الجزء 1: الثقة"
+   },
+   "description": {
+    "en": "Rate each statement 1 to 5. 1 = No idea / never done it. 3 = Could attempt with help. 5 = Could do it confidently on my own. There are no right answers here.",
+    "ar": "قيّم كل عبارة من 1 إلى 5. 1 = لا أعرف / لم أفعله من قبل. 3 = أستطيع المحاولة بمساعدة. 5 = أستطيع فعله بثقة وحدي. لا توجد إجابات صحيحة هنا."
+   },
+   "order": 1
+  },
+  {
+   "id": "s_3",
+   "title": {
+    "en": "Part 2: Day 1, From raw material to a first draft",
+    "ar": "الجزء 2: اليوم 1، من المادة الخام إلى المسودة الأولى"
+   },
+   "description": {
+    "en": "Eight questions. Choose the one best answer.",
+    "ar": "ثمانية أسئلة. اختر أفضل إجابة واحدة."
+   },
+   "order": 2
+  },
+  {
+   "id": "s_4",
+   "title": {
+    "en": "Part 2: Day 2, Persuade, practice, showcase",
+    "ar": "الجزء 2: اليوم 2، الإقناع والتدريب والعرض النهائي"
+   },
+   "description": {
+    "en": "Six questions. Choose the one best answer.",
+    "ar": "ستة أسئلة. اختر أفضل إجابة واحدة."
+   },
+   "order": 3
+  }
+ ],
+ "questions": [
+  {
+   "id": "q_intro",
+   "type": "statement",
+   "label": {
+    "en": "This short test has 14 knowledge questions and takes about 10 minutes. Work alone, and do not use an AI tool or search. If you are not sure, choose the answer you think is most likely; there is no penalty for a wrong answer. You take this same test at the start of Day 1 and at the end of Day 2.",
+    "ar": "يتضمن هذا الاختبار القصير 14 سؤالاً معرفياً ويستغرق نحو 10 دقائق. اعمل بمفردك، ولا تستخدم أي أداة ذكاء اصطناعي أو محرك بحث. إذا لم تكن متأكداً، فاختر الإجابة التي تراها الأرجح؛ لا توجد عقوبة على الإجابة الخاطئة. ستؤدي هذا الاختبار نفسه في بداية اليوم 1 وفي نهاية اليوم 2."
+   },
+   "required": false,
+   "sectionId": "s_1",
+   "order": 1
+  },
+  {
+   "id": "q_name",
+   "type": "text",
+   "label": {
+    "en": "Your full name",
+    "ar": "اسمك الكامل"
+   },
+   "required": true,
+   "sectionId": "s_1",
+   "order": 2
+  },
+  {
+   "id": "q_email",
+   "type": "email",
+   "label": {
+    "en": "Your work email. We use it only to match your two sittings.",
+    "ar": "بريدك الإلكتروني للعمل. نستخدمه فقط لمطابقة محاولتيك."
+   },
+   "required": true,
+   "sectionId": "s_1",
+   "order": 3
+  },
+  {
+   "id": "q_dept",
+   "type": "text",
+   "label": {
+    "en": "Your department",
+    "ar": "الإدارة التي تعمل بها"
+   },
+   "required": true,
+   "sectionId": "s_1",
+   "order": 4
+  },
+  {
+   "id": "q_r1",
+   "type": "scale",
+   "label": {
+    "en": "I can turn a raw report into a storyline of headline titles before I open any slide tool.",
+    "ar": "أستطيع تحويل تقرير خام إلى تسلسل قصصي من العناوين الرئيسية قبل أن أفتح أي أداة شرائح."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 5
+  },
+  {
+   "id": "q_r2",
+   "type": "scale",
+   "label": {
+    "en": "I can choose between PowerPoint with Copilot, Claude and Gamma for a task, and explain why.",
+    "ar": "أستطيع الاختيار بين PowerPoint مع Copilot وClaude وGamma لمهمة ما، وشرح سبب اختياري."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 6
+  },
+  {
+   "id": "q_r3",
+   "type": "scale",
+   "label": {
+    "en": "I can build a clear, on-brand deck with AI and check every number and claim against the source.",
+    "ar": "أستطيع إعداد عرض واضح ومتوافق مع هوية الجهة باستخدام الذكاء الاصطناعي، والتحقق من كل رقم ومعلومة مقابل المصدر."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 7
+  },
+  {
+   "id": "q_r4",
+   "type": "scale",
+   "label": {
+    "en": "I can apply research-based slide rules: one message per slide, headline titles, less text, one chart with one message.",
+    "ar": "أستطيع تطبيق قواعد الشرائح المبنية على الأبحاث: رسالة واحدة لكل شريحة، وعناوين رئيسية، ونص أقل، ورسم بياني واحد برسالة واحدة."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 8
+  },
+  {
+   "id": "q_r5",
+   "type": "scale",
+   "label": {
+    "en": "I can shape a deck for a specific audience and use AI to test it with hard questions.",
+    "ar": "أستطيع تكييف العرض لجمهور محدد، واستخدام الذكاء الاصطناعي لاختباره بأسئلة صعبة."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 9
+  },
+  {
+   "id": "q_r6",
+   "type": "scale",
+   "label": {
+    "en": "I can open with a hook, close with a clear ask, and deliver with confidence.",
+    "ar": "أستطيع أن أبدأ بافتتاحية جاذبة، وأختم بطلب واضح، وأقدّم العرض بثقة."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 10
+  },
+  {
+   "id": "q_r7",
+   "type": "scale",
+   "label": {
+    "en": "I know what bank data may go into which AI tool, and I remove sensitive data first.",
+    "ar": "أعرف ما بيانات البنك التي يجوز إدخالها في كل أداة ذكاء اصطناعي، وأزيل البيانات الحساسة أولاً."
+   },
+   "required": true,
+   "sectionId": "s_2",
+   "scaleConfig": {
+    "min": 1,
+    "max": 5,
+    "minLabel": {
+     "en": "1: No idea / never done it",
+     "ar": "1: لا أعرف / لم أفعله من قبل"
+    },
+    "maxLabel": {
+     "en": "5: Confidently on my own",
+     "ar": "5: بثقة وحدي"
+    }
+   },
+   "order": 11
+  },
+  {
+   "id": "q_1",
+   "type": "select",
+   "label": {
+    "en": "1. A colleague asks AI to turn the card unit's annual review into slides. The deck looks finished. What should they do before sending it?",
+    "ar": "1. طلب زميل من الذكاء الاصطناعي تحويل المراجعة السنوية لوحدة البطاقات إلى شرائح، ويبدو العرض جاهزاً. ماذا يجب أن يفعل قبل إرساله؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Trace each figure and claim back to the annual review",
+      "ar": "أن يتتبّع كل رقم ومعلومة حتى مصدرها في المراجعة السنوية"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Ask the AI to make the design look more premium",
+      "ar": "أن يطلب من الذكاء الاصطناعي جعل التصميم أكثر فخامة"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Add a note that the slides were made with AI help",
+      "ar": "أن يضيف ملاحظة بأن الشرائح أُعدّت بمساعدة الذكاء الاصطناعي"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Send it to a peer and ask if it looks professional",
+      "ar": "أن يرسله لزميل ويسأله إن كان يبدو احترافياً"
+     }
+    }
+   ],
+   "order": 12
+  },
+  {
+   "id": "q_2",
+   "type": "select",
+   "label": {
+    "en": "2. A loan application file has civil IDs, incomes and phone numbers. You want an AI tool to summarize the common reasons for rejection. What is the safe first step?",
+    "ar": "2. يحتوي ملف طلبات قروض على أرقام مدنية ودخول وأرقام هواتف، وتريد من أداة ذكاء اصطناعي تلخيص الأسباب الشائعة للرفض. ما الخطوة الأولى الآمنة؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Upload it to a free AI account, then delete the chat afterward",
+      "ar": "أرفعه إلى حساب ذكاء اصطناعي مجاني، ثم أحذف المحادثة بعد ذلك"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "State in the prompt that the file is confidential",
+      "ar": "أذكر في الطلب أن الملف سري"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Remove personal details, then use only a bank-approved tool",
+      "ar": "أزيل البيانات الشخصية، ثم أستخدم أداة معتمدة من البنك فقط"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Copy only the first page so less data is exposed",
+      "ar": "أنسخ الصفحة الأولى فقط حتى تقل البيانات المكشوفة"
+     }
+    }
+   ],
+   "order": 13
+  },
+  {
+   "id": "q_3",
+   "type": "select",
+   "label": {
+    "en": "3. A slide about card spending is titled “Card Spending Trends”. Which rewrite follows the assertion-evidence approach?",
+    "ar": "3. عنوان شريحة عن إنفاق البطاقات هو «اتجاهات إنفاق البطاقات». أيّ صياغة جديدة تتبع أسلوب الفكرة والدليل (assertion-evidence)؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Card Spending Trends and Analysis, January to June 2026",
+      "ar": "اتجاهات إنفاق البطاقات وتحليلها، من يناير إلى يونيو 2026"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Overview of Card Spending by Category",
+      "ar": "نظرة عامة على إنفاق البطاقات حسب الفئة"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Card Spending: Key Figures",
+      "ar": "إنفاق البطاقات: الأرقام الرئيسية"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Travel spending on cards rose after the summer offer",
+      "ar": "ارتفع إنفاق البطاقات على السفر بعد عرض الصيف"
+     }
+    }
+   ],
+   "order": 14
+  },
+  {
+   "id": "q_4",
+   "type": "select",
+   "label": {
+    "en": "4. A trainer shows a slide with a full paragraph and reads it out word for word. What does research on multimedia learning predict?",
+    "ar": "4. يعرض مدرّب شريحة فيها فقرة كاملة ويقرؤها كلمة بكلمة. بماذا تتنبأ أبحاث التعلّم متعدد الوسائط؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Learning improves, since the message arrives in two forms",
+      "ar": "يتحسن التعلّم، لأن الرسالة تصل بشكلين"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "People remember less than with a picture and speech",
+      "ar": "يتذكر الناس أقل مما لو عُرضت صورة مع الشرح الشفهي"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Nothing changes, since the words are the same",
+      "ar": "لا يتغير شيء، لأن الكلمات هي نفسها"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Learning improves for people who sit far from the screen",
+      "ar": "يتحسن التعلّم لمن يجلسون بعيداً عن الشاشة"
+     }
+    }
+   ],
+   "order": 15
+  },
+  {
+   "id": "q_5",
+   "type": "select",
+   "label": {
+    "en": "5. You must brief the CEO on a 25-page audit in a 5-minute slot. According to the Pyramid Principle, what do you say first?",
+    "ar": "5. عليك أن تطلع الرئيس التنفيذي على تقرير تدقيق من 25 صفحة في 5 دقائق. وفق مبدأ الهرم (Pyramid Principle)، بماذا تبدأ؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "The scope of the audit and the teams involved",
+      "ar": "بنطاق التدقيق والفرق المشاركة فيه"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "A list of every area the audit covered",
+      "ar": "بقائمة بكل المجالات التي غطاها التدقيق"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "The main conclusion and what you recommend",
+      "ar": "بالاستنتاج الرئيسي وما توصي به"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "The background of the department under audit",
+      "ar": "بخلفية الإدارة الخاضعة للتدقيق"
+     }
+    }
+   ],
+   "order": 16
+  },
+  {
+   "id": "q_6",
+   "type": "select",
+   "label": {
+    "en": "6. You must pull the key arguments from a long policy paper and test them with tough objections before any slide exists. Which tool fits this step best?",
+    "ar": "6. عليك استخراج الحجج الرئيسية من ورقة سياسات طويلة واختبارها باعتراضات صعبة قبل إعداد أي شريحة. أيّ أداة تناسب هذه الخطوة أكثر؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Gamma, which turns pasted text into a styled deck",
+      "ar": "Gamma، لأنه يحوّل النص الملصوق إلى عرض منسّق"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Claude, which can read the whole paper and push back",
+      "ar": "Claude، لأنه يستطيع قراءة الورقة كاملة ومناقشتك فيها"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "PowerPoint Designer, which suggests slide layouts",
+      "ar": "PowerPoint Designer، لأنه يقترح تصميمات للشرائح"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Excel, which can list and sort the arguments in a table",
+      "ar": "Excel، لأنه يستطيع سرد الحجج وترتيبها في جدول"
+     }
+    }
+   ],
+   "order": 17
+  },
+  {
+   "id": "q_7",
+   "type": "select",
+   "label": {
+    "en": "7. A compliance team needs slides in the bank's own PowerPoint template, and the files must stay in the bank's Microsoft 365. Which option fits?",
+    "ar": "7. يحتاج فريق الامتثال إلى شرائح بقالب PowerPoint الخاص بالبنك، ويجب أن تبقى الملفات داخل Microsoft 365 الخاص بالبنك. أيّ خيار يناسب؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Copilot inside PowerPoint, starting from the bank template",
+      "ar": "Copilot داخل PowerPoint، بدءاً من قالب البنك"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Gamma, then download the result as a PowerPoint file for editing",
+      "ar": "Gamma، ثم تنزيل النتيجة كملف PowerPoint لتعديله"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Claude on a personal account, then copy the text across",
+      "ar": "Claude على حساب شخصي، ثم نسخ النص"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "A free online slide maker with a similar theme",
+      "ar": "أداة مجانية على الإنترنت لإعداد الشرائح بسمة مشابهة"
+     }
+    }
+   ],
+   "order": 18
+  },
+  {
+   "id": "q_8",
+   "type": "select",
+   "label": {
+    "en": "8. You want a committee to notice that one product line missed its target while the others met theirs. Which visual works best?",
+    "ar": "8. تريد أن تلاحظ اللجنة أن خط منتجات واحداً لم يحقق هدفه بينما حققت الخطوط الأخرى أهدافها. أيّ عرض مرئي هو الأفضل؟"
+   },
+   "required": true,
+   "sectionId": "s_3",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "A radar chart of all product lines together",
+      "ar": "رسم راداري لكل خطوط المنتجات معاً"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "A table of targets and results, sorted alphabetically",
+      "ar": "جدول بالأهداف والنتائج مرتب أبجدياً"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "A bar chart with that one product in a strong color",
+      "ar": "رسم بالأعمدة يبرز ذلك المنتج وحده بلون قوي"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "A stacked chart of sales by product and month",
+      "ar": "رسم بأعمدة مكدّسة للمبيعات حسب المنتج والشهر"
+     }
+    }
+   ],
+   "order": 19
+  },
+  {
+   "id": "q_9",
+   "type": "select",
+   "label": {
+    "en": "9. You present the same new-app results to the IT steering committee, then to the call-center supervisors. What should change?",
+    "ar": "9. تعرض نتائج التطبيق الجديد نفسها على لجنة توجيه تقنية المعلومات، ثم على مشرفي مركز الاتصال. ما الذي يجب أن يتغير؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "The template and fonts, to suit each department",
+      "ar": "القالب والخطوط، بما يناسب كل إدارة"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "The level of detail and the action you ask each group for",
+      "ar": "مستوى التفاصيل والإجراء الذي تطلبه من كل مجموعة"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Nothing, since the results are the same for both",
+      "ar": "لا شيء، لأن النتائج واحدة للجهتين"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "The number of slides, so each group gets a shorter deck",
+      "ar": "عدد الشرائح، ليحصل كل فريق على عرض أقصر"
+     }
+    }
+   ],
+   "order": 20
+  },
+  {
+   "id": "q_10",
+   "type": "select",
+   "label": {
+    "en": "10. You open a talk to the risk committee about late loan payments. Which first line works best?",
+    "ar": "10. تفتتح عرضاً أمام لجنة المخاطر عن تأخر سداد القروض. أيّ جملة افتتاحية هي الأفضل؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "“Hello everyone, I work in collections and I will share our update.”",
+      "ar": "«مرحباً بالجميع، أعمل في التحصيل وسأشارككم تحديثنا.»"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "“I have 15 slides, so let us move quickly.”",
+      "ar": "«لديّ 15 شريحة، فلنتحرك بسرعة.»"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "“I would like to thank the committee for this opportunity.”",
+      "ar": "«أودّ أن أشكر اللجنة على هذه الفرصة.»"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "“One loan in six is now paid late, and the number is rising.”",
+      "ar": "«قرض واحد من كل ستة يُسدَّد الآن متأخراً، والعدد في ازدياد.»"
+     }
+    }
+   ],
+   "order": 21
+  },
+  {
+   "id": "q_11",
+   "type": "select",
+   "label": {
+    "en": "11. You must persuade a committee to fund a call-center upgrade. Based on research on stories and the brain, which structure best keeps them with you?",
+    "ar": "11. عليك إقناع لجنة بتمويل تطوير مركز الاتصال. بناءً على أبحاث القصص والدماغ، أيّ بنية تُبقي اللجنة معك أكثر؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "A list of facts in the order you found them",
+      "ar": "قائمة بالحقائق بالترتيب الذي وجدتها به"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "A story: the situation, the problem, then your answer",
+      "ar": "قصة: الوضع، ثم المشكلة، ثم إجابتك"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "All the data tables first, then a long pause for questions",
+      "ar": "كل جداول البيانات أولاً، ثم وقفة طويلة للأسئلة"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Short jokes between slides to keep the mood light and easy",
+      "ar": "نكات قصيرة بين الشرائح لإبقاء الأجواء خفيفة وسهلة"
+     }
+    }
+   ],
+   "order": 22
+  },
+  {
+   "id": "q_12",
+   "type": "select",
+   "label": {
+    "en": "12. A colleague asks an AI to play a tough board member and gets 5 hard questions about a deck. What should the colleague do with them?",
+    "ar": "12. طلب زميل من الذكاء الاصطناعي أداء دور عضو مجلس إدارة صارم، فحصل على 5 أسئلة صعبة عن عرضه. ماذا يفعل بها؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "Put all five questions and answers on one extra slide",
+      "ar": "يضع الأسئلة الخمسة وإجاباتها في شريحة إضافية واحدة"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "Fix the slides they expose and rehearse short answers",
+      "ar": "يصلح الشرائح التي تكشفها الأسئلة ويتدرّب على إجابات قصيرة"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "Ignore them, since board members rarely ask such things",
+      "ar": "يتجاهلها، لأن أعضاء المجلس نادراً ما يسألون مثلها"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Ask the AI for easier questions to build confidence",
+      "ar": "يطلب من الذكاء الاصطناعي أسئلة أسهل لبناء الثقة"
+     }
+    }
+   ],
+   "order": 23
+  },
+  {
+   "id": "q_13",
+   "type": "select",
+   "label": {
+    "en": "13. A friend watched your rehearsal and offers to help. Which request gets you the most useful feedback?",
+    "ar": "13. شاهد صديق تدريبك على العرض وعرض المساعدة. أيّ طلب يمنحك أكثر الملاحظات فائدة؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "“Tell me honestly if it was good.”",
+      "ar": "«قل لي بصراحة هل كان جيداً.»"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "“Did my slides look modern and professional enough for the board?”",
+      "ar": "«هل بدت شرائحي حديثة واحترافية بما يكفي لمجلس الإدارة؟»"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "“Were my pace and voice confident enough?”",
+      "ar": "«هل كانت سرعتي ونبرة صوتي واثقتين بما يكفي؟»"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "“Which point stuck, and where did I lose you?”",
+      "ar": "«أيّ نقطة بقيت في ذهنك، وأين فقدتُ انتباهك؟»"
+     }
+    }
+   ],
+   "order": 24
+  },
+  {
+   "id": "q_14",
+   "type": "select",
+   "label": {
+    "en": "14. What makes the strongest final slide for a funding request?",
+    "ar": "14. ما الذي يجعل الشريحة الأخيرة أقوى في طلب تمويل؟"
+   },
+   "required": true,
+   "sectionId": "s_4",
+   "options": [
+    {
+     "id": "opt_a",
+     "value": "a",
+     "label": {
+      "en": "A summary of every slide in the deck",
+      "ar": "ملخص لكل شرائح العرض"
+     }
+    },
+    {
+     "id": "opt_b",
+     "value": "b",
+     "label": {
+      "en": "A photo of the team and a short motto",
+      "ar": "صورة للفريق وشعار قصير"
+     }
+    },
+    {
+     "id": "opt_c",
+     "value": "c",
+     "label": {
+      "en": "The decision you need, the amount and the deadline",
+      "ar": "القرار الذي تحتاجه والمبلغ والموعد النهائي"
+     }
+    },
+    {
+     "id": "opt_d",
+     "value": "d",
+     "label": {
+      "en": "Your contact details so people can follow up later",
+      "ar": "بيانات التواصل حتى يتابع الناس لاحقاً"
+     }
+    }
+   ],
+   "order": 25
+  }
+ ],
+ "_update": {
+  "brandingTitle": {
+   "en": "AI-Powered Presentations for Professionals · MAP Test PRE (Day 1)",
+   "ar": "العروض التقديمية المدعومة بالذكاء الاصطناعي للمهنيين · اختبار MAP: القبلي (اليوم 1)"
+  },
+  "brandingSubtitle": {
+   "en": "CODED × Burgan Bank · Digital and Data Enablement Academy",
+   "ar": "CODED × بنك برقان · أكاديمية التمكين الرقمي والبيانات"
+  },
+  "clientName": "Burgan Bank",
+  "cohortName": "BURWS6-Dec/Dec-26",
+  "slug": "coded-burgan-ai-powered-presentations-map-test-pre-day-1"
+ }
+}
