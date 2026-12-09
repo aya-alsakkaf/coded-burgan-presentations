@@ -5,7 +5,7 @@ CODED × Burgan Bank, "AI-Powered Presentations for Professionals" (Burgan WS6),
 ## How to change anything
 
 1. Edit the kit in `_source/kit/`. Never hand-edit `public/` (except sample files). Never edit the engine in `_source/build/`.
-2. `bash _source/build/build.sh` (about 5 minutes) must end with `29 pages checked · PROBLEMS: 0`.
+2. `bash _source/build/build.sh` (about 5 minutes) must end with `25 pages checked · PROBLEMS: 0`.
 3. Deck check: `node qa.cjs decks public /tmp/qa-rN` (from the coded-workshop-qa skill). Keep shots small and delete them after.
 4. Push `main`. Vercel redeploys.
 5. MAP changes: the engine writes `_source/surveys/pre.json` and `post.json` (identical). `survey_update` with `questions` replaces the whole list: always send the full list. Never edit another program's surveys. Never create a cohort.
@@ -22,7 +22,8 @@ CODED × Burgan Bank, "AI-Powered Presentations for Professionals" (Burgan WS6),
 
 ## Decisions
 
-- Theme: CODED and Burgan mixed theme, Burgan primary `#0077B6`. The Burgan logo is still to come from Aya; the CODED logo stands in.
+- Theme: CODED and Burgan mixed theme, Burgan primary `#0077B6`. Logo: `_source/kit/burgan-logo.png`, rendered from a public Burgan Bank SVG with the dark-blue parts white for the navy ground. Swap in Burgan's official file if Aya sends one.
+- One lab page per day (Aya, 2026-12-09): `SHEET` is renamed "Lab" with slug `lab`, so the old prompt sheet now lives at `-lab-day-N` and holds every task and demo with steps, prompts and files. `LABS = {}`: the two old browser labs were folded into the Demo 1.2 and Task 2.4 cards. Each task step names the file to download and where to paste. Known leftover: the engine hardcodes "Every prompt is on your prompt sheet." on the day pages and "prompt sheet" in one trainer note; changing it needs an engine patch, which needs Aya's OK.
 - Tools: PowerPoint with Copilot, Claude (CODED may provide accounts), Gamma (participants create their own accounts).
 - MAP: 14 transfer-scenario questions (Day 1: 8, Day 2: 6), key `1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c` (asserted in content.py). Scenarios are new bank situations, not repeats of slide examples.
 - Engine-fixed, accepted: the final survey says "program" and has no q_4, q_5, q_ai or q_safe; the hub lists all sample files; the task note "Ask each pair what they found so far" comes from the engine; the pre-MAP sits in the opening.

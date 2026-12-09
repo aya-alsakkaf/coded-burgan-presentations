@@ -13,11 +13,10 @@ Live site: https://coded-burgan-presentations.vercel.app (the whole site is `noi
 | Program home | `/coded-burgan-presentations` (also `/`) |
 | Day 1 and Day 2 pages | `/coded-burgan-presentations-day-1`, `-day-2` (short: `/day1`, `/day2`) |
 | Decks | `/coded-burgan-presentations-day-1-deck`, `-day-2-deck` |
-| Prompt sheets | `/coded-burgan-presentations-prompt-sheet-day-1`, `-day-2` |
-| Labs | `/coded-burgan-presentations-lab-day-1`, `-day-2` |
+| Lab pages (every task and demo, with steps, prompts and files) | `/coded-burgan-presentations-lab-day-1`, `-day-2` |
 | Cheat sheet, safe-use card, take-home guide | `-cheat-sheet`, `-safe-use-card`, `-take-home-guide` |
 | Sample files | `/liwan-*.docx`, `.pptx`, `.xlsx`, `/presentation-feedback-card.docx` |
-| Trainer pages (password) | `/staff`: lesson plan, notes, answer keys, lab keys, runbooks, backups, facilitator kit, presenter decks |
+| Trainer pages (password) | `/staff`: lesson plan, notes, answer keys, runbooks, backups, facilitator kit, presenter decks |
 
 ## MAP tests and survey (CODED portal)
 

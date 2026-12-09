@@ -40,8 +40,8 @@
    "permanent": false
   },
   {
-   "source": "/prompt-sheet-day-1",
-   "destination": "/coded-burgan-presentations-prompt-sheet-day-1",
+   "source": "/lab-day-1",
+   "destination": "/coded-burgan-presentations-lab-day-1",
    "permanent": false
   },
   {
@@ -65,11 +65,6 @@
    "permanent": false
   },
   {
-   "source": "/lab-day-1",
-   "destination": "/coded-burgan-presentations-lab-day-1",
-   "permanent": false
-  },
-  {
    "source": "/day2",
    "destination": "/coded-burgan-presentations-day-2",
    "permanent": false
@@ -85,8 +80,8 @@
    "permanent": false
   },
   {
-   "source": "/prompt-sheet-day-2",
-   "destination": "/coded-burgan-presentations-prompt-sheet-day-2",
+   "source": "/lab-day-2",
+   "destination": "/coded-burgan-presentations-lab-day-2",
    "permanent": false
   },
   {
@@ -107,11 +102,6 @@
   {
    "source": "/answer-key-day-2",
    "destination": "/staff/coded-burgan-presentations-answer-key-day-2",
-   "permanent": false
-  },
-  {
-   "source": "/lab-day-2",
-   "destination": "/coded-burgan-presentations-lab-day-2",
    "permanent": false
   },
   {

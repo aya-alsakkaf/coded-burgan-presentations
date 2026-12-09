@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Every demo and hands-on task: prompts, expected results, backups, answer keys and prompt-player data.
-Numbers come from data.py, so the decks, prompt sheets, runbooks, backups and answer keys always match."""
+Numbers come from data.py, so the decks, lab pages, runbooks, backups and answer keys always match."""
 import data as D
 from data import kwd
 
@@ -16,7 +16,7 @@ FILE_CARD = "presentation-feedback-card.docx"
 FILE_WALLET = "liwan-wallet-launch-memo.docx"
 ALL_FILES = [FILE_REPORT, FILE_DRAFT, FILE_MEMO, FILE_BAD, FILE_BRIEF, FILE_KPI, FILE_STORY, FILE_DECK, FILE_CARD, FILE_WALLET]
 
-# prompt sheet sections: sec -> (day, name)
+# lab page sections: sec -> (day, name)
 BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · The 15-minute deck"), 3: (1, "Block 2 · Safe AI use in a bank"),
          4: (1, "Block 3 · The science of slides"), 5: (1, "Block 4 · Story before slides"),
          6: (1, "Block 5 · Tool face-off"), 7: (1, "Block 6 · Build sprint"),
@@ -87,7 +87,7 @@ demo("d0", day=1, skill="1.0", sec=1, title="A weak prompt and a strong prompt",
  hint="Read only the titles. Which list tells you what to do?")
 
 demo("t11", day=1, skill="1.1", sec=2, title="Plan a deck by hand in 12 minutes", tool="Paper and pen", files=[FILE_REPORT], kind="task", hands_on=True, minutes=12, solo="on your own",
- setup=[f"Open {FILE_REPORT}. You have 12 minutes.", f"Plan 3 slides for {D.AREA_MGR_SHORT}, the area manager: write each title and sketch what is on it.", "No AI. Paper, pen and the report."],
+ setup=[f"Download {FILE_REPORT} and open it. You have 12 minutes.", f"Plan 3 slides for {D.AREA_MGR_SHORT}, the area manager: write each title and sketch what is on it.", "No AI. Paper, pen and the report."],
  expected=f"Most people write topic titles. Few find the Salmiya drop on page 2. The best plans open with {D.KEY_HEADLINE}.",
  say="Feel how long the thinking takes. Then we will see what AI does in 90 seconds.",
  point="The hard part of a deck is the message, not the slides.",
@@ -101,7 +101,7 @@ demo("t11", day=1, skill="1.1", sec=2, title="Plan a deck by hand in 12 minutes"
 
 demo("d12", day=1, skill="1.2", sec=2, title="AI builds the deck in 90 seconds", tool="Gamma", files=[FILE_REPORT, FILE_DRAFT], kind="sort",
  setup=["[T] In Gamma, choose Create new, then Generate, paste the weak prompt and attach or paste the report text. Generate 6 cards.", "[T] While it builds, ask the room to time it.",
-        "Then tap each line on the slide: does it match the report, or is it a mistake?"],
+        "Tap each line on the slide: does it match the report, or is it a mistake?", f"After class, download {FILE_DRAFT} and {FILE_REPORT}. Find the invented number and the real main message yourself."],
  prompts=[("Weak prompt", WEAK_P)],
  expected="A good-looking deck in about 90 seconds that hides four kinds of mistake: one invented, one wrong message, generic titles, one useless chart.",
  say="It looks finished. Is it right? Let's check every line against the report.",
@@ -120,7 +120,7 @@ demo("d13", day=1, skill="1.3", sec=3, title="Green, amber or red?", tool="The s
  hint="Ask: is there a name, a number that identifies a person, or anything confidential?")
 
 demo("t13", day=1, skill="1.3", sec=3, title="Make a memo safe before AI sees it", tool="Word, by hand", files=[FILE_MEMO], kind="task", hands_on=True, minutes=8, solo="on your own",
- setup=[f"Open {FILE_MEMO}.", "Find every item that identifies a customer or is personal.", "Replace each one with a neutral label, for example [Customer A] or [removed].", "Keep the story: what happened and why it matters."],
+ setup=[f"Download {FILE_MEMO} and open it in Word.", "Find every item that identifies a customer or is personal.", "Replace each one with a neutral label, for example [Customer A] or [removed].", "Keep the story: what happened and why it matters."],
  expected="7 items replaced: " + "; ".join(f"{a} ({b})" for a, b, _c in D.MEMO_ITEMS) + ".",
  say="The story stays. The person disappears.",
  point="Remove the person, keep the point. Then follow the bank's policy.",
@@ -150,7 +150,7 @@ demo("d14", day=1, skill="1.4", sec=4, title="Slide autopsy: the Columbia slide"
  hint="Look at the size of the text, not only the words.")
 
 demo("t14", day=1, skill="1.4", sec=4, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, Claude or paper", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="teams of 4",
- setup=[f"Open {FILE_BAD}: a wall of bullets, a cluttered chart and a topic title.", "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
+ setup=[f"Download {FILE_BAD}: a wall of bullets, a cluttered chart and a topic title.", "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
         "Rebuild the slides in PowerPoint, or sketch them on paper.", "Stick your best slide on the wall for the dot vote."],
  prompts=[("Optional: ask Claude for headline ideas", "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]")],
  expected="Three rebuilt slides with headlines like: " + "; ".join(f"“{h}”" for _a, _b, _c, h in D.BAD_SLIDES) + ".",
@@ -166,7 +166,7 @@ demo("t14", day=1, skill="1.4", sec=4, title="Makeover battle: rebuild 3 bad sli
  stretch=["Write a 2-line speaker note for your best slide: what you say that is not on the slide."])
 
 demo("d15", day=1, skill="1.5", sec=5, title="Claude finds the storyline in a report", tool="Claude", files=[FILE_REPORT], kind="player",
- setup=[f"Attach {FILE_REPORT} to a new chat in claude.ai.", "Paste the four-part prompt below. Read the titles alone, top to bottom."],
+ setup=[f"Download {FILE_REPORT}. In claude.ai, start a new chat and attach it with the paperclip (+).", "Copy the four-part prompt and paste it. Read the titles alone, top to bottom."],
  prompts=[("Storyline prompt", joined(STORY_P))],
  expected=f"8 headline titles that open with {D.KEY_HEADLINE}, give the evidence and end with the ask, each with the line from the report behind it.",
  say="Claude reads 2 pages in seconds. It still needs you to tell it who the reader is and what they must decide.",
@@ -179,8 +179,8 @@ demo("d15", day=1, skill="1.5", sec=5, title="Claude finds the storyline in a re
          "control": "Read the titles alone. Check every number against the report."})
 
 demo("t15", day=1, skill="1.5", sec=5, title="Build your storyline before any slide", tool="Claude", files=[FILE_REPORT, FILE_STORY], kind="task", hands_on=True, minutes=25, solo="on your own",
- setup=["Use the Liwan branch report, or your own material in a bank-approved tool only.", "Paste the storyline prompt. Change the reader and the decision to fit your talk.",
-        "Edit the titles yourself until they tell the story with no slides.", "Then swap with a partner: they read only your titles and retell your story."],
+ setup=["Download the branch report, or use your own material in a bank-approved tool.", "In claude.ai, open a new chat, attach the file, paste the storyline prompt. Change the reader and decision.",
+        "Edit the titles yourself until they tell the story with no slides.", "Swap with a partner: they read only your titles and retell your story."],
  prompts=[("Storyline prompt", joined(STORY_P)),
           ("Test the gaps", "Read my storyline as the area manager. What would you ask after slide 3? Which title is not supported by the report?")],
  expected="6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone.",
@@ -208,7 +208,7 @@ demo("d16", day=1, skill="1.6", sec=6, title="The same brief in three tools", to
          "control": "Choose the tool for the job. Check every fact against the brief."})
 
 demo("t16", day=1, skill="1.6", sec=6, title="Tool face-off: three teams, one brief", tool="Your team's tool", files=[FILE_BRIEF], kind="task", hands_on=True, minutes=20, solo="three teams of about 7",
- setup=[f"Your team gets one tool: PowerPoint with Copilot, Claude or Gamma. Everyone uses {FILE_BRIEF}.", "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
+ setup=[f"Download {FILE_BRIEF}. Your team gets one tool: PowerPoint with Copilot, Claude or Gamma.", "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
         "Prepare a 3-minute demo: show the deck, then say honestly what the tool did well and badly.", "After the demos, score every tool on the scorecard."],
  prompts=[("Brief prompt", joined(BRIEF_P))],
  expected="Three 5-slide drafts and a room scorecard. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety.",
@@ -223,7 +223,7 @@ demo("t16", day=1, skill="1.6", sec=6, title="Tool face-off: three teams, one br
  stretch=["Export the Gamma draft to PowerPoint and list what broke."])
 
 demo("d17", day=1, skill="1.7", sec=7, title="One chart, one message", tool="Claude", files=[FILE_KPI], kind="player",
- setup=[f"Attach {FILE_KPI} to a new chat in claude.ai.", "Paste the chart prompt. Check four numbers against the file: Salmiya in June and September, and Sharq in June and September."],
+ setup=[f"Download {FILE_KPI}. In claude.ai, start a new chat and attach it.", "Copy the chart prompt and paste it. Check four numbers against the file: Salmiya in June and September, and Sharq in June and September."],
  prompts=[("Chart prompt", joined(CHART_P))],
  expected="A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence.",
  say="The chart has one job: make the room see the drop in 10 seconds.",
@@ -236,7 +236,7 @@ demo("d17", day=1, skill="1.7", sec=7, title="One chart, one message", tool="Cla
          "control": "One chart, one message. Check the numbers in the file."})
 
 demo("t17", day=1, skill="1.7", sec=7, title="Build deck v1", tool="Your chosen tool", files=[FILE_KPI, FILE_STORY], kind="task", hands_on=True, minutes=27, solo="on your own",
- setup=["Open your storyline from Task 1.5.", "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.", "Add one data slide: one chart, one message. Reuse the Demo 1.7 chart prompt.",
+ setup=[f"Open your storyline from Task 1.5, or download {FILE_STORY}.", "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.", "Add one data slide: one chart, one message. Reuse the Demo 1.7 chart prompt.",
         "Check every number and claim against your source. Raise your hand for a 1-to-1 check."],
  prompts=[("Build from the storyline", "Build one slide for each of these headline titles. Keep each title exactly as written. Under each title, add only the evidence that supports it, as one chart, one picture or at most 3 short lines. Titles: [paste your storyline]"),
           ("Check against the evidence", "Check this deck against these rules: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.")],
@@ -252,7 +252,7 @@ demo("t17", day=1, skill="1.7", sec=7, title="Build deck v1", tool="Your chosen 
 
 # ===================================================================== DAY 2
 demo("d21", day=2, skill="2.1", sec=8, title="Claude plays a skeptical CFO", tool="Claude", files=[FILE_DECK], kind="player",
- setup=[f"Attach your deck v1 (or {FILE_DECK}) to a new chat in claude.ai.", "Paste the CFO prompt. Do not answer yet: read the 5 questions first."],
+ setup=[f"In claude.ai, start a new chat and attach your deck v1 (or download {FILE_DECK}).", "Paste the CFO prompt. Do not answer yet: read the 5 questions first."],
  prompts=[("CFO prompt", joined(CFO_P))],
  expected="Five hard questions on the source of the numbers, the cost, the downside, the timing and the owner, each linked to a slide.",
  say="Better to hear these questions from Claude today than from the CFO tomorrow.",
@@ -265,7 +265,7 @@ demo("d21", day=2, skill="2.1", sec=8, title="Claude plays a skeptical CFO", too
          "control": "Fix the weak slides. Prepare one-sentence answers."})
 
 demo("t21", day=2, skill="2.1", sec=8, title="Hot seat: answer the CFO", tool="Claude + a partner", files=[FILE_DECK], kind="task", hands_on=True, minutes=20, solo="in pairs",
- setup=["Run the CFO prompt on your deck v1.", "Your partner plays the CFO and asks the 5 questions, one at a time. Answer in one or two sentences.",
+ setup=[f"In claude.ai, start a new chat. Attach your deck v1 (or {FILE_DECK}) and paste the CFO prompt.", "Your partner plays the CFO and asks the 5 questions, one at a time. Answer in one or two sentences.",
         "Swap roles after 8 minutes.", "Fix the 3 weakest slides."],
  prompts=[("CFO prompt", joined(CFO_P))],
  expected="Each person fixes 3 slides and has 5 short answers ready.",
@@ -291,7 +291,7 @@ demo("d22b", day=2, skill="2.2", sec=9, title="TED bingo: spot the techniques", 
  hint="Which square did the spoof never fill? (A clear one-line message.)")
 
 demo("d22", day=2, skill="2.2", sec=9, title="Three hooks from Claude", tool="Claude", files=[], kind="player",
- setup=["Open a new chat in claude.ai.", "Paste the hook prompt with your own main message. Pick one hook, then rewrite it in your own words."],
+ setup=["Open a new chat in claude.ai.", "Copy the hook prompt, paste it and replace its main message with your own. Pick one hook, then rewrite it in your own words."],
  prompts=[("Hook prompt", joined(HOOK_P))],
  expected="Three hooks: a number, a question and a short customer story with no names.",
  say="Claude gives you options. You pick the one you can say with conviction.",
@@ -304,7 +304,7 @@ demo("d22", day=2, skill="2.2", sec=9, title="Three hooks from Claude", tool="Cl
          "control": "Pick one. Rewrite it in your words. Check the facts."})
 
 demo("t22", day=2, skill="2.2", sec=9, title="Rewrite your opening and your close", tool="Claude", files=[], kind="task", hands_on=True, minutes=15, solo="on your own",
- setup=["Run the hook prompt with your own main message.", "Rewrite your first slide: one hook, one line, no agenda.", "Rewrite your last slide: one action, an amount if any, and a date.", "Say both aloud to your neighbor."],
+ setup=["In claude.ai, start a new chat. Paste the hook prompt and replace its main message with your own.", "Rewrite your first slide: one hook, one line, no agenda.", "Rewrite your last slide: one action, an amount if any, and a date.", "Say both aloud to your neighbor."],
  prompts=[("Hook prompt", joined(HOOK_P)),
           ("Closing ask", "Here is my main message and what I need from the audience: [paste]. Write 3 versions of a closing slide: one sentence that states the action, the amount and the date. No “Thank you” and no “Questions?”.")],
  expected=f"A hook slide and a closing slide like: “{D.CLOSE_ASK}”",
@@ -318,7 +318,7 @@ demo("t22", day=2, skill="2.2", sec=9, title="Rewrite your opening and your clos
  stretch=["Write the first 20 words you will say. Then cut them to 12."])
 
 demo("t23", day=2, skill="2.3", sec=10, title="Practice trios with feedback cards", tool="Your deck and the feedback card", files=[FILE_CARD], kind="task", hands_on=True, minutes=25, solo="trios",
- setup=[f"Print or open {FILE_CARD}. Form a trio.", "Each person presents for 4 minutes. The other two fill the card.", "4 minutes of feedback: one thing that worked, one thing to change, where you got lost.", "Rotate until all three have presented. Then revise for 20 minutes."],
+ setup=[f"Download {FILE_CARD}, then print it or open it. Form a trio.", "Each person presents for 4 minutes. The other two fill the card.", "4 minutes of feedback: one thing that worked, one thing to change, where you got lost.", "Rotate until all three have presented. Then revise for 20 minutes."],
  expected="Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask.",
  say="Feedback is a gift with a structure: what worked, what to change, where I got lost.",
  point="Rehearse with real people before the real room.",
@@ -330,7 +330,7 @@ demo("t23", day=2, skill="2.3", sec=10, title="Practice trios with feedback card
  stretch=["Rehearse your opening without looking at the slides."])
 
 demo("t24", day=2, skill="2.4", sec=11, title="Cold brief: a new memo, 20 minutes", tool="A tool you did not use for your deck", files=[FILE_WALLET], kind="task", hands_on=True, minutes=20, solo="teams of 4",
- setup=[f"Open {FILE_WALLET}. Read it fresh, as if it arrived on your desk today.", "Use a different tool from your own deck.", "Build a 5-slide deck: storyline first, then slides.", "Two teams pitch in 2 minutes."],
+ setup=[f"Download {FILE_WALLET}. Read it fresh, as if it arrived on your desk today.", "Find the decision first: what does the memo ask for, how much, and by when?", "Build a 5-slide deck in a tool you did not use for your own deck: storyline first, then slides.", "Two teams pitch in 2 minutes."],
  prompts=[("Storyline first", f"Read the attached memo about {D.WALLET['name']}. Write a 5-slide storyline for the Executive Committee: each title a full sentence with one finding, answer first, last slide the decision. Use only facts from the memo.")],
  expected=f"5 slides that open with the ask or the main finding ({D.WALLET['survey'].split(', ')[1]}) and end with the decision: approve the pilot and {kwd(D.WALLET['budget'], 0)}.",
  say="New material, same method. This is how you know you can do it alone.",

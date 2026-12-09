@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-09
+- Added the Burgan Bank logo next to the CODED logo on the site and decks.
+- Removed the prompt sheets. One lab page per day now holds every task and demo with clear steps, the prompts to copy and the files to download. The two old browser labs were folded into it.
+- Task steps now say which file to download, where to attach it and what to paste.
+- Validator: 25 pages checked, PROBLEMS: 0.
+
 ## 2026-12-08 · First release
 
 - Handoff approved by Aya ("ship when checks pass").

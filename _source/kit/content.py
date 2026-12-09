@@ -9,8 +9,9 @@ SUBTITLE = "Build clear, persuasive decks with PowerPoint, Claude and Gamma, bac
 CODE = "burgan-presentations"
 BRAND = "CODED × Burgan Bank"
 TOOL_MODE = "ai"
-# Burgan's brand blue #009ADA fails white-text contrast (3.17:1), so the mix uses a deeper Burgan blue (4.87:1). Logo: added when Burgan sends it.
-CLIENT = {"name": "Burgan Bank", "short": "Burgan", "primary": "#0077B6", "secondary": None, "url": "https://www.burgan.com"}
+# Burgan's brand blue #009ADA fails white-text contrast (3.17:1), so the mix uses a deeper Burgan blue (4.87:1).
+# Logo: burgan-logo.png, the Burgan Bank mark and wordmark with the dark-blue parts turned white for the navy ground (from a public SVG; swap in Burgan's official file when it arrives).
+CLIENT = {"name": "Burgan Bank", "short": "Burgan", "primary": "#0077B6", "secondary": None, "url": "https://www.burgan.com", "logo": "burgan-logo.png"}
 DATES = "Wed 16 and Thu 17 December 2026"
 DAYDATE = {1: "Wednesday 16 Dec", 2: "Thursday 17 Dec"}
 HOURS = "08:00-14:00"
@@ -209,12 +210,13 @@ HUB = {
     "habit_eyebrow": "How the days run", "habit_title": "AI drafts the deck. You own the message.",
     "habit_text": "Every slide follows the evidence checklist:", "habit_list": [(a, b) for a, b, _c in EVIDENCE],
     "files_title": "One bank. One story both days.",
-    "takeaway_text": "The cheat sheet: the 5-step AI deck workflow, the evidence checklist, five prompts that work and how to choose the tool. The take-home guide says what to do in your first week and month, with the books and TED talks behind the workshop. Every prompt from each day is on that day's prompt sheet with a COPY button.",
+    "takeaway_text": "The cheat sheet: the 5-step AI deck workflow, the evidence checklist, five prompts that work and how to choose the tool. The take-home guide says what to do in your first week and month, with the books and TED talks behind the workshop. Every task and prompt from each day is on that day's lab page, with its files and a COPY button.",
     "map_text": "14 questions. The same on Day 1 and Day 2. Not graded. It measures what this workshop changes. Phone only, no AI. Scan the QR code on the screen, or open the link on your phone. On Day 2, the final survey comes right after.",
     "about": "AI-Powered Presentations for Professionals is a CODED workshop for Burgan Bank, the closing workshop of the Digital and Data Enablement Academy.",
     "day_tool_note": "Use PowerPoint, Claude at claude.ai and Gamma at gamma.app. Follow the bank's policy on which tool may see which data.",
 }
-SHEET = {"howto": ["<b>Watch the trainer first.</b> Then find the same card here.", "<b>Download the file</b> on the card. In claude.ai, start a new chat and attach it with the paperclip (+).",
+SHEET = {"name": "Lab", "slug": "lab", "nav": "Lab", "what": "tasks",
+         "howto": ["<b>Find your task.</b> Every task and demo from today is here, in class order. Watch the trainer first on a demo.", "<b>Download the file</b> on the card. In claude.ai, start a new chat and attach it with the paperclip (+).",
                    "Click <b>COPY</b>, paste the prompt, then change the details in [brackets] to fit your deck.", "<b>Check the answer</b> against the source before you put it on a slide: every number and every claim."],
          "note": "<b>Answers vary.</b> The tool may word things differently from the trainer's screen. That is normal, and it is why we check. Use only the fictional files here, or green material from your own work."}
 TASK_FALLBACK_LINE = "Tool slow, or a free account at its limit? Continue from the backup."
@@ -263,37 +265,8 @@ FACILITATOR = [
     ["No internet", "Phone hotspot.", "Printed files, backups and the decks work offline."]])]),
 ]
 
-LABS = {
- 1: {"title": "Fix the AI first draft", "intro": "Work through the steps at your own pace after Demo 1.2. Your done marks stay in this browser.",
-     "steps": [
-        {"title": "Open the two files", "do": ["Download liwan-branch-report-q3-2026.docx and liwan-ai-first-draft.pptx.", "Open both side by side."],
-         "files": ["liwan-branch-report-q3-2026.docx", "liwan-ai-first-draft.pptx"],
-         "hint": "The report is the source. The deck is what AI built.", "check": {"kind": "note", "label": "Which file is the source?"},
-         "answer": [("p", "The branch report is the source. Every number and claim in the deck must trace back to it.")]},
-        {"title": "Find the invented number", "do": ["Read every number in the deck.", "Look for the same number in the report."],
-         "hint": "One number is about customers, and the report never measured it.", "check": {"kind": "flag", "label": "Type the invented percentage, digits only", "answer": "92"},
-         "answer": [("p", "“Customer satisfaction rose to 92%”: the report has no satisfaction score.")]},
-        {"title": "Find the real main message", "do": ["Read page 2 of the report.", "Find the branch whose deposits fell while the others grew."],
-         "hint": "Look under “Other items”.", "check": {"kind": "flag", "label": "Type the branch name", "answer": "Salmiya"},
-         "answer": [("p", f"{D.KEY_HEADLINE}. The draft says all six branches grew.")]},
-        {"title": "Rewrite the titles", "do": ["Rewrite slide titles 2 to 4 as full sentences that state a finding."],
-         "hint": "A good title answers: so what?", "check": {"kind": "note", "label": "Write your new title for the Deposits slide"},
-         "answer": [("p", f"For example: {D.STORYLINE[0]}.")]},
-     ]},
- 2: {"title": "Find the decision in an unseen memo", "intro": "Use the wallet memo from Task 2.4. Find the decision first, then build backwards.",
-     "steps": [
-        {"title": "Open the memo", "do": ["Download liwan-wallet-launch-memo.docx and read it once, quickly."],
-         "files": ["liwan-wallet-launch-memo.docx"],
-         "hint": "Read the last paragraph first: memos often hide the ask at the end.", "check": {"kind": "note", "label": "In one line: what does the memo ask for?"},
-         "answer": [("p", f"Approval of the {D.WALLET['name']} pilot and its {D.kwd(D.WALLET['budget'], 0)} budget.")]},
-        {"title": "Find the break-even month", "do": ["Find the numbers the Executive Committee needs: budget, users, break-even."],
-         "hint": "It is a month number in the bullet list.", "check": {"kind": "flag", "label": "Type the break-even month, digits only", "answer": "20"},
-         "answer": [("p", f"Break-even in {D.WALLET['break_even']}, with {D.WALLET['users_y1']:,} users in year 1.")]},
-        {"title": "Write the first and the last slide", "do": ["Write slide 1 as the ask or the main finding.", "Write the last slide as one action, the amount and the date."],
-         "hint": "The close answers: what, how much, by when?", "check": {"kind": "note", "label": "Write your last slide in one sentence"},
-         "answer": [("p", f"Approve the {D.WALLET['name']} pilot with {D.WALLET['pilot']} and the {D.kwd(D.WALLET['budget'], 0)} budget, so we launch on {D.WALLET['launch']}.")]},
-     ]},
-}
+# The two browser labs were folded into the lab page (Demo 1.2 and Task 2.4 cards), so every task lives in one place.
+LABS = {}
 
 # ------------------------------------------------------------------ portal surveys (bilingual; the only Arabic in the workshop)
 CLIENT_AR = "بنك برقان"
