@@ -219,6 +219,7 @@ SHEET = {"name": "Lab", "slug": "lab", "nav": "Lab", "what": "tasks",
          "howto": ["<b>Find your task.</b> Every task and demo from today is here, in class order. Watch the trainer first on a demo.", "<b>Download the file</b> on the card. In claude.ai, start a new chat and attach it with the paperclip (+).",
                    "Click <b>COPY</b>, paste the prompt, then change the details in [brackets] to fit your deck.", "<b>Check the answer</b> against the source before you put it on a slide: every number and every claim."],
          "note": "<b>Answers vary.</b> The tool may word things differently from the trainer's screen. That is normal, and it is why we check. Use only the fictional files here, or green material from your own work."}
+DAY_TASKS = False   # Aya, 2026-12-09: no "Your turn" on the day pages; tasks live only on the lab page (engine patch in pages.py)
 TASK_FALLBACK_LINE = "Tool slow, or a free account at its limit? Continue from the backup."
 
 CARD = {"lede": "<b>Before you paste anything into an AI tool, sort it.</b> The bank's AI and data policy always comes first.",
