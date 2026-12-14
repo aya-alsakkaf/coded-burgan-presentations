@@ -13,7 +13,7 @@ ANALYST = "Bader"                      # branch performance analyst (the story's
 CFO = "Khaled Al-Mutairi"              # chief financial officer (the skeptic on Day 2)
 COMPLIANCE = "Dana"                    # head of Compliance
 
-# ------------------------------------------------------------------ the Q3 2026 branch report (Task 1.1, Demo 1.2, Task 1.5)
+# ------------------------------------------------------------------ the Q3 2026 branch report (Task 1.1, Demo 1.2, Task 1.4)
 BRANCHES = ["Salmiya", "Hawalli", "Sharq", "Jabriya", "Jahra", "Fahaheel"]
 # deposits in KWD million, Q2 and Q3 2026 (end of quarter)
 DEP_Q2 = {"Salmiya": 33.5, "Hawalli": 28.0, "Sharq": 41.2, "Jabriya": 22.5, "Jahra": 19.8, "Fahaheel": 24.6}
@@ -42,7 +42,7 @@ AI_MISTAKES = [
     ("A chart with no point", "A pie chart of new accounts by branch", "Six slices of similar size. It does not show the Salmiya drop."),
 ]
 
-# ------------------------------------------------------------------ the memo to anonymize (Task 1.3): 7 items, all fictional
+# ------------------------------------------------------------------ the memo to anonymize (Task 1.7): 7 items, all fictional
 MEMO_ITEMS = [
     ("Customer name", "Mr. Faisal Al-Enezi", "[Customer A]"),
     ("Customer name", "Mrs. Hessa Al-Kandari", "[Customer B]"),
@@ -53,7 +53,7 @@ MEMO_ITEMS = [
     ("Salary", "KWD 2,350 a month", "[salary band]"),
 ]
 
-# ------------------------------------------------------------------ the bad slides (Task 1.4)
+# ------------------------------------------------------------------ the bad slides (Task 1.3)
 BAD_SLIDES = [
     ("Wall of bullets", "Digital Banking Update", ["Mobile app downloads increased in Q3 compared with Q2 across all regions",
         "Online account opening was launched in August with a phased rollout", "Customer feedback has been mostly positive with some issues",
@@ -66,12 +66,12 @@ BAD_SLIDES = [
      f"Q3 deposits grew to {kwd(TOTAL_Q3)} million, but Salmiya fell"),
 ]
 
-# ------------------------------------------------------------------ the digital branch brief (Task 1.6, the tool face-off)
+# ------------------------------------------------------------------ the digital branch brief (Task 1.5, the tool face-off)
 DIGI = {"name": "Liwan Express", "where": "Salmiya, next to the refitted branch", "open": "Q1 2027",
         "cost": 180_000, "accounts_6m": 1_200, "wait_target": 4, "staff": 3, "payback_months": 30,
         "risks": ["Older customers may still prefer a teller", "Self-service machines need daily cash checks", "Data privacy signs and consent screens are required"]}
 
-# ------------------------------------------------------------------ the KPI file (Task 1.7): Jan to Nov 2026, deposits in KWD million
+# ------------------------------------------------------------------ the KPI file (Task 1.6): Jan to Nov 2026, deposits in KWD million
 MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov"]
 KPI_DEP = {
     "Salmiya": [32.4, 32.6, 32.9, 33.1, 33.3, 33.5, 31.6, 29.8, 29.5, 29.7, 30.0],
@@ -90,7 +90,7 @@ def _acc(b):
 KPI_ACC = {b: _acc(b) for b in BRANCHES}
 assert all(sum(KPI_ACC[b][6:9]) == NEW_ACC_Q3[b] for b in BRANCHES)
 
-# ------------------------------------------------------------------ the model storyline (catch-up, Task 1.5 answer)
+# ------------------------------------------------------------------ the model storyline (catch-up, Task 1.4 answer)
 STORYLINE = [
     f"Salmiya deposits fell {SALMIYA_PCT}% in Q3 while the other five branches grew",
     f"The {REFIT_WEEKS}-week refit closed the branch from 5 July to 16 August",

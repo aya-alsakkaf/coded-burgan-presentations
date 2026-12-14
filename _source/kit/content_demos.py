@@ -17,9 +17,9 @@ FILE_WALLET = "liwan-wallet-launch-memo.docx"
 ALL_FILES = [FILE_REPORT, FILE_DRAFT, FILE_MEMO, FILE_BAD, FILE_BRIEF, FILE_KPI, FILE_STORY, FILE_DECK, FILE_CARD, FILE_WALLET]
 
 # lab page sections: sec -> (day, name)
-BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · The 15-minute deck"), 3: (1, "Block 2 · Safe AI use in a bank"),
-         4: (1, "Block 3 · The science of slides"), 5: (1, "Block 4 · Story before slides"),
-         6: (1, "Block 5 · Tool face-off"), 7: (1, "Block 6 · Build sprint"),
+BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · The 15-minute deck"), 3: (1, "Block 2 · The science of slides"),
+         4: (1, "Block 3 · Story before slides"), 5: (1, "Block 4 · Tool face-off"),
+         6: (1, "Block 5 · Build sprint"), 7: (1, "Block 6 · Safe AI use in a bank"),
          8: (2, "Block 1 · Know your audience"), 9: (2, "Block 2 · Openings, closes and delivery"),
          10: (2, "Block 3 · Practice rounds and coaching"), 11: (2, "Block 4 · Cold brief speed round")}
 
@@ -31,27 +31,28 @@ def demo(did, **kw):
 def tbl(head, rows): return ("table", [head] + [list(r) for r in rows])
 def joined(parts): return " ".join(v for _k, v in parts)
 
-# ===================================================================== the four-part prompts (one place: opener, players, sheets)
-STORY_P = [["Role", f"You are a senior analyst in Branch Performance at {D.BANK}. You write for busy senior managers."],
-           ["Task", "Read the attached Q3 branch report. Find the one main message and build a storyline: 6 to 10 slide titles, each a full sentence that states a finding. Use only facts from the report."],
-           ["Audience", f"The reader is {D.AREA_MGR}, the area manager. She has 10 minutes and must decide what to do next."],
-           ["Format", "Answer first: the main message as slide 1, then the evidence, then the ask. A numbered list of titles, under 15 words each. After the list, quote the line in the report behind each title."]]
-BRIEF_P = [["Role", f"You are a presentation designer for the Retail Banking committee at {D.BANK}."],
-           ["Task", f"Build a 5-slide deck from the attached brief for {D.DIGI['name']}: the problem, the idea, the numbers, the risks, the decision we ask for."],
-           ["Audience", "Five senior managers. They have 5 minutes and must approve or reject the pilot."],
-           ["Format", "One message per slide, as a full-sentence title. Little text. One chart for the numbers. Use the bank's template if you can. Use only facts from the brief."]]
-CHART_P = [["Role", f"You are a data analyst at {D.BANK}."],
-           ["Task", f"Use code on the attached file {FILE_KPI}. Make one chart that shows how Salmiya deposits moved from June to September 2026 compared with the other five branches."],
-           ["Audience", "Senior managers who will look at the chart for 10 seconds."],
-           ["Format", "One chart, one message. Highlight Salmiya in one strong color and the other branches in gray. Write the title as a full sentence that states the finding. Show the numbers you used."]]
-CFO_P = [["Role", f"You are {D.CFO}, the chief financial officer of {D.BANK}. You are skeptical and careful with money."],
-         ["Task", "Read the attached deck. Ask the 5 hardest questions you would ask before you approve it. Focus on numbers, risks and who owns the result."],
-         ["Audience", "The presenter, who will answer you in the meeting."],
-         ["Format", "A numbered list of 5 short questions. After each, name the slide it challenges. Do not answer the questions."]]
-HOOK_P = [["Role", "You are a speech coach for senior bankers."],
-          ["Task", f"Write 3 different opening lines for a 3-minute talk with this main message: {D.KEY_MESSAGE}. Use only facts from the attached storyline."],
-          ["Audience", "Senior managers who have heard many branch reviews this week."],
-          ["Format", "Three options, under 20 words each: one starts with a number, one with a question, one with a short customer story. No customer names. No greetings."]]
+# ===================================================================== the briefs: Goal, Context, Source, Expectations (Microsoft's four elements)
+# Plain sentences, any order. Each part is what only the presenter knows; the tool guesses the rest.
+STORY_P = [["Goal", "Build a storyline for my Q3 branch update: 6 to 10 slide titles, each a full sentence that states one finding."],
+           ["Context", f"I present to {D.AREA_MGR}, the area manager. She has 10 minutes and must decide what to do next, so she needs the main message first."],
+           ["Source", "Use only the attached Q3 branch report. If something is not in the report, write NOT IN SOURCE."],
+           ["Expectations", "Slide 1 is the main message, then the evidence, then the ask. Keep each title under 15 words. After the list, quote the line in the report behind each title."]]
+BRIEF_P = [["Goal", f"Build a 5-slide deck on {D.DIGI['name']}: the problem, the idea, the numbers, the risks and the decision we need."],
+           ["Context", f"It goes to the Retail Banking committee at {D.BANK}: five senior managers with 5 minutes, who must approve or reject the pilot."],
+           ["Source", "Use only the attached brief. Do not add numbers or images that are not in it."],
+           ["Expectations", "One message per slide, written as a full-sentence title. Little text and one chart for the numbers. Use the bank's template if you can."]]
+CHART_P = [["Goal", "Make one chart that shows how Salmiya deposits moved from June to September 2026 compared with the other five branches."],
+           ["Context", "Senior managers will look at it for about 10 seconds. They must see the drop at once."],
+           ["Source", f"Use the attached file {FILE_KPI}. Use code to read it, and show me the numbers you used."],
+           ["Expectations", "Salmiya in one strong color and the other branches in gray. The title is a full sentence that states the finding."]]
+CFO_P = [["Goal", "Give me the 5 hardest questions about the attached deck before I present it."],
+         ["Context", f"Answer as {D.CFO}, the chief financial officer of {D.BANK}: skeptical and careful with money. I will present to him and must defend every number."],
+         ["Source", "Use only the attached deck. Focus on the numbers, the risks and who owns the result."],
+         ["Expectations", "A numbered list of 5 short questions. After each, name the slide it challenges. Do not answer them."]]
+HOOK_P = [["Goal", "Write 3 different opening lines for my 3-minute talk."],
+          ["Context", f"My main message is: {D.KEY_MESSAGE}. The audience is senior managers who have heard many branch reviews this week."],
+          ["Source", "Use only facts from the attached storyline."],
+          ["Expectations", "Under 20 words each: one starts with a number, one with a question, one with a short customer story. No customer names. No greetings."]]
 WEAK_P = "Make a presentation from this report."
 
 DRAFT_LINES = [("“Total deposits reached KWD 171.0 million”", "green"), ("“All six branches grew in Q3”", "red"),
@@ -76,71 +77,40 @@ TOOL_TABLE = [["", "PowerPoint with Copilot", "Claude", "Gamma"],
               ["Data", "Stays inside the bank's Microsoft 365", "Outside account: green data only unless approved", "Third-party web tool: green data only"]]
 
 # ===================================================================== DAY 1
-demo("d0", day=1, skill="1.0", sec=1, title="A weak prompt and a strong prompt", tool="Claude", files=[FILE_REPORT], kind="showcase",
- setup=["[T] Open claude.ai in two browser windows. Attach the branch report in both.", "[T] Paste the weak prompt in one window and the strong prompt in the other."],
- prompts=[("Weak", WEAK_P), ("Strong", joined(STORY_P))],
- expected=f"Weak: six topic titles (Overview, Deposits, Accounts...) and no main message. Strong: slide 1 says {D.KEY_HEADLINE}, then the evidence, then the ask.",
- say="Same tool, same report. The only thing I changed is what I asked for.",
+demo("d0", day=1, skill="1.0", sec=1, title="A vague ask and a briefed ask", tool="Claude", files=[FILE_REPORT], kind="showcase",
+ setup=["[T] Open claude.ai in two browser windows. Attach the branch report in both.", "[T] Paste the vague ask in one window and the briefed ask in the other."],
+ prompts=[("Vague ask", WEAK_P), ("Briefed ask: goal, context, source, expectations", joined(STORY_P))],
+ expected=f"Vague: six topic titles (Overview, Deposits, Accounts...) and no main message. Briefed: slide 1 says {D.KEY_HEADLINE}, then the evidence, then the ask.",
+ say="Same tool, same report. I did not use magic words. I gave it what only I know.",
  point="AI is fast, not smart. You are the editor: you decide the message.",
- backup=[("h", "Weak prompt: typical titles"), ("ul", D.AI_DRAFT_TITLES), ("h", "Strong prompt: typical storyline"), ("ul", D.STORYLINE)],
- fallback="Play the weak and strong opener in the deck.",
+ backup=[("h", "Vague ask: typical titles"), ("ul", D.AI_DRAFT_TITLES), ("h", "Briefed ask: typical storyline"), ("ul", D.STORYLINE)],
+ fallback="Play the opener in the deck.",
  hint="Read only the titles. Which list tells you what to do?")
 
-demo("t11", day=1, skill="1.1", sec=2, title="Plan a deck by hand in 12 minutes", tool="Paper and pen", files=[FILE_REPORT], kind="task", hands_on=True, minutes=12, solo="on your own",
- setup=[f"Download {FILE_REPORT} and open it. You have 12 minutes.", f"Plan 3 slides for {D.AREA_MGR_SHORT}, the area manager: write each title and sketch what is on it.", "No AI. Paper, pen and the report."],
+demo("t11", day=1, skill="1.1", sec=2, title="Plan a deck without AI in 12 minutes", tool="A blank PowerPoint deck, no AI", files=[FILE_REPORT], kind="task", hands_on=True, minutes=12, solo="on your own",
+ setup=[f"Download {FILE_REPORT} and open it. You have 12 minutes.", f"Plan 3 slides for {D.AREA_MGR_SHORT}, the area manager: type each title on a blank slide and add a rough sketch: a shape, a chart or 3 words.", "No AI. Only you, the report and a blank deck."],
  expected=f"Most people write topic titles. Few find the Salmiya drop on page 2. The best plans open with {D.KEY_HEADLINE}.",
  say="Feel how long the thinking takes. Then we will see what AI does in 90 seconds.",
  point="The hard part of a deck is the message, not the slides.",
  backup=[("h", "A strong 3-slide plan"), ("ol", D.STORYLINE[:1] + [D.STORYLINE[2], D.ASK])],
  answer=[("h", "What a strong plan has"), ("ul", [f"Slide 1 states the main message: {D.KEY_HEADLINE}.", "The evidence slide uses the numbers from page 2 (Q2 KWD 33.5 million, Q3 KWD 29.5 million).", "The last slide asks for a decision."]),
          ("note", "The key finding is on page 2, under “Other items”. Most people miss it in 12 minutes.")],
- deliverable="3 slide titles and one sketch, on paper.",
- fallback="Anyone without a printout reads the report on screen.",
- hint="Read the whole report, including page 2, before you write a title.",
- stretch=[f"Write the one sentence {D.AREA_MGR_SHORT} must remember after the meeting."])
+ deliverable="3 slide titles and one rough sketch, in a blank PowerPoint deck.",
+ fallback="If PowerPoint will not open, type the 3 titles in a Word page or in a new note on your laptop.",
+ hint="Read the whole report, including page 2, before you write a title.")
 
 demo("d12", day=1, skill="1.2", sec=2, title="AI builds the deck in 90 seconds", tool="Gamma", files=[FILE_REPORT, FILE_DRAFT], kind="sort",
- setup=["[T] In Gamma, choose Create new, then Generate, paste the weak prompt and attach or paste the report text. Generate 6 cards.", "[T] While it builds, ask the room to time it.",
+ setup=["[T] In Gamma, choose Create new, then Generate, paste the vague ask and attach or paste the report text. Generate 6 cards.", "[T] While it builds, ask the room to time it.",
         "Tap each line on the slide: does it match the report, or is it a mistake?", f"After class, download {FILE_DRAFT} and {FILE_REPORT}. Find the invented number and the real main message yourself."],
- prompts=[("Weak prompt", WEAK_P)],
+ prompts=[("Vague ask", WEAK_P)],
  expected="A good-looking deck in about 90 seconds that hides four kinds of mistake: one invented, one wrong message, generic titles, one useless chart.",
  say="It looks finished. Is it right? Let's check every line against the report.",
  point="AI is fast, not smart. A polished deck can carry the wrong message.",
- backup=[("h", "The AI first draft (backup file)"), ("p", f"Open {FILE_DRAFT}: the deck Gamma typically builds from the weak prompt."), tbl(["Mistake", "The draft says", "Why it is wrong"], D.AI_MISTAKES)],
+ backup=[("h", "The AI first draft (backup file)"), ("p", f"Open {FILE_DRAFT}: the deck Gamma typically builds from the vague ask."), tbl(["Mistake", "The draft says", "Why it is wrong"], D.AI_MISTAKES)],
  fallback=f"If Gamma is slow or blocked, open {FILE_DRAFT} and run the hunt on it.",
  hint="Five lines are red. They show four kinds of mistake: an invented number, the wrong message (two lines), topic titles and a chart with no point.")
 
-demo("d13", day=1, skill="1.3", sec=3, title="Green, amber or red?", tool="The safe-use card", files=[], kind="sort",
- setup=["Read each card aloud. The room calls green, amber or red, then tap the card."],
- expected="Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers.",
- say="Before you paste anything, look at the light.",
- point="Sort first. The bank's policy comes before the color.",
- backup=[tbl(["Task", "Color"], [(t, c.title()) for t, c in SORT])],
- fallback="Read the answers from the backup table.",
- hint="Ask: is there a name, a number that identifies a person, or anything confidential?")
-
-demo("t13", day=1, skill="1.3", sec=3, title="Make a memo safe before AI sees it", tool="Word, by hand", files=[FILE_MEMO], kind="task", hands_on=True, minutes=8, solo="on your own",
- setup=[f"Download {FILE_MEMO} and open it in Word.", "Find every item that identifies a customer or is personal.", "Replace each one with a neutral label, for example [Customer A] or [removed].", "Keep the story: what happened and why it matters."],
- expected="7 items replaced: " + "; ".join(f"{a} ({b})" for a, b, _c in D.MEMO_ITEMS) + ".",
- say="The story stays. The person disappears.",
- point="Remove the person, keep the point. Then follow the bank's policy.",
- backup=[tbl(["Item", "In the memo", "Replace with"], D.MEMO_ITEMS)],
- answer=[("h", "The 7 items to remove"), tbl(["Item", "In the memo", "Replace with"], D.MEMO_ITEMS),
-         ("note", "Also accept: removing the salary amount entirely, or writing “a salary customer”. The 40-minute wait and the date may stay: they identify nobody.")],
- deliverable="A safe version of the memo with 7 items replaced.",
- fallback="Pairs who finish early check each other's memo.",
- hint="There are 7 items: 2 names, 2 account numbers, a civil ID, a mobile number and a salary.",
- stretch=["Write the one question you would ask Compliance before you use a real complaint in a deck."])
-
-COLUMBIA = [("Review of Test Data Indicates Conservatism for Tile Penetration", "title"),
-            ("The existing SOFI on tile test data used to create Crater was reviewed along with STS-87 Southern Tile damage data", "l1"),
-            ("Crater overpredicted penetration of tile coating significantly", "l2"),
-            ("Significant energy is required for the softer SOFI particle to penetrate the relatively hard tile coating", "l1"),
-            ("Test results do show that it is possible at sufficient mass and velocity", "l2"),
-            ("Conversely, once tile is penetrated SOFI can cause significant damage", "l1"),
-            ("Flight condition is significantly outside of test database", "l1"),
-            ("Volume of ramp is 1920cu in vs 3 cu in for test", "l2 hit")]
-demo("d14", day=1, skill="1.4", sec=4, title="Slide autopsy: the Columbia slide", tool="A real slide, recreated", files=[], kind="widget",
+demo("d14", day=1, skill="1.3", sec=3, title="Slide autopsy: the Columbia slide", tool="A real slide, recreated", files=[], kind="widget",
  setup=["Pairs read the recreated slide for 2 minutes.", "Find the line that matters most, then press Reveal."],
  expected="The last, smallest line: the foam was about 1,920 cubic inches against 3 in the tests, about 640 times larger. The title says the opposite of what it means.",
  say="This slide was shown to NASA engineers in 2003. Find the line that should have stopped the room.",
@@ -149,9 +119,9 @@ demo("d14", day=1, skill="1.4", sec=4, title="Slide autopsy: the Columbia slide"
  fallback="Read the slide aloud and ask the room to vote on the most important line.",
  hint="Look at the size of the text, not only the words.")
 
-demo("t14", day=1, skill="1.4", sec=4, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, Claude or paper", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="teams of 4",
+demo("t14", day=1, skill="1.3", sec=3, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, with Claude if you like", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="teams of 4",
  setup=[f"Download {FILE_BAD}: a wall of bullets, a cluttered chart and a topic title.", "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
-        "Rebuild the slides in PowerPoint, or sketch them on paper.", "Stick your best slide on the wall for the dot vote."],
+        "Rebuild the slides in PowerPoint.", "Leave your best slide full screen on one laptop for the gallery vote."],
  prompts=[("Optional: ask Claude for headline ideas", "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]")],
  expected="Three rebuilt slides with headlines like: " + "; ".join(f"“{h}”" for _a, _b, _c, h in D.BAD_SLIDES) + ".",
  say="Use the evidence, not taste: one message, a headline that says it, less text.",
@@ -160,13 +130,12 @@ demo("t14", day=1, skill="1.4", sec=4, title="Makeover battle: rebuild 3 bad sli
  answer=[("h", "Model headlines"), tbl(["Bad slide", "Problem", "A strong headline"], [(b, a, h) for a, b, _c, h in D.BAD_SLIDES]),
          ("ul", ["Slide 1: keep 2 of the 7 bullets, with the headline as the title.", "Slide 2: one bar per branch, Salmiya in a strong color, the rest gray, no legend.", "Slide 3: the headline states the finding, the 3 numbers become one small chart or 3 big numbers."]),
          ("note", "Accept any headline that is a full sentence and states one finding from the slide's own data.")],
- deliverable="3 rebuilt slides (or sketches) per team, and one on the wall.",
- fallback="Teams without a laptop sketch on A3 paper.",
- hint="Ask of every line: does it support the headline? If not, cut it.",
- stretch=["Write a 2-line speaker note for your best slide: what you say that is not on the slide."])
+ deliverable="3 rebuilt slides per team, and the best one full screen for the gallery vote.",
+ fallback="A team with a laptop problem works on one shared laptop.",
+ hint="Ask of every line: does it support the headline? If not, cut it.")
 
-demo("d15", day=1, skill="1.5", sec=5, title="Claude finds the storyline in a report", tool="Claude", files=[FILE_REPORT], kind="player",
- setup=[f"Download {FILE_REPORT}. In claude.ai, start a new chat and attach it with the paperclip (+).", "Copy the four-part prompt and paste it. Read the titles alone, top to bottom."],
+demo("d15", day=1, skill="1.4", sec=4, title="Claude finds the storyline in a report", tool="Claude", files=[FILE_REPORT], kind="player",
+ setup=[f"Download {FILE_REPORT}. In claude.ai, start a new chat and attach it with the paperclip (+).", "Copy the storyline prompt and paste it. Read the titles alone, top to bottom."],
  prompts=[("Storyline prompt", joined(STORY_P))],
  expected=f"8 headline titles that open with {D.KEY_HEADLINE}, give the evidence and end with the ask, each with the line from the report behind it.",
  say="Claude reads 2 pages in seconds. It still needs you to tell it who the reader is and what they must decide.",
@@ -178,7 +147,7 @@ demo("d15", day=1, skill="1.5", sec=5, title="Claude finds the storyline in a re
          "reco": ["<b>Answer first:</b> slide 1 is the main message.", "<b>Every title is a finding</b>, not a topic.", "<b>Check:</b> every number is in the report. Delete what is not."],
          "control": "Read the titles alone. Check every number against the report."})
 
-demo("t15", day=1, skill="1.5", sec=5, title="Build your storyline before any slide", tool="Claude", files=[FILE_REPORT, FILE_STORY], kind="task", hands_on=True, minutes=25, solo="on your own",
+demo("t15", day=1, skill="1.4", sec=4, title="Build your storyline before any slide", tool="Claude", files=[FILE_REPORT, FILE_STORY], kind="task", hands_on=True, minutes=25, solo="on your own",
  setup=["Download the branch report, or use your own material in a bank-approved tool.", "In claude.ai, open a new chat, attach the file, paste the storyline prompt. Change the reader and decision.",
         "Edit the titles yourself until they tell the story with no slides.", "Swap with a partner: they read only your titles and retell your story."],
  prompts=[("Storyline prompt", joined(STORY_P)),
@@ -191,10 +160,9 @@ demo("t15", day=1, skill="1.5", sec=5, title="Build your storyline before any sl
          ("h", "Model storyline for the Liwan report"), tbl(["#", "Headline title"], STORY_RESULT)],
  deliverable="6 to 10 headline titles on one page.",
  fallback=f"Anyone stuck starts from {FILE_STORY} and adapts it.",
- hint="Write the ask first, then the main message, then only the evidence that leads there.",
- stretch=["Ask Claude: “What would a CEO ask after slide 3?” Add the missing answer to your storyline."])
+ hint="Write the ask first, then the main message, then only the evidence that leads there.")
 
-demo("d16", day=1, skill="1.6", sec=6, title="The same brief in three tools", tool="PowerPoint with Copilot · Claude · Gamma", files=[FILE_BRIEF], kind="player",
+demo("d16", day=1, skill="1.5", sec=5, title="The same brief in three tools", tool="PowerPoint with Copilot · Claude · Gamma", files=[FILE_BRIEF], kind="player",
  setup=[f"[T] Before class, run the brief prompt in all three tools with {FILE_BRIEF}. Keep the three results open in three tabs.", "[T] Show each result for 1 minute."],
  prompts=[("Brief prompt (all three tools)", joined(BRIEF_P))],
  expected="PowerPoint with Copilot: on template, generic titles. Claude: the strongest storyline and titles, plain design. Gamma: the most polished look, some invented images, export loses some styling.",
@@ -207,7 +175,7 @@ demo("d16", day=1, skill="1.6", sec=6, title="The same brief in three tools", to
          "reco": ["<b>PowerPoint with Copilot:</b> template and data stay in the bank.", "<b>Claude:</b> the thinking, the titles, the hard questions.", "<b>Gamma:</b> visual speed, then check the export."],
          "control": "Choose the tool for the job. Check every fact against the brief."})
 
-demo("t16", day=1, skill="1.6", sec=6, title="Tool face-off: three teams, one brief", tool="Your team's tool", files=[FILE_BRIEF], kind="task", hands_on=True, minutes=20, solo="three teams of about 7",
+demo("t16", day=1, skill="1.5", sec=5, title="Tool face-off: three teams, one brief", tool="Your team's tool", files=[FILE_BRIEF], kind="task", hands_on=True, minutes=20, solo="three teams of about 7",
  setup=[f"Download {FILE_BRIEF}. Your team gets one tool: PowerPoint with Copilot, Claude or Gamma.", "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
         "Prepare a 3-minute demo: show the deck, then say honestly what the tool did well and badly.", "After the demos, score every tool on the scorecard."],
  prompts=[("Brief prompt", joined(BRIEF_P))],
@@ -219,10 +187,9 @@ demo("t16", day=1, skill="1.6", sec=6, title="Tool face-off: three teams, one br
          ("note", "Any ranking is fine if the team can point to evidence in its own draft. Check that every number on the slides is in the brief: KWD 180,000, 1,200 accounts, under 4 minutes, 3 staff, about 30 months.")],
  deliverable="A 5-slide draft per team and the filled scorecard.",
  fallback="If a tool is blocked, that team works from the trainer's saved result and critiques it.",
- hint="Check every number against the brief. Tools invent numbers and images.",
- stretch=["Export the Gamma draft to PowerPoint and list what broke."])
+ hint="Check every number against the brief. Tools invent numbers and images.")
 
-demo("d17", day=1, skill="1.7", sec=7, title="One chart, one message", tool="Claude", files=[FILE_KPI], kind="player",
+demo("d17", day=1, skill="1.6", sec=6, title="One chart, one message", tool="Claude", files=[FILE_KPI], kind="player",
  setup=[f"Download {FILE_KPI}. In claude.ai, start a new chat and attach it.", "Copy the chart prompt and paste it. Check four numbers against the file: Salmiya in June and September, and Sharq in June and September."],
  prompts=[("Chart prompt", joined(CHART_P))],
  expected="A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence.",
@@ -235,8 +202,8 @@ demo("d17", day=1, skill="1.7", sec=7, title="One chart, one message", tool="Cla
          "reco": [f"<b>Title:</b> {D.KEY_HEADLINE}.", "<b>Salmiya</b> in one strong color, the rest gray.", "<b>Check:</b> 33.5 and 29.5 are in the file."],
          "control": "One chart, one message. Check the numbers in the file."})
 
-demo("t17", day=1, skill="1.7", sec=7, title="Build deck v1", tool="Your chosen tool", files=[FILE_KPI, FILE_STORY], kind="task", hands_on=True, minutes=27, solo="on your own",
- setup=[f"Open your storyline from Task 1.5, or download {FILE_STORY}.", "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.", "Add one data slide: one chart, one message. Reuse the Demo 1.7 chart prompt.",
+demo("t17", day=1, skill="1.6", sec=6, title="Build deck v1", tool="Your chosen tool", files=[FILE_KPI, FILE_STORY], kind="task", hands_on=True, minutes=27, solo="on your own",
+ setup=[f"Open your storyline from Task 1.4, or download {FILE_STORY}.", "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.", "Add one data slide: one chart, one message. Reuse the Demo 1.6 chart prompt.",
         "Check every number and claim against your source. Raise your hand for a 1-to-1 check."],
  prompts=[("Build from the storyline", "Build one slide for each of these headline titles. Keep each title exactly as written. Under each title, add only the evidence that supports it, as one chart, one picture or at most 3 short lines. Titles: [paste your storyline]"),
           ("Check against the evidence", "Check this deck against these rules: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.")],
@@ -247,8 +214,37 @@ demo("t17", day=1, skill="1.7", sec=7, title="Build deck v1", tool="Your chosen 
  answer=[("h", "Deck v1 checklist (coach)"), ("ul", ["Slide 1 states the main message.", "Every title is a full sentence.", "One data slide with one point, highlighted.", "No customer data on any slide.", "Every number appears in the source."])],
  deliverable="Deck v1: 8 to 10 slides, saved and exported.",
  fallback=f"Anyone far behind starts from {FILE_STORY} and builds 5 slides.",
- hint="Copy your titles first. Fill the evidence second. Design last.",
- stretch=["Paste your deck into Claude with the “Check against the evidence” prompt, and fix what it finds."])
+ hint="Copy your titles first. Fill the evidence second. Design last.")
+
+demo("d13", day=1, skill="1.7", sec=7, title="Green, amber or red?", tool="The safe-use card", files=[], kind="sort",
+ setup=["Read each card aloud. The room calls green, amber or red, then tap the card."],
+ expected="Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers.",
+ say="Before you paste anything, look at the light.",
+ point="Sort first. The bank's policy comes before the color.",
+ backup=[tbl(["Task", "Color"], [(t, c.title()) for t, c in SORT])],
+ fallback="Read the answers from the backup table.",
+ hint="Ask: is there a name, a number that identifies a person, or anything confidential?")
+
+demo("t13", day=1, skill="1.7", sec=7, title="Make a memo safe before AI sees it", tool="Word, no AI", files=[FILE_MEMO], kind="task", hands_on=True, minutes=8, solo="on your own",
+ setup=[f"Download {FILE_MEMO} and open it in Word.", "Find every item that identifies a customer or is personal.", "Replace each one with a neutral label, for example [Customer A] or [removed].", "Keep the story: what happened and why it matters."],
+ expected="7 items replaced: " + "; ".join(f"{a} ({b})" for a, b, _c in D.MEMO_ITEMS) + ".",
+ say="The story stays. The person disappears.",
+ point="Remove the person, keep the point. Then follow the bank's policy.",
+ backup=[tbl(["Item", "In the memo", "Replace with"], D.MEMO_ITEMS)],
+ answer=[("h", "The 7 items to remove"), tbl(["Item", "In the memo", "Replace with"], D.MEMO_ITEMS),
+         ("note", "Also accept: removing the salary amount entirely, or writing “a salary customer”. The 40-minute wait and the date may stay: they identify nobody.")],
+ deliverable="A safe version of the memo with 7 items replaced.",
+ fallback="Pairs who finish early check each other's memo.",
+ hint="There are 7 items: 2 names, 2 account numbers, a civil ID, a mobile number and a salary.")
+
+COLUMBIA = [("Review of Test Data Indicates Conservatism for Tile Penetration", "title"),
+            ("The existing SOFI on tile test data used to create Crater was reviewed along with STS-87 Southern Tile damage data", "l1"),
+            ("Crater overpredicted penetration of tile coating significantly", "l2"),
+            ("Significant energy is required for the softer SOFI particle to penetrate the relatively hard tile coating", "l1"),
+            ("Test results do show that it is possible at sufficient mass and velocity", "l2"),
+            ("Conversely, once tile is penetrated SOFI can cause significant damage", "l1"),
+            ("Flight condition is significantly outside of test database", "l1"),
+            ("Volume of ramp is 1920cu in vs 3 cu in for test", "l2 hit")]
 
 # ===================================================================== DAY 2
 demo("d21", day=2, skill="2.1", sec=8, title="Claude plays a skeptical CFO", tool="Claude", files=[FILE_DECK], kind="player",
@@ -276,7 +272,6 @@ demo("t21", day=2, skill="2.1", sec=8, title="Hot seat: answer the CFO", tool="C
  deliverable="3 slides fixed and 5 short answers written.",
  fallback=f"Anyone without deck v1 uses {FILE_DECK}.",
  hint="If you cannot answer in two sentences, fix the slide.",
- stretch=[f"Ask Claude to play {D.COMPLIANCE}, the head of Compliance, and answer her 3 questions."],
  stretch_prompts=[("Compliance view", f"You are {D.COMPLIANCE}, head of Compliance at {D.BANK}. Read the attached deck. Ask 3 questions about customer data, approvals and risk. Do not answer them.")])
 
 BINGO = ["A clear one-line message", "A pause before a key point", "A number that surprises", "A question to the room", "A short story",
@@ -314,11 +309,10 @@ demo("t22", day=2, skill="2.2", sec=9, title="Rewrite your opening and your clos
  answer=[("h", "What good looks like"), ("ul", ["The first slide has no agenda and no greeting: it starts with the hook.", "The last slide names one action, the amount and the date.", "The hook and the close use the same main message."])],
  deliverable="A new first slide with a hook and a last slide with a clear ask and a date.",
  fallback="Anyone without their own deck uses the Liwan storyline.",
- hint="Your close should answer: what do you want, how much, by when?",
- stretch=["Write the first 20 words you will say. Then cut them to 12."])
+ hint="Your close should answer: what do you want, how much, by when?")
 
 demo("t23", day=2, skill="2.3", sec=10, title="Practice trios with feedback cards", tool="Your deck and the feedback card", files=[FILE_CARD], kind="task", hands_on=True, minutes=25, solo="trios",
- setup=[f"Download {FILE_CARD}, then print it or open it. Form a trio.", "Each person presents for 4 minutes. The other two fill the card.", "4 minutes of feedback: one thing that worked, one thing to change, where you got lost.", "Rotate until all three have presented. Then revise for 20 minutes."],
+ setup=[f"Download {FILE_CARD} and open it on your laptop. Form a trio.", "Each person presents for 4 minutes. The other two type on their copy of the card, then send it to the presenter.", "4 minutes of feedback: one thing that worked, one thing to change, where you got lost.", "Rotate until all three have presented. Then revise for 20 minutes."],
  expected="Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask.",
  say="Feedback is a gift with a structure: what worked, what to change, where I got lost.",
  point="Rehearse with real people before the real room.",
@@ -326,8 +320,7 @@ demo("t23", day=2, skill="2.3", sec=10, title="Practice trios with feedback card
  answer=[("h", "Coach checklist"), ("ul", ["Did the trio keep to 4 minutes?", "Is every card filled with a specific note, not “nice”?", "Did each presenter change at least one slide after feedback?"])],
  deliverable="Two filled feedback cards received, and a revised deck.",
  fallback="If a trio runs late, cut the feedback to 2 minutes each.",
- hint="Ask: what one message do you remember, and where did you get lost?",
- stretch=["Rehearse your opening without looking at the slides."])
+ hint="Ask: what one message do you remember, and where did you get lost?")
 
 demo("t24", day=2, skill="2.4", sec=11, title="Cold brief: a new memo, 20 minutes", tool="A tool you did not use for your deck", files=[FILE_WALLET], kind="task", hands_on=True, minutes=20, solo="teams of 4",
  setup=[f"Download {FILE_WALLET}. Read it fresh, as if it arrived on your desk today.", "Find the decision first: what does the memo ask for, how much, and by when?", "Build a 5-slide deck in a tool you did not use for your own deck: storyline first, then slides.", "Two teams pitch in 2 minutes."],
@@ -344,20 +337,59 @@ demo("t24", day=2, skill="2.4", sec=11, title="Cold brief: a new memo, 20 minute
          ("note", "Check that no team invents a market size, a fee or a launch city: none is in the memo.")],
  deliverable="A 5-slide deck per team.",
  fallback="If time is short, teams pitch the storyline only.",
- hint="Find the decision in the memo first. Build backwards from it.",
- stretch=["Add one native chart from the memo's numbers."])
+ hint="Find the decision in the memo first. Build backwards from it.")
 
 SHOWCASE = {
- "eyebrow": "Opener · the same report", "title": "Same tool. Same report. <span class=\"hl\">Two prompts.</span>", "tool": "Claude", "file": FILE_REPORT,
+ "eyebrow": "Opener · the same report", "title": "Same tool. Same report. <span class=\"hl\">One brief.</span>", "tool": "Claude", "file": FILE_REPORT,
  "weak": WEAK_P,
  "weak_answer": ["1. Q3 Branch Performance", "2. Overview · 3. Deposits · 4. New Accounts", "5. Customer Experience · 6. Next Steps"],
  "weak_flags": ["Topics, not findings", "No main message", "Who decides what?"],
  "parts": STORY_P,
- "table": [["Part", "Weak deck", "Strong deck"], ["Slide 1", "“Q3 Branch Performance”", f"“{D.KEY_HEADLINE}”"], ["Evidence", "Six branch totals", f"{kwd(D.SALMIYA_LOSS)} million moved"], ["Last slide", "“Next Steps”", "Approve the win-back campaign"]],
+ "table": [["Part", "Vague ask", "Briefed ask"], ["Slide 1", "“Q3 Branch Performance”", f"“{D.KEY_HEADLINE}”"], ["Evidence", "Six branch totals", f"{kwd(D.SALMIYA_LOSS)} million moved"], ["Last slide", "“Next Steps”", "Approve the win-back campaign"]],
  "strong_answer": [f"<b>1.</b> {D.STORYLINE[0]}.", f"<b>3.</b> {D.STORYLINE[2]}.", f"<b>8.</b> {D.STORYLINE[7]}."],
  "strong_flags": ["Answer first", "Every title a finding", "Ends with an ask"],
  "score": [["Main message?", "Missing", "Slide 1"], ["Uses the report?", "Totals only", "Page 2 finding"], ["Ready to present?", "Start again", "After a check"]],
- "punch": "AI is fast, not smart.", "punch_sub": "Same tool, same report. You decide the message.",
+ "punch": "AI is fast, not smart.", "punch_sub": "No magic words. Give it the goal, the context, the source and what good looks like.",
 }
+
+# ===================================================================== levels: Basic (the steps above), Spicy and Boss, on every task (Aya, 2026-12-14)
+LEVELS = {
+ "t11": [("Spicy", f"Write the one sentence {D.AREA_MGR_SHORT} must remember after the meeting."),
+         ("Boss", "Find the one number that changes the story, and build slide 1 around it.")],
+ "t14": [("Spicy", "Turn the cluttered 17-bar chart into one clean chart with one highlighted point."),
+         ("Boss", "Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better.")],
+ "t15": [("Spicy", "Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines."),
+         ("Boss", "Make a 3-slide version for the CEO, who has only 2 minutes.")],
+ "t16": [("Spicy", "Fix the 2 weakest slides yourself. Note what the tool got wrong."),
+         ("Boss", "Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do.")],
+ "t17": [("Spicy", "Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file."),
+         ("Boss", f"Add a 3-slide appendix that answers the 3 hardest questions {D.AREA_MGR_SHORT} could ask.")],
+ "t13": [("Spicy", "Label each of the 7 items green, amber or red, and write why in a few words."),
+         ("Boss", "Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays.")],
+ "t21": [("Spicy", f"Run the Compliance view prompt below. Then answer {D.COMPLIANCE}'s 3 questions in one or two sentences each."),
+         ("Boss", f"Ask Claude for the one question that would make {D.CFO.split()[0]} say no. Change your deck so he never needs to ask it.")],
+ "t22": [("Spicy", "Write the first 20 words you will say. Then cut them to 12."),
+         ("Boss", "Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask.")],
+ "t23": [("Spicy", "Present again in 2 minutes, not 4. Keep the hook and the ask."),
+         ("Boss", "Present again with no slides for the first minute.")],
+ "t24": [("Spicy", "Add one native chart built from the memo's numbers."),
+         ("Boss", "Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer.")],
+}
+LEVEL_KEYS = {
+ "t11": [f"Spicy: one sentence close to “{D.KEY_MESSAGE}”, with no topic words.", f"Boss: the number is the Salmiya drop ({kwd(D.SALMIYA_LOSS)} million, {D.SALMIYA_PCT}%) on page 2. Slide 1 states it."],
+ "t14": ["Spicy: one bar per branch or one line, Salmiya in a strong color, the rest gray, the title states the finding.", "Boss: any honest comparison. Most find Gamma faster and PowerPoint easier to control."],
+ "t15": ["Spicy: the interview questions find the gaps: who decides, what they decide, how long they have. The second storyline is sharper.", f"Boss: slide 1 the main message, slide 2 the one number, slide 3 the ask ({D.ASK})."],
+ "t16": ["Spicy: typical fixes are a topic title, an invented number and a chart with no point.", "Boss: most tools follow colors and fonts only in part. Gamma themes and Copilot need manual fixes."],
+ "t17": ["Spicy: every number must match the KPI file or the storyline. Any number with no source line is cut.", f"Boss: likely questions: why Salmiya fell, what the win-back costs ({kwd(D.WINBACK_COST, 0)}), and when deposits come back ({kwd(D.WINBACK_TARGET)} million by end of Q1 2027)."],
+ "t13": ["Spicy: names, account numbers, civil ID and mobile are red. The salary is red, or amber as a band. The complaint itself is amber once the person is removed.", "Boss: no names, numbers or details that point to one person. The point (the complaint and what it shows) stays."],
+ "t21": [f"Spicy: {D.COMPLIANCE} asks about customer data on slides, who approved the numbers, and the risk of the campaign. Good answers name an owner and a check.", "Boss: the deal-breaker is usually the cost against the return. Add one slide with the cost, the target and the date."],
+ "t22": ["Spicy: 12 words that start with the finding or a question, never a greeting.", "Boss: the CFO close asks for money and a date. The branch close asks for an action this week."],
+ "t23": ["Spicy: the 2-minute version keeps the hook, one number and the ask.", "Boss: the first minute is a story or a number, said without notes."],
+ "t24": ["Spicy: one simple chart, for example the survey result (64% of customers under 35) or the first-year budget. The title states the point.", f"Boss: the weakest number is the year-1 user forecast or the break-even in {D.WALLET['break_even']}: the memo shows no working behind either."],
+}
+for _k, _lv in LEVELS.items():
+    DEMOS[_k]["levels"] = _lv
+    DEMOS[_k]["answer"] = DEMOS[_k]["answer"] + [("h", "Spicy and Boss levels"), ("ul", LEVEL_KEYS[_k])]
+assert all(v.get("levels") for v in DEMOS.values() if v.get("hands_on")), "every task has levels"
 
 AI_DEMOS = [k for k, v in DEMOS.items() if v.get("kind") in ("player", "showcase")]

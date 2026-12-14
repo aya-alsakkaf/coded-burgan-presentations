@@ -61,7 +61,7 @@ for b in D.BRANCHES:
     rows.append([b, f"{D.DEP_Q2[b]:.1f}", f"{D.DEP_Q3[b]:.1f}", f"{D.pct(b):+d}%", str(D.NEW_ACC_Q3[b]), str(D.WAIT_Q3[b])])
 rows.append(["Total", f"{D.TOTAL_Q2:.1f}", f"{D.TOTAL_Q3:.1f}", f"{round((D.TOTAL_Q3 - D.TOTAL_Q2) / D.TOTAL_Q2 * 100, 1):+.1f}%", str(sum(D.NEW_ACC_Q3.values())), f"{sum(D.WAIT_Q3.values()) / 6:.1f}"])
 
-# ------------------------------------------------------------------ 1 · the raw branch report (Task 1.1, Demo 1.2, Task 1.5)
+# ------------------------------------------------------------------ 1 · the raw branch report (Task 1.1, Demo 1.2, Task 1.4)
 doc(FILE_REPORT, f"{D.BANK}: Branch Performance Report, Q3 2026 (July to September)", [
     ("p", "Prepared by Branch Performance, Retail Banking. Internal draft for the area manager. Figures at the end of each quarter."),
     ("h", "1. Purpose"),
@@ -100,7 +100,7 @@ footer(title_body(p, "Customer Experience", [f"Average wait time was {sum(D.WAIT
 footer(title_body(p, "Next Steps", ["Continue the current strategy", "Monitor performance", "Update the KPI file"]))
 save(p, FILE_DRAFT)
 
-# ------------------------------------------------------------------ 3 · the memo to anonymize (Task 1.3)
+# ------------------------------------------------------------------ 3 · the memo to anonymize (Task 1.7)
 M = {k: v for k, v, _r in D.MEMO_ITEMS}
 doc(FILE_MEMO, f"{D.BANK}: Internal memo, Salmiya customer complaints", [
     ("p", "To: Area Manager, Central. From: Salmiya Branch Manager. Date: 1 October 2026. Classification: Internal."),
@@ -110,7 +110,7 @@ doc(FILE_MEMO, f"{D.BANK}: Internal memo, Salmiya customer complaints", [
     ("p", "Both cases show the same issue: customers were not told early enough, and Sharq could not absorb the extra visits. I suggest we include these two stories in the Q3 review deck."),
 ])
 
-# ------------------------------------------------------------------ 4 · three bad slides (Task 1.4)
+# ------------------------------------------------------------------ 4 · three bad slides (Task 1.3)
 p = deck()
 footer(title_body(p, D.BAD_SLIDES[0][1], D.BAD_SLIDES[0][2], size=16))
 s = p.slides.add_slide(p.slide_layouts[5]); s.shapes.title.text = D.BAD_SLIDES[1][1]
@@ -121,7 +121,7 @@ ch.has_legend = True; ch.legend.position = XL_LEGEND_POSITION.BOTTOM; ch.plots[0
 footer(title_body(p, D.BAD_SLIDES[2][1], D.BAD_SLIDES[2][2]))
 save(p, FILE_BAD)
 
-# ------------------------------------------------------------------ 5 · the digital branch brief (Task 1.6)
+# ------------------------------------------------------------------ 5 · the digital branch brief (Task 1.5)
 G = D.DIGI
 doc(FILE_BRIEF, f"{D.BANK}: Brief for a 5-slide deck, {G['name']} self-service branch", [
     ("p", "Audience: the Retail Banking committee (5 senior managers). Time: 5 minutes. Decision needed: approve the pilot."),
@@ -138,7 +138,7 @@ doc(FILE_BRIEF, f"{D.BANK}: Brief for a 5-slide deck, {G['name']} self-service b
     ("p", "Five slides: the problem, the idea, the numbers, the risks and how we manage them, and the decision we ask for. Use the bank's template if your tool can."),
 ])
 
-# ------------------------------------------------------------------ 6 · the KPI workbook (Task 1.7)
+# ------------------------------------------------------------------ 6 · the KPI workbook (Task 1.6)
 wb = openpyxl.Workbook(); ws = wb.active; ws.title = "Deposits KWD m"
 hdr = Font(bold=True, color="FFFFFF"); fill = PatternFill("solid", fgColor="14243F")
 ws.append(["Branch"] + D.MONTHS)

@@ -121,7 +121,7 @@ def qr_svg(url, cls="wk-qr-code", label=""):
 
 # ------------------------------------------------------------------ the kit's demos and tasks, with every optional field filled
 def _norm(did, v):
-    v.setdefault("files", []); v.setdefault("stretch", []); v.setdefault("stretch_prompts", []); v.setdefault("prompts", [])
+    v.setdefault("files", []); v.setdefault("levels", []); v.setdefault("stretch", []); v.setdefault("stretch_prompts", []); v.setdefault("prompts", [])
     v.setdefault("templates", []); v.setdefault("setup", []); v.setdefault("backup", []); v.setdefault("answer", [])
     v.setdefault("kind", "task" if v.get("hands_on") else "demo")
     v.setdefault("solo", "in pairs"); v.setdefault("minutes", 10)

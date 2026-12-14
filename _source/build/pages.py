@@ -257,7 +257,7 @@ def daypage(d):
         if not v.get("hands_on"): continue
         st = "".join(f"<li>{e(x)}</li>" for x in wk.task_steps(v))
         fl = "".join(f'<a href="{f}" download>{e(f)}</a>' for f in v["files"])
-        fin = f'<div class="out"><b>Finished early?</b> {e(" ".join(v["stretch"]))}</div>' if v["stretch"] else ""
+        fin = (f'<div class="out"><b>Finished early?</b> {e(" ".join(f"{l}: {t}" for l, t in v["levels"]) or " ".join(v["stretch"]))}</div>' if (v["levels"] or v["stretch"]) else "")
         pts = f' · {v["points"]} points' if v.get("points") else ""
         tasks += (f'<article class="act rvl"><div class="kicker">Your turn · {e(v["card"])} · {v["minutes"]} min · {e(v["solo"])}{pts}</div><h3>{e(v["title"])}</h3><ol>{st}</ol>'
                   f'<div class="clock"><b>{v["minutes"]}:00 on the clock</b> · {e(v["tool"])}</div>'
@@ -317,12 +317,15 @@ def sheet(d):
             pid = f"p{d}-{did}"; hands = v.get("hands_on")
             steps = wk.task_steps(v)
             body = f'<div class="sh-when"><ol>{"".join(f"<li>{e(x)}</li>" for x in steps)}</ol></div>' if steps else '<div class="sh-noprompt">Watch it in the slide. The trainer runs it with the room.</div>'
-            if hands and v["deliverable"]: body += f'<div class="sh-plab">You hand in</div><p class="sh-deliv">{e(v["deliverable"])}</p>'
+            if hands and v["deliverable"]: body += f'<div class="sh-plab">{"Basic · you hand in" if v["levels"] else "You hand in"}</div><p class="sh-deliv">{e(v["deliverable"])}</p>'
             body += "".join(pw(l, t, f"{pid}-{j}") for j, (l, t) in enumerate(v["prompts"] if wk.AI else []))
             body += "".join(pw(l, t, f"{pid}-t{j}") for j, (l, t) in enumerate(v["templates"]))
             if v.get("examples"):
                 body += f'<div class="sh-plab">{e(opt("REWRITE_LABEL", "Rewrite these weak prompts"))}</div>' + "".join(f'<div class="sh-ask">“{e(a)}”</div>' for a in v["examples"])
-            if v["stretch"]:
+            if v["levels"]:
+                body += '<div class="sh-plab">Finished early? Level up</div><ul class="sh-levels">' + "".join(f'<li><b class="sh-lvl">{e(l)}</b> {e(t)}</li>' for l, t in v["levels"]) + "</ul>"
+                body += "".join(pw(l, t, f"{pid}-s{j}") for j, (l, t) in enumerate(v["stretch_prompts"] if wk.AI else []))
+            elif v["stretch"]:
                 body += '<div class="sh-plab">Finished early? Extra task</div><ul class="sh-stretch">' + "".join(f"<li>{e(x)}</li>" for x in v["stretch"]) + "</ul>"
                 body += "".join(pw(l, t, f"{pid}-s{j}") for j, (l, t) in enumerate(v["stretch_prompts"] if wk.AI else []))
             files = '<div class="sh-files">' + "".join(f'<a href="{f}" download>{e(f)}</a>' for f in v["files"]) + "</div>" if v["files"] else '<span class="sh-none">No file needed.</span>'
@@ -331,6 +334,16 @@ def sheet(d):
                    else f'<span class="sh-tag">{"Watch, then try" if (wk.AI and v["prompts"]) else "Watch"}</span>')
             cards += (f'<div class="sh-card" id="{pid}"><div class="sh-top"><span class="sh-blk">{e(v["card"])}</span><span class="sh-time">{e(v["tool"])}</span>{tag}</div>'
                       f'<h3>{e(v["title"])}</h3>{body}<div class="sh-meta sh-meta--3"><div><b class="sh-lab">What to look for</b>{e(v["hint"])}</div><div><b class="sh-lab">Files</b>{files}</div><div><b class="sh-lab">Takeaway</b>{e(v["point"])}</div></div></div>')
+        cards += "</section>"
+    extras = opt("EXTRAS", {}).get(d, [])
+    if extras:
+        nav += '<a href="#extras">Extra exercises</a>'
+        cards += '<section id="extras"><div class="sh-dayhead"><h2>Extra exercises</h2></div>'
+        for x in extras:
+            xf = '<div class="sh-files">' + "".join(f'<a href="{f}" download>{e(f)}</a>' for f in x.get("files", [])) + "</div>" if x.get("files") else '<span class="sh-none">No file needed.</span>'
+            cards += (f'<div class="sh-card" id="x{x["n"]}"><div class="sh-top"><span class="sh-blk">Exercise {x["n"]}</span><span class="sh-time">{e(x["tool"])}</span><span class="sh-tag sh-team">Finished early · {x["minutes"]} min</span></div>'
+                      f'<h3>{e(x["title"])}</h3><div class="sh-when"><ol>{"".join(f"<li>{e(s)}</li>" for s in x["steps"])}</ol></div>'
+                      f'<div class="sh-meta sh-meta--3"><div><b class="sh-lab">What to look for</b>{e(x["hint"])}</div><div><b class="sh-lab">Files</b>{xf}</div><div><b class="sh-lab">After</b>{e(x["after"])}</div></div></div>')
         cards += "</section>"
     S = opt("SHEET", {})
     howto_default = (["<b>Watch the trainer first.</b> Then find the same card here.", "<b>Download the file</b> on the card.", "Click <b>COPY</b> and paste the prompt into the tool.", "<b>Check the answer</b> against the file before you trust it."]
@@ -508,6 +521,9 @@ SITE_EXTRA = """
 @media (min-width:1001px){.cards.cards-2{grid-template-columns:repeat(2,1fr);max-width:960px}}
 .act .out + .out{margin-top:6px}
 .sh-deliv{color:var(--ink);font-size:15px;line-height:1.55;margin:4px 0 10px}
+.sh-levels{list-style:none;margin:6px 0 10px;padding:0;color:var(--ink-dim);font-size:15px;line-height:1.6}
+.sh-levels li{margin:0 0 6px}
+.sh-lvl{display:inline-block;min-width:54px;margin-right:6px;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-lt)}
 /* a fill color is never used as text or an icon on the navy */
 .leave li svg,.leave svg,.plist li svg,.ros .num,.map-slot--live .map-txt b{color:var(--rose-lt)}
 .lk .partner-logo{border-radius:4px}

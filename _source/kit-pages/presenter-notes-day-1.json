@@ -6,14 +6,14 @@
 "silent": "ask who presented something at work this month.",
 "fallback": null,
 "more": [
-"Housekeeping: break at 09:20, lunch and Dhuhr at 11:40. Prayer room and toilets.",
+"Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets.",
 "Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now."
 ],
 "time": "08:00 · cover",
 "t": "open",
 "k": "cover",
 "h": "Cover: welcome",
-"flat": "08:00 · cover. · Do: Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series. · Housekeeping: break at 09:20, lunch and Dhuhr at 11:40. Prayer room and toilets. · Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now. · If the room is silent: ask who presented something at work this month. · Say: “By 2 pm today you will have a first deck you are proud of.”"
+"flat": "08:00 · cover. · Do: Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series. · Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets. · Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now. · If the room is silent: ask who presented something at work this month. · Say: “By 2 pm today you will have a first deck you are proud of.”"
 },
 {
 "say": "Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.",
@@ -98,27 +98,56 @@
 "flat": "Do: Read the story aloud. Ask: what would you type? · Expect: “Make a presentation from this report.” · If the room is silent: Say what most people type: one short line."
 },
 {
-"say": "Same tool, same report. Only the request changed.",
+"say": "Same tool, same report. Only the brief changed.",
 "do": "Press → for each step.",
 "expect": null,
-"silent": "ask before step 4: would you present the weak deck to the area manager?",
+"silent": "ask before step 4: would you present this deck to the area manager?",
 "fallback": null,
 "more": [
 "Step 1: the same report in both windows.",
-"Steps 2 and 3: the weak prompt and its titles. Read the red flags aloud.",
-"Steps 4 to 7: Role, Task, Audience, Format, one per press.",
-"Step 8: the strong storyline. Point at slide 1.",
+"Steps 2 and 3: the vague ask and its titles. Read the red flags aloud.",
+"Steps 4 to 7: Goal, Context, Source, Expectations, one per press. Say: no magic words, just what only you know.",
+"Step 8: the briefed storyline. Point at slide 1.",
 "Step 9: the scorecard. Step 10: the lesson, full screen."
 ],
 "time": "7 min",
 "t": "b1",
 "k": "showcase",
 "h": "Opener: weak and strong prompt",
-"flat": "7 min. · Do: Press → for each step. · Step 1: the same report in both windows. · Steps 2 and 3: the weak prompt and its titles. Read the red flags aloud. · Steps 4 to 7: Role, Task, Audience, Format, one per press. · Step 8: the strong storyline. Point at slide 1. · Step 9: the scorecard. Step 10: the lesson, full screen. · If the room is silent: ask before step 4: would you present the weak deck to the area manager? · Say: “Same tool, same report. Only the request changed.”"
+"flat": "7 min. · Do: Press → for each step. · Step 1: the same report in both windows. · Steps 2 and 3: the vague ask and its titles. Read the red flags aloud. · Steps 4 to 7: Goal, Context, Source, Expectations, one per press. Say: no magic words, just what only you know. · Step 8: the briefed storyline. Point at slide 1. · Step 9: the scorecard. Step 10: the lesson, full screen. · If the room is silent: ask before step 4: would you present this deck to the area manager? · Say: “Same tool, same report. Only the brief changed.”"
 },
 {
 "say": null,
-"do": "Hand out the report, face down.",
+"do": "Read the four words. Say: plain sentences, any order, leave out what the tool can guess.",
+"expect": null,
+"silent": "ask what the vague ask left out. (All four.)",
+"fallback": null,
+"more": [
+"These are the four elements in Microsoft's guide to writing a good Copilot prompt. Claude's guidance says the same: be clear, give context and the reason, then iterate.",
+"Two habits to add: ask it to interview you first (“Ask me 3 questions before you start”), and allow “NOT IN SOURCE” so it does not invent."
+],
+"time": "3 min",
+"t": "b1",
+"k": "list",
+"h": "No magic words. Give it what only you know.",
+"flat": "3 min. · Do: Read the four words. Say: plain sentences, any order, leave out what the tool can guess. · These are the four elements in Microsoft's guide to writing a good Copilot prompt. Claude's guidance says the same: be clear, give context and the reason, then iterate. · Two habits to add: ask it to interview you first (“Ask me 3 questions before you start”), and allow “NOT IN SOURCE” so it does not invent. · If the room is silent: ask what the vague ask left out. (All four.)"
+},
+{
+"say": "Prompting is not a formula any more. It is a conversation with a fast assistant.",
+"do": "Pick one habit and show it live in the same chat as the opener.",
+"expect": "The interview questions surprise people: they find the gaps in the brief.",
+"silent": null,
+"fallback": null,
+"more": [],
+"time": "3 min",
+"t": "b1",
+"k": "list",
+"h": "The first answer is a draft.",
+"flat": "3 min. · Do: Pick one habit and show it live in the same chat as the opener. · Expect: The interview questions surprise people: they find the gaps in the brief. · Say: “Prompting is not a formula any more. It is a conversation with a fast assistant.”"
+},
+{
+"say": null,
+"do": "Ask everyone to download the report, but not open it yet.",
 "expect": "People want to start on slides at once.",
 "silent": "Ask: what is the first thing you do with a report like this?",
 "fallback": null,
@@ -127,23 +156,23 @@
 "t": "b1",
 "k": "story",
 "h": "Block 1 · The 15-minute deck",
-"flat": "08:20-08:55. · Do: Hand out the report, face down. · Expect: People want to start on slides at once. · If the room is silent: Ask: what is the first thing you do with a report like this?"
+"flat": "08:20-08:55. · Do: Ask everyone to download the report, but not open it yet. · Expect: People want to start on slides at once. · If the room is silent: Ask: what is the first thing you do with a report like this?"
 },
 {
 "say": "Feel how long the thinking takes. Then we will see what AI does in 90 seconds.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
 "expect": "Most people write topic titles. Few find the Salmiya drop on page 2. The best plans open with Salmiya deposits fell 12% after the refit.",
 "silent": null,
-"fallback": "Anyone without a printout reads the report on screen.",
+"fallback": "If PowerPoint will not open, type the 3 titles in a Word page or in a new note on your laptop.",
 "more": [
 "Give the hint at about 4 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Write the one sentence Noura must remember after the meeting. · Boss: Find the one number that changes the story, and build slide 1 around it."
 ],
 "time": "12 min work, then share",
 "t": "b1",
 "k": "task",
-"h": "Your turn 1.1: Plan a deck by hand in 12 minutes (12 min, on your own)",
-"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Most people write topic titles. Few find the Salmiya drop on page 2. The best plans open with Salmiya deposits fell 12% after the refit. · Give the hint at about 4 min. · Fast finishers have an extra task on the slide. · Fallback: Anyone without a printout reads the report on screen. · Say: “Feel how long the thinking takes. Then we will see what AI does in 90 seconds.”"
+"h": "Your turn 1.1: Plan a deck without AI in 12 minutes (12 min, on your own)",
+"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Most people write topic titles. Few find the Salmiya drop on page 2. The best plans open with Salmiya deposits fell 12% after the refit. · Give the hint at about 4 min. · Fast finishers: Spicy: Write the one sentence Noura must remember after the meeting. · Boss: Find the one number that changes the story, and build slide 1 around it. · Fallback: If PowerPoint will not open, type the 3 titles in a Word page or in a new note on your laptop. · Say: “Feel how long the thinking takes. Then we will see what AI does in 90 seconds.”"
 },
 {
 "say": "Twelve minutes for you, about ninety seconds for the machine. Now: is it right?",
@@ -183,6 +212,22 @@
 "k": "table",
 "h": "Four kinds of mistake in a polished deck.",
 "flat": "5 min. · Do: Ask which mistake would hurt most in front of the area manager. · Expect: The wrong main message. · If the room is silent: Point at the invented 92%: it is in no file."
+},
+{
+"say": "Your name is on the deck, not the tool's.",
+"do": "Read the two findings. Ask: who has received a deck like this?",
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [
+"Leinonen, Hellas and Zhang, AI-Generated Slides: Are They Good? Can Students Tell? (2026).",
+"Stanford Social Media Lab and BetterUp Labs, the “workslop” survey (2025)."
+],
+"time": "2 min",
+"t": "b1",
+"k": "list",
+"h": "Looks right is not the same as right.",
+"flat": "2 min. · Do: Read the two findings. Ask: who has received a deck like this? · Leinonen, Hellas and Zhang, AI-Generated Slides: Are They Good? Can Students Tell? (2026). · Stanford Social Media Lab and BetterUp Labs, the “workslop” survey (2025). · Say: “Your name is on the deck, not the tool's.”"
 },
 {
 "say": "It is not reading the report when it writes. It predicts.",
@@ -227,124 +272,17 @@
 "flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
-"say": null,
-"do": "Ask: why did he stop?",
-"expect": "Customer data, a free outside account.",
-"silent": "Ask what the bank's policy says about customer data.",
-"fallback": null,
-"more": [],
-"time": "08:55-09:20",
-"t": "b2",
-"k": "story",
-"h": "Block 2 · Safe AI use in a bank",
-"flat": "08:55-09:20. · Do: Ask: why did he stop? · Expect: Customer data, a free outside account. · If the room is silent: Ask what the bank's policy says about customer data."
-},
-{
-"say": "AI tools are visitors. Decide what they may see.",
-"do": "Ask: what do you show a visitor at the counter? What never leaves the vault?",
-"expect": "Brochures at the counter; customer files in the back.",
-"silent": null,
-"fallback": null,
-"more": [],
-"time": null,
-"t": "b2",
-"k": "rule",
-"h": "The front counter and the back office.",
-"flat": "Do: Ask: what do you show a visitor at the counter? What never leaves the vault? · Expect: Brochures at the counter; customer files in the back. · Say: “AI tools are visitors. Decide what they may see.”"
-},
-{
-"say": null,
-"do": "Map counter, office and vault to green, amber and red.",
-"expect": "People connect red with customer data.",
-"silent": "Ask: where does a salary list belong?",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "b2",
-"k": "term",
-"h": "Sort the data before you paste.",
-"flat": "Do: Map counter, office and vault to green, amber and red. · Expect: People connect red with customer data. · If the room is silent: Ask: where does a salary list belong?"
-},
-{
-"say": null,
-"do": "Read one example from each card.",
-"expect": "Questions about Copilot inside Microsoft 365: amber, if the bank approves it.",
-"silent": "Ask where a board paper marked confidential goes.",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "b2",
-"k": "cards",
-"h": "Green, amber, red: sort before you type.",
-"flat": "Do: Read one example from each card. · Expect: Questions about Copilot inside Microsoft 365: amber, if the bank approves it. · If the room is silent: Ask where a board paper marked confidential goes."
-},
-{
-"say": "Before you paste anything, look at the light.",
-"do": "Read each card aloud. The room calls the answer, then tap the card.",
-"expect": "Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers.",
-"silent": null,
-"fallback": "Read the answers from the backup table.",
-"more": [],
-"time": "5 min",
-"t": "b2",
-"k": "sort",
-"h": "Green, amber or red? Tap a card.",
-"flat": "5 min. · Do: Read each card aloud. The room calls the answer, then tap the card. · Expect: Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers. · Fallback: Read the answers from the backup table. · Say: “Before you paste anything, look at the light.”"
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b2",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
-"say": "The story stays. The person disappears.",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "7 items replaced: Customer name (Mr. Faisal Al-Enezi); Customer name (Mrs. Hessa Al-Kandari); Account number (0412-338871-001); Account number (0412-559204-002); Civil ID (289041501234); Mobile number (+965 9988 7766); Salary (KWD 2,350 a month).",
-"silent": null,
-"fallback": "Pairs who finish early check each other's memo.",
-"more": [
-"Give the hint at about 3 min.",
-"Fast finishers have an extra task on the slide."
-],
-"time": "8 min work, then share",
-"t": "b2",
-"k": "task",
-"h": "Your turn 1.3: Make a memo safe before AI sees it (8 min, on your own)",
-"flat": "8 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 7 items replaced: Customer name (Mr. Faisal Al-Enezi); Customer name (Mrs. Hessa Al-Kandari); Account number (0412-338871-001); Account number (0412-559204-002); Civil ID (289041501234); Mobile number (+965 9988 7766); Salary (KWD 2,350 a month). · Give the hint at about 3 min. · Fast finishers have an extra task on the slide. · Fallback: Pairs who finish early check each other's memo. · Say: “The story stays. The person disappears.”"
-},
-{
-"say": null,
-"do": "Ask who found all seven.",
-"expect": "Most miss the mobile number or the salary.",
-"silent": "Point at the civil ID line.",
-"fallback": null,
-"more": [],
-"time": "2 min",
-"t": "b2",
-"k": "table",
-"h": "Seven items. All gone.",
-"flat": "2 min. · Do: Ask who found all seven. · Expect: Most miss the mobile number or the salary. · If the room is silent: Point at the civil ID line."
-},
-{
 "say": "You will hear these in every presentation course. Some are false.",
 "do": "Everyone stands. Hands up for fact, hands down for myth.",
 "expect": null,
 "silent": null,
 "fallback": null,
 "more": [],
-"time": "09:35-10:35",
+"time": "08:55-09:55",
 "t": "b3",
 "k": "rule",
 "h": "What does research really say?",
-"flat": "09:35-10:35. · Do: Everyone stands. Hands up for fact, hands down for myth. · Say: “You will hear these in every presentation course. Some are false.”"
+"flat": "08:55-09:55. · Do: Everyone stands. Hands up for fact, hands down for myth. · Say: “You will hear these in every presentation course. Some are false.”"
 },
 {
 "say": null,
@@ -411,7 +349,7 @@
 "time": "10 min",
 "t": "b3",
 "k": "widget",
-"h": "Demo 1.4: Slide autopsy: the Columbia slide",
+"h": "Demo 1.3: Slide autopsy: the Columbia slide",
 "flat": "10 min. · Do: Pairs read the recreated slide for 2 minutes. Find the line that matters most, then press Reveal. · Expect: The last, smallest line: the foam was about 1,920 cubic inches against 3 in the tests, about 640 times larger. The title says the opposite of what it means. · In February 2003 the Space Shuttle Columbia broke up on its way home. Foam had hit the wing at launch. · Engineers saw this slide during the flight. · Fallback: Read the slide aloud and ask the room to vote on the most important line. · Say: “This slide was shown to NASA engineers in 2003. Find the line that should have stopped the room.”"
 },
 {
@@ -460,13 +398,13 @@
 "silent": "Ask: what does the reader learn from “Q3 Deposits”?",
 "fallback": null,
 "more": [
-"Garner and Alley found students understood more from slides built this way."
+"Garner and Alley (2013) found students understood more from slides built this way. It is still the main direct test of headline slides, and later studies agree for complex ideas."
 ],
 "time": null,
 "t": "b3",
 "k": "term",
 "h": "The title states the finding.",
-"flat": "Do: Read both titles. Ask which one a busy manager prefers. · Expect: The headline: it saves them the work. · Garner and Alley found students understood more from slides built this way. · If the room is silent: Ask: what does the reader learn from “Q3 Deposits”?"
+"flat": "Do: Read both titles. Ask which one a busy manager prefers. · Expect: The headline: it saves them the work. · Garner and Alley (2013) found students understood more from slides built this way. It is still the main direct test of headline slides, and later studies agree for complex ideas. · If the room is silent: Ask: what does the reader learn from “Q3 Deposits”?"
 },
 {
 "say": null,
@@ -512,20 +450,20 @@
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
 "expect": "Three rebuilt slides with headlines like: “Online account opening launched in August and app downloads grew”; “Salmiya customers wait twice as long as Jabriya”; “Q3 deposits grew to KWD 171.0 million, but Salmiya fell”.",
 "silent": null,
-"fallback": "Teams without a laptop sketch on A3 paper.",
+"fallback": "A team with a laptop problem works on one shared laptop.",
 "more": [
 "Give the hint at about 5 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Turn the cluttered 17-bar chart into one clean chart with one highlighted point. · Boss: Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better."
 ],
 "time": "17 min work, then share",
 "t": "b3",
 "k": "task",
-"h": "Your turn 1.4: Makeover battle: rebuild 3 bad slides (17 min, teams of 4)",
-"flat": "17 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Three rebuilt slides with headlines like: “Online account opening launched in August and app downloads grew”; “Salmiya customers wait twice as long as Jabriya”; “Q3 deposits grew to KWD 171.0 million, but Salmiya fell”. · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · Fallback: Teams without a laptop sketch on A3 paper. · Say: “Use the evidence, not taste: one message, a headline that says it, less text.”"
+"h": "Your turn 1.3: Makeover battle: rebuild 3 bad slides (17 min, teams of 4)",
+"flat": "17 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Three rebuilt slides with headlines like: “Online account opening launched in August and app downloads grew”; “Salmiya customers wait twice as long as Jabriya”; “Q3 deposits grew to KWD 171.0 million, but Salmiya fell”. · Give the hint at about 5 min. · Fast finishers: Spicy: Turn the cluttered 17-bar chart into one clean chart with one highlighted point. · Boss: Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better. · Fallback: A team with a laptop problem works on one shared laptop. · Say: “Use the evidence, not taste: one message, a headline that says it, less text.”"
 },
 {
 "say": "The winner is the slide you understood fastest.",
-"do": "Hand out two dots per person. Read the winning headline aloud.",
+"do": "After the walk, name each team. People raise a hand for the two slides they understood fastest. Read the winning headline aloud.",
 "expect": "The winner has the shortest headline and one picture.",
 "silent": null,
 "fallback": null,
@@ -533,8 +471,8 @@
 "time": "5 min",
 "t": "b3",
 "k": "timer",
-"h": "Walk the wall. Vote with dots.",
-"flat": "5 min. · Do: Hand out two dots per person. Read the winning headline aloud. · Expect: The winner has the shortest headline and one picture. · Say: “The winner is the slide you understood fastest.”"
+"h": "Walk the room. Vote with your hands.",
+"flat": "5 min. · Do: After the walk, name each team. People raise a hand for the two slides they understood fastest. Read the winning headline aloud. · Expect: The winner has the shortest headline and one picture. · Say: “The winner is the slide you understood fastest.”"
 },
 {
 "say": null,
@@ -543,11 +481,11 @@
 "silent": "Tell your own story of being stopped.",
 "fallback": null,
 "more": [],
-"time": "10:35-11:40",
+"time": "10:10-11:15",
 "t": "b4",
 "k": "story",
-"h": "Block 4 · Story before slides",
-"flat": "10:35-11:40. · Do: Ask: who has been stopped on slide 4? · Expect: Several hands. · If the room is silent: Tell your own story of being stopped."
+"h": "Block 3 · Story before slides",
+"flat": "10:10-11:15. · Do: Ask: who has been stopped on slide 4? · Expect: Several hands. · If the room is silent: Tell your own story of being stopped."
 },
 {
 "say": "Watch the shape, not the speaker.",
@@ -564,7 +502,7 @@
 },
 {
 "say": "Your slide titles should read like headlines.",
-"do": "Hold up a newspaper or show a news site.",
+"do": "Show a news site on the screen.",
 "expect": "The headline gives the result, not the method.",
 "silent": null,
 "fallback": null,
@@ -573,7 +511,7 @@
 "t": "b4",
 "k": "rule",
 "h": "A newspaper puts the news in the headline.",
-"flat": "Do: Hold up a newspaper or show a news site. · Expect: The headline gives the result, not the method. · Say: “Your slide titles should read like headlines.”"
+"flat": "Do: Show a news site on the screen. · Expect: The headline gives the result, not the method. · Say: “Your slide titles should read like headlines.”"
 },
 {
 "say": null,
@@ -613,7 +551,7 @@
 "time": "3 to 4 min",
 "t": "b4",
 "k": "player",
-"h": "Prompt playback, Demo 1.5: Claude finds the storyline in a report",
+"h": "Prompt playback, Demo 1.4: Claude finds the storyline in a report",
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: 8 headline titles that open with Salmiya deposits fell 12% after the refit, give the evidence and end with the ask, each with the line from the report behind it. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup storyline on the screen. · Say: “Claude reads 2 pages in seconds. It still needs you to tell it who the reader is and what they must decide.”"
 },
 {
@@ -650,13 +588,13 @@
 "fallback": "Anyone stuck starts from liwan-storyline-sample.docx and adapts it.",
 "more": [
 "Give the hint at about 8 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes."
 ],
 "time": "25 min work, then share",
 "t": "b4",
 "k": "task",
-"h": "Your turn 1.5: Build your storyline before any slide (25 min, on your own)",
-"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone. · Give the hint at about 8 min. · Fast finishers have an extra task on the slide. · Fallback: Anyone stuck starts from liwan-storyline-sample.docx and adapts it. · Say: “If your partner cannot retell it from the titles, the deck will not work either.”"
+"h": "Your turn 1.4: Build your storyline before any slide (25 min, on your own)",
+"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone. · Give the hint at about 8 min. · Fast finishers: Spicy: Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes. · Fallback: Anyone stuck starts from liwan-storyline-sample.docx and adapts it. · Say: “If your partner cannot retell it from the titles, the deck will not work either.”"
 },
 {
 "say": null,
@@ -691,11 +629,11 @@
 "silent": "Assign the teams by table.",
 "fallback": null,
 "more": [],
-"time": "12:05-13:15",
+"time": "11:40-12:50",
 "t": "b5",
 "k": "story",
-"h": "Block 5 · Tool face-off",
-"flat": "12:05-13:15. · Do: Form three teams of about 7. Name a driver in each. · Expect: People ask which tool is best. · If the room is silent: Assign the teams by table."
+"h": "Block 4 · Tool face-off",
+"flat": "11:40-12:50. · Do: Form three teams of about 7. Name a driver in each. · Expect: People ask which tool is best. · If the room is silent: Assign the teams by table."
 },
 {
 "say": null,
@@ -724,7 +662,7 @@
 "time": "3 to 4 min",
 "t": "b5",
 "k": "player",
-"h": "Prompt playback, Demo 1.6: The same brief in three tools",
+"h": "Prompt playback, Demo 1.5: The same brief in three tools",
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: PowerPoint with Copilot: on template, generic titles. Claude: the strongest storyline and titles, plain design. Gamma: the most polished look, some invented images, export loses some styling. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup table and the three saved results. · Say: “Same brief, three tools. Look for what each one does best, and what you would have to fix.”"
 },
 {
@@ -735,13 +673,13 @@
 "fallback": "If a tool is blocked, that team works from the trainer's saved result and critiques it.",
 "more": [
 "Give the hint at about 6 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do."
 ],
 "time": "20 min work, then share",
 "t": "b5",
 "k": "task",
-"h": "Your turn 1.6: Tool face-off: three teams, one brief (20 min, three teams of about 7)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Three 5-slide drafts and a room scorecard. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety. · Give the hint at about 6 min. · Fast finishers have an extra task on the slide. · Fallback: If a tool is blocked, that team works from the trainer's saved result and critiques it. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
+"h": "Your turn 1.5: Tool face-off: three teams, one brief (20 min, three teams of about 7)",
+"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Three 5-slide drafts and a room scorecard. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety. · Give the hint at about 6 min. · Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. · Fallback: If a tool is blocked, that team works from the trainer's saved result and critiques it. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
 },
 {
 "say": "The weaknesses are the useful part.",
@@ -817,11 +755,11 @@
 "silent": null,
 "fallback": null,
 "more": [],
-"time": "13:15-13:50",
+"time": "12:50-13:25",
 "t": "b6",
 "k": "rule",
 "h": "One chart, one message.",
-"flat": "13:15-13:50. · Do: Show the Salmiya bar in red next to five gray bars. · Say: “Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.”"
+"flat": "12:50-13:25. · Do: Show the Salmiya bar in red next to five gray bars. · Say: “Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.”"
 },
 {
 "say": null,
@@ -848,7 +786,7 @@
 "time": "3 to 4 min",
 "t": "b6",
 "k": "player",
-"h": "Prompt playback, Demo 1.7: One chart, one message",
+"h": "Prompt playback, Demo 1.6: One chart, one message",
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup table and draw the chart in PowerPoint live. · Say: “The chart has one job: make the room see the drop in 10 seconds.”"
 },
 {
@@ -867,7 +805,7 @@
 {
 "say": null,
 "do": "Leave this on screen during the sprint start.",
-"expect": "People copy the list onto paper.",
+"expect": "People keep the list open in a second tab.",
 "silent": "Ask: which line will you fail first?",
 "fallback": null,
 "more": [],
@@ -875,7 +813,7 @@
 "t": "b6",
 "k": "list",
 "h": "Before you call it version 1.",
-"flat": "Do: Leave this on screen during the sprint start. · Expect: People copy the list onto paper. · If the room is silent: Ask: which line will you fail first?"
+"flat": "Do: Leave this on screen during the sprint start. · Expect: People keep the list open in a second tab. · If the room is silent: Ask: which line will you fail first?"
 },
 {
 "say": "This is version 1. Tomorrow it meets an audience.",
@@ -885,17 +823,126 @@
 "fallback": "Anyone far behind starts from liwan-storyline-sample.docx and builds 5 slides.",
 "more": [
 "Give the hint at about 9 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. · Boss: Add a 3-slide appendix that answers the 3 hardest questions Noura could ask."
 ],
 "time": "27 min work, then share",
 "t": "b6",
 "k": "task",
-"h": "Your turn 1.7: Build deck v1 (27 min, on your own)",
-"flat": "27 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Deck v1: 8 to 10 slides, full-sentence titles, one data slide with a highlighted chart, every number traceable to the source. · Give the hint at about 9 min. · Fast finishers have an extra task on the slide. · Fallback: Anyone far behind starts from liwan-storyline-sample.docx and builds 5 slides. · Say: “This is version 1. Tomorrow it meets an audience.”"
+"h": "Your turn 1.6: Build deck v1 (27 min, on your own)",
+"flat": "27 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Deck v1: 8 to 10 slides, full-sentence titles, one data slide with a highlighted chart, every number traceable to the source. · Give the hint at about 9 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. · Boss: Add a 3-slide appendix that answers the 3 hardest questions Noura could ask. · Fallback: Anyone far behind starts from liwan-storyline-sample.docx and builds 5 slides. · Say: “This is version 1. Tomorrow it meets an audience.”"
+},
+{
+"say": null,
+"do": "Ask: why did he stop?",
+"expect": "Customer data, a free outside account.",
+"silent": "Ask what the bank's policy says about customer data.",
+"fallback": null,
+"more": [
+"You have used three tools today. Now decide what each one may see."
+],
+"time": "13:25-13:50",
+"t": "b2",
+"k": "story",
+"h": "Block 6 · Safe AI use in a bank",
+"flat": "13:25-13:50. · Do: Ask: why did he stop? · Expect: Customer data, a free outside account. · You have used three tools today. Now decide what each one may see. · If the room is silent: Ask what the bank's policy says about customer data."
+},
+{
+"say": "AI tools are visitors. Decide what they may see.",
+"do": "Ask: what do you show a visitor at the counter? What never leaves the vault?",
+"expect": "Brochures at the counter; customer files in the back.",
+"silent": null,
+"fallback": null,
+"more": [],
+"time": null,
+"t": "b2",
+"k": "rule",
+"h": "The front counter and the back office.",
+"flat": "Do: Ask: what do you show a visitor at the counter? What never leaves the vault? · Expect: Brochures at the counter; customer files in the back. · Say: “AI tools are visitors. Decide what they may see.”"
+},
+{
+"say": null,
+"do": "Map counter, office and vault to green, amber and red.",
+"expect": "People connect red with customer data.",
+"silent": "Ask: where does a salary list belong?",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "b2",
+"k": "term",
+"h": "Sort the data before you paste.",
+"flat": "Do: Map counter, office and vault to green, amber and red. · Expect: People connect red with customer data. · If the room is silent: Ask: where does a salary list belong?"
+},
+{
+"say": null,
+"do": "Read one example from each card.",
+"expect": "Questions about Copilot inside Microsoft 365: amber, if the bank approves it.",
+"silent": "Ask where a board paper marked confidential goes.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "b2",
+"k": "cards",
+"h": "Green, amber, red: sort before you type.",
+"flat": "Do: Read one example from each card. · Expect: Questions about Copilot inside Microsoft 365: amber, if the bank approves it. · If the room is silent: Ask where a board paper marked confidential goes."
+},
+{
+"say": "Before you paste anything, look at the light.",
+"do": "Read each card aloud. The room calls the answer, then tap the card.",
+"expect": "Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers.",
+"silent": null,
+"fallback": "Read the answers from the backup table.",
+"more": [],
+"time": "5 min",
+"t": "b2",
+"k": "sort",
+"h": "Green, amber or red? Tap a card.",
+"flat": "5 min. · Do: Read each card aloud. The room calls the answer, then tap the card. · Expect: Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers. · Fallback: Read the answers from the backup table. · Say: “Before you paste anything, look at the light.”"
+},
+{
+"say": null,
+"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
+"expect": "Option B.",
+"silent": "ask one table to choose together, then tap their choice.",
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "b2",
+"k": "check",
+"h": "Quick check",
+"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
+},
+{
+"say": "The story stays. The person disappears.",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "7 items replaced: Customer name (Mr. Faisal Al-Enezi); Customer name (Mrs. Hessa Al-Kandari); Account number (0412-338871-001); Account number (0412-559204-002); Civil ID (289041501234); Mobile number (+965 9988 7766); Salary (KWD 2,350 a month).",
+"silent": null,
+"fallback": "Pairs who finish early check each other's memo.",
+"more": [
+"Give the hint at about 3 min.",
+"Fast finishers: Spicy: Label each of the 7 items green, amber or red, and write why in a few words. · Boss: Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays."
+],
+"time": "8 min work, then share",
+"t": "b2",
+"k": "task",
+"h": "Your turn 1.7: Make a memo safe before AI sees it (8 min, on your own)",
+"flat": "8 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 7 items replaced: Customer name (Mr. Faisal Al-Enezi); Customer name (Mrs. Hessa Al-Kandari); Account number (0412-338871-001); Account number (0412-559204-002); Civil ID (289041501234); Mobile number (+965 9988 7766); Salary (KWD 2,350 a month). · Give the hint at about 3 min. · Fast finishers: Spicy: Label each of the 7 items green, amber or red, and write why in a few words. · Boss: Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. · Fallback: Pairs who finish early check each other's memo. · Say: “The story stays. The person disappears.”"
+},
+{
+"say": null,
+"do": "Ask who found all seven.",
+"expect": "Most miss the mobile number or the salary.",
+"silent": "Point at the civil ID line.",
+"fallback": null,
+"more": [],
+"time": "2 min",
+"t": "b2",
+"k": "table",
+"h": "Seven items. All gone.",
+"flat": "2 min. · Do: Ask who found all seven. · Expect: Most miss the mobile number or the salary. · If the room is silent: Point at the civil ID line."
 },
 {
 "say": "Tomorrow the deck meets an audience.",
-"do": "Gallery walk: one dot on the strongest slide in the room.",
+"do": "Gallery walk: every deck open on its laptop. One raised hand for the strongest slide in the room.",
 "expect": null,
 "silent": "say what you will use yourself first.",
 "fallback": null,
@@ -904,7 +951,7 @@
 "t": "close",
 "k": "wrap",
 "h": "Day wrap-up",
-"flat": "13:50-14:00. · Do: Gallery walk: one dot on the strongest slide in the room. · If the room is silent: say what you will use yourself first. · Say: “Tomorrow the deck meets an audience.”"
+"flat": "13:50-14:00. · Do: Gallery walk: every deck open on its laptop. One raised hand for the strongest slide in the room. · If the room is silent: say what you will use yourself first. · Say: “Tomorrow the deck meets an audience.”"
 },
 {
 "say": "Caring is your job, not theirs.",

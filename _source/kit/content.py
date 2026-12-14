@@ -2,7 +2,7 @@
 """Single source of truth for the program shape: days, blocks, outcomes, cards, MAP test, surveys.
 AI-Powered Presentations for Professionals · CODED × Burgan Bank client workshop (approved handoff, 8 Dec 2026)."""
 import data as D
-from content_demos import SAFE, SORT, SORT_LABELS, TOOL_TABLE
+from content_demos import SAFE, SORT, SORT_LABELS, TOOL_TABLE, FILE_DRAFT, FILE_REPORT, FILE_KPI, FILE_DECK, FILE_WALLET
 
 TITLE = "AI-Powered Presentations for Professionals"
 SUBTITLE = "Build clear, persuasive decks with PowerPoint, Claude and Gamma, backed by what research says works"
@@ -53,19 +53,19 @@ OUTCOMES = ["I can turn a raw report into a storyline of headline titles before 
 DAYS = {
 1: {"title": "From raw material to a first draft", "claim": "AI is fast, not smart. You are the editor.",
     "sub": "Find the message, check what AI gets wrong, apply what research says about slides, and build deck v1 in the right tool.",
-    "brief": "Day 1 starts with a deck the area manager needs by 10:00. You see what AI builds in 90 seconds and what it gets wrong. You sort bank data into green, amber and red, and learn what research says makes a good slide. Then you build a storyline before any slide, compare three tools on one brief, and finish with deck v1.",
+    "brief": "Day 1 starts with a deck the area manager needs by 10:00. You see what AI builds in 90 seconds and what it gets wrong. You learn what research says makes a good slide, build a storyline before any slide, compare three tools on one brief and build deck v1. You end by sorting bank data into green, amber and red, now that you know the tools.",
     "artifact": "Deck v1: 8 to 10 slides with headline titles and one data slide",
     "blocks": [("08:00-08:10", "Welcome and tool check", "Sign in to PowerPoint, Claude and Gamma"),
                ("08:10-08:20", "Pre-MAP test", "10 minutes. Scan the QR code. It also checks your laptop"),
-               ("08:20-08:55", "Block 1 · The 15-minute deck", "A weak and a strong prompt · Task 1.1 · an AI deck in 90 seconds"),
-               ("08:55-09:20", "Block 2 · Safe AI use in a bank", "Green, amber, red · Task 1.3"),
-               ("09:20-09:35", "Break", ""),
-               ("09:35-10:35", "Block 3 · What science says makes a good slide", "Myth or fact, the Columbia slide, Mayer's rules · Task 1.4"),
-               ("10:35-11:40", "Block 4 · Story before slides", "Answer first and SCQA · Task 1.5"),
-               ("11:40-12:05", "Lunch and Dhuhr break", ""),
-               ("12:05-13:15", "Block 5 · Tool face-off", "PowerPoint with Copilot, Claude and Gamma · Task 1.6"),
-               ("13:15-13:50", "Block 6 · Build sprint", "One chart, one message · Task 1.7"),
-               ("13:50-14:00", "Wrap and the hook for Day 2", "Dot vote on the strongest slide")],
+               ("08:20-08:55", "Block 1 · The 15-minute deck", "A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds"),
+               ("08:55-09:55", "Block 2 · What science says makes a good slide", "Myth or fact, the Columbia slide, Mayer's rules · Task 1.3"),
+               ("09:55-10:10", "Break", ""),
+               ("10:10-11:15", "Block 3 · Story before slides", "Answer first and SCQA · Task 1.4"),
+               ("11:15-11:40", "Lunch and Dhuhr break", ""),
+               ("11:40-12:50", "Block 4 · Tool face-off", "PowerPoint with Copilot, Claude and Gamma · Task 1.5"),
+               ("12:50-13:25", "Block 5 · Build sprint", "One chart, one message · Task 1.6"),
+               ("13:25-13:50", "Block 6 · Safe AI use in a bank", "Green, amber, red, now that you know the tools · Task 1.7"),
+               ("13:50-14:00", "Wrap and the hook for Day 2", "Gallery vote on the strongest slide")],
     "outcomes": ["Check an AI deck against its source and <b>find what is wrong</b>.",
                  "Sort bank data into <b>green, amber or red</b>, and remove sensitive data first.",
                  "Apply <b>research-based slide rules</b>: one message, a headline title, less text.",
@@ -128,7 +128,7 @@ CHEAT = [("Part 1 · The 5-step AI deck workflow", "From raw material to a talk"
           [(a, b, c, "") for a, b, c in WORKFLOW], "AI drafts the deck. You own the message."),
          ("Part 2 · The evidence checklist", "What research says makes a good slide", "Seven rules, each with its source.",
           [(a, b, "", c) for a, b, c in EVIDENCE], "One message, a headline title, less text."),
-         ("Part 3 · Prompts that work", "Copy, then change the details", "Each one has a role, a task, an audience and a format.",
+         ("Part 3 · Prompts that work", "Copy, then change the details", "Each one gives a goal, context, a source and expectations.",
           [("Storyline", "From a report", "Read the attached report. Build 6 to 10 headline titles, answer first, ending with the ask. Use only facts from the report.", "Then read the titles alone."),
            ("Headline rewrite", "From a topic title", "Rewrite this slide title as a full sentence under 12 words that states the main finding: [title and slide text]", "Keep the numbers."),
            ("CFO challenge", "Before the meeting", "You are a skeptical CFO. Ask the 5 hardest questions about the attached deck. Do not answer them.", "Fix slides, prepare short answers."),
@@ -163,13 +163,13 @@ CONFIDENCE = OUTCOMES
 MAP = [
  # Day 1 (8)
  {"q": "A colleague asks AI to turn the card unit's annual review into slides. The deck looks finished. What should they do before sending it?", "o": ["Trace each figure and claim back to the annual review", "Ask the AI to make the design look more premium", "Add a note that the slides were made with AI help", "Send it to a peer and ask if it looks professional"], "a": 0, "day": 1, "topic": "Check the AI draft", "where": "Day 1 · Block 1 · Demo 1.2 mistake hunt"},
- {"q": "A loan application file has civil IDs, incomes and phone numbers. You want an AI tool to summarize the common reasons for rejection. What is the safe first step?", "o": ["Upload it to a free AI account, then delete the chat afterward", "State in the prompt that the file is confidential", "Remove personal details, then use only a bank-approved tool", "Copy only the first page so less data is exposed"], "a": 2, "day": 1, "topic": "Safe use", "where": "Day 1 · Block 2 · green, amber, red and Task 1.3"},
- {"q": "A slide about card spending is titled “Card Spending Trends”. Which rewrite follows the assertion-evidence approach?", "o": ["Card Spending Trends and Analysis, January to June 2026", "Overview of Card Spending by Category", "Card Spending: Key Figures", "Travel spending on cards rose after the summer offer"], "a": 3, "day": 1, "topic": "Headline titles", "where": "Day 1 · Block 3 · assertion-evidence"},
- {"q": "A trainer shows a slide with a full paragraph and reads it out word for word. What does research on multimedia learning predict?", "o": ["Learning improves, since the message arrives in two forms", "People remember less than with a picture and speech", "Nothing changes, since the words are the same", "Learning improves for people who sit far from the screen"], "a": 1, "day": 1, "topic": "Mayer's rules", "where": "Day 1 · Block 3 · coherence, signaling, redundancy"},
- {"q": "You must brief the CEO on a 25-page audit in a 5-minute slot. According to the Pyramid Principle, what do you say first?", "o": ["The scope of the audit and the teams involved", "A list of every area the audit covered", "The main conclusion and what you recommend", "The background of the department under audit"], "a": 2, "day": 1, "topic": "Answer first", "where": "Day 1 · Block 4 · the Pyramid Principle and SCQA"},
- {"q": "You must pull the key arguments from a long policy paper and test them with tough objections before any slide exists. Which tool fits this step best?", "o": ["Gamma, which turns pasted text into a styled deck", "Claude, which can read the whole paper and push back", "PowerPoint Designer, which suggests slide layouts", "Excel, which can list and sort the arguments in a table"], "a": 1, "day": 1, "topic": "Choose the tool", "where": "Day 1 · Block 5 · tool face-off"},
- {"q": "A compliance team needs slides in the bank's own PowerPoint template, and the files must stay in the bank's Microsoft 365. Which option fits?", "o": ["Copilot inside PowerPoint, starting from the bank template", "Gamma, then download the result as a PowerPoint file for editing", "Claude on a personal account, then copy the text across", "A free online slide maker with a similar theme"], "a": 0, "day": 1, "topic": "Choose the tool", "where": "Day 1 · Block 5 · tool face-off and the scorecard"},
- {"q": "You want a committee to notice that one product line missed its target while the others met theirs. Which visual works best?", "o": ["A radar chart of all product lines together", "A table of targets and results, sorted alphabetically", "A bar chart with that one product in a strong color", "A stacked chart of sales by product and month"], "a": 2, "day": 1, "topic": "One chart, one message", "where": "Day 1 · Block 6 · Demo 1.7"},
+ {"q": "A loan application file has civil IDs, incomes and phone numbers. You want an AI tool to summarize the common reasons for rejection. What is the safe first step?", "o": ["Upload it to a free AI account, then delete the chat afterward", "State in the prompt that the file is confidential", "Remove personal details, then use only a bank-approved tool", "Copy only the first page so less data is exposed"], "a": 2, "day": 1, "topic": "Safe use", "where": "Day 1 · Block 6 · green, amber, red and Task 1.7"},
+ {"q": "A slide about card spending is titled “Card Spending Trends”. Which rewrite follows the assertion-evidence approach?", "o": ["Card Spending Trends and Analysis, January to June 2026", "Overview of Card Spending by Category", "Card Spending: Key Figures", "Travel spending on cards rose after the summer offer"], "a": 3, "day": 1, "topic": "Headline titles", "where": "Day 1 · Block 2 · assertion-evidence"},
+ {"q": "A trainer shows a slide with a full paragraph and reads it out word for word. What does research on multimedia learning predict?", "o": ["Learning improves, since the message arrives in two forms", "People remember less than with a picture and speech", "Nothing changes, since the words are the same", "Learning improves for people who sit far from the screen"], "a": 1, "day": 1, "topic": "Mayer's rules", "where": "Day 1 · Block 2 · coherence, signaling, redundancy"},
+ {"q": "You must brief the CEO on a 25-page audit in a 5-minute slot. According to the Pyramid Principle, what do you say first?", "o": ["The scope of the audit and the teams involved", "A list of every area the audit covered", "The main conclusion and what you recommend", "The background of the department under audit"], "a": 2, "day": 1, "topic": "Answer first", "where": "Day 1 · Block 3 · the Pyramid Principle and SCQA"},
+ {"q": "You must pull the key arguments from a long policy paper and test them with tough objections before any slide exists. Which tool fits this step best?", "o": ["Gamma, which turns pasted text into a styled deck", "Claude, which can read the whole paper and push back", "PowerPoint Designer, which suggests slide layouts", "Excel, which can list and sort the arguments in a table"], "a": 1, "day": 1, "topic": "Choose the tool", "where": "Day 1 · Block 4 · tool face-off"},
+ {"q": "A compliance team needs slides in the bank's own PowerPoint template, and the files must stay in the bank's Microsoft 365. Which option fits?", "o": ["Copilot inside PowerPoint, starting from the bank template", "Gamma, then download the result as a PowerPoint file for editing", "Claude on a personal account, then copy the text across", "A free online slide maker with a similar theme"], "a": 0, "day": 1, "topic": "Choose the tool", "where": "Day 1 · Block 4 · tool face-off and the scorecard"},
+ {"q": "You want a committee to notice that one product line missed its target while the others met theirs. Which visual works best?", "o": ["A radar chart of all product lines together", "A table of targets and results, sorted alphabetically", "A bar chart with that one product in a strong color", "A stacked chart of sales by product and month"], "a": 2, "day": 1, "topic": "One chart, one message", "where": "Day 1 · Block 5 · Demo 1.6"},
  # Day 2 (6)
  {"q": "You present the same new-app results to the IT steering committee, then to the call-center supervisors. What should change?", "o": ["The template and fonts, to suit each department", "The level of detail and the action you ask each group for", "Nothing, since the results are the same for both", "The number of slides, so each group gets a shorter deck"], "a": 1, "day": 2, "topic": "Audience", "where": "Day 2 · Block 1 · the audience map"},
  {"q": "You open a talk to the risk committee about late loan payments. Which first line works best?", "o": ["“Hello everyone, I work in collections and I will share our update.”", "“I have 15 slides, so let us move quickly.”", "“I would like to thank the committee for this opportunity.”", "“One loan in six is now paid late, and the number is rising.”"], "a": 3, "day": 2, "topic": "Hooks", "where": "Day 2 · Block 2 · Demo 2.2 hooks"},
@@ -182,7 +182,7 @@ MAP_KEY = " · ".join(f"{i} {'abcd'[q['a']]}" for i, q in enumerate(MAP, 1))
 assert MAP_KEY == "1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c", MAP_KEY
 
 # ------------------------------------------------------------------ the approved slide plan (the validator checks the decks against it)
-SLIDES = {1: 68, 2: 52}
+SLIDES = {1: 71, 2: 52}
 
 # ------------------------------------------------------------------ MAP tests and the final survey (CODED portal)
 PORTAL = "https://platform.joincoded.com/sv/"
@@ -231,7 +231,7 @@ CARD = {"lede": "<b>Before you paste anything into an AI tool, sort it.</b> The 
 
 LESSON_INTRO = "CODED × Burgan Bank client workshop. 20 bank staff who present inside or outside the bank, mixed level, no design or AI background. Story: Liwan Bank (fictional)."
 RUNBOOK_PREFLIGHT = ["Sign in to claude.ai, gamma.app and PowerPoint on the presenting laptop. Check whether the Copilot button shows in PowerPoint.",
-                     "Run the brief prompt in all three tools the day before, and keep the three results open in three tabs (Demo 1.6).",
+                     "Run the brief prompt in all three tools the day before, and keep the three results open in three tabs (Demo 1.5).",
                      "Open this runbook, the backup results and the answer key on your own screen.",
                      "Copy today's sample files to the presenting laptop and to a USB stick.",
                      "Load the TED clips on ted.com at the start times in the facilitator kit. Check the sound.",
@@ -243,18 +243,18 @@ FACILITATOR = [
     "Gamma: participants create a free account in the first 10 minutes. Free exports carry a Made by Gamma badge.",
     "Ask participants to bring one deck they present often, with all sensitive data removed. Anyone without one uses Liwan Bank."])]),
  ("room", "Room and teams", "pre-flight", [("ol", [
-    "Five tables of four, facing the screen. Teams of 4 for Tasks 1.4 and 2.4.",
-    "Task 1.6: three tool teams of about 7 (PowerPoint with Copilot, Claude, Gamma). Write the teams on the board.",
+    "Five tables of four, facing the screen. Teams of 4 for Tasks 1.3 and 2.4.",
+    "Task 1.5: three tool teams of about 7 (PowerPoint with Copilot, Claude, Gamma). Write the teams on the board.",
     "Day 2 trios for Task 2.3: mix tables so people hear new colleagues.",
-    "Print one safe-use card, one cheat sheet and three feedback cards per person. Dot stickers for the votes."])]),
+    "Nothing to print. Every file, card and vote is on the laptops and the site. Votes are by raised hands."])]),
  ("showcase", "Final showcase plan", "Day 2 · 12:05 to 13:35", [("ul", [
     "20 people × (3 minutes talk + 1 minute feedback) = 80 minutes, with a 10-minute buffer.",
     "Set the order at the break. Load every deck on the presenting laptop, or use one shared folder.",
-    "A timekeeper shows cards at 1 minute and 0. Stop at 3:00.",
-    "Peer vote with dots in three categories: clearest story, best visual, strongest close.",
+    "The timer slide runs on the screen. A timekeeper calls 1 minute left. Stop at 3:00.",
+    "Peer vote by raised hands in three categories: clearest story, best visual, strongest close.",
     "If time is short, cut Task 2.4 (Block 4) first, never the showcase."])]),
  ("clips", "TED clips", "play from ted.com", [("table", [["Clip", "Where", "Play"],
-    ["Nancy Duarte, The secret structure of great talks", "Day 1 · Block 4", "About 3 minutes: the part where she draws the shape, what is and what could be"],
+    ["Nancy Duarte, The secret structure of great talks", "Day 1 · Block 3", "About 3 minutes: the part where she draws the shape, what is and what could be"],
     ["Uri Hasson, This is your brain on communication", "Day 2 · Block 1", "About 3 minutes: the brain scans of a speaker and listeners"],
     ["Will Stephen, How to sound smart in your TEDx talk", "Day 2 · Block 2", "The first 2 minutes"],
     ["Julian Treasure, How to speak so that people want to listen", "Day 2 · Block 2", "About 2 minutes: the vocal toolbox (register, pace, pitch, silence)"]]),
@@ -263,11 +263,65 @@ FACILITATOR = [
     ["Gamma or claude.ai is blocked on bank laptops", "Use the trainer laptop and pairs.", "Work from the backup results and critique them."],
     ["No Copilot license", "Aya demos Copilot; the PowerPoint team uses Designer and Claude.", "Show the saved Copilot result."],
     ["A free account hits its limit", "Pair with a neighbor.", "Continue from the backup result."],
-    ["No internet", "Phone hotspot.", "Printed files, backups and the decks work offline."]])]),
+    ["No internet", "Phone hotspot.", "Download every sample file and backup to the trainer laptop the day before. The decks work offline."]])]),
 ]
 
 # The two browser labs were folded into the lab page (Demo 1.2 and Task 2.4 cards), so every task lives in one place.
 LABS = {}
+
+# Extra exercises for fast finishers, on the lab page after the last block (Aya, 2026-12-14; engine patch in pages.py and staff.py).
+# Numbered across the workshop: Day 1 has 1 to 4, Day 2 has 5 to 8. Answers go only to the staff answer keys.
+_HEAD_DRILL = [("Q3 Deposits", f"Total deposits grew to {D.kwd(D.TOTAL_Q3)} million, but Salmiya fell {D.SALMIYA_PCT}%"),
+               ("Salmiya Branch", D.KEY_HEADLINE),
+               ("New Accounts", f"Sharq opened the most new accounts: {D.NEW_ACC_Q3['Sharq']} in Q3"),
+               ("Wait Times", f"Salmiya customers wait longest: {D.WAIT_Q3['Salmiya']} minutes on average"),
+               ("Jabriya", f"Jabriya grew fastest: deposits up {D.pct('Jabriya')}% in Q3"),
+               ("Jahra Update", "Jahra still has one teller post open"),
+               ("Win-back Campaign", f"A {D.kwd(D.WINBACK_COST, 0)} campaign can win back {D.kwd(D.WINBACK_TARGET)} million"),
+               ("Next Steps", "Approve the Salmiya win-back campaign to start on 4 January")]
+EXTRAS = {
+ 1: [{"n": 1, "title": "Fix the AI first draft", "tool": "PowerPoint", "minutes": 10, "files": [FILE_DRAFT, FILE_REPORT],
+      "steps": [f"Download {FILE_DRAFT} and {FILE_REPORT}. Open both.", "Find 4 mistakes in the draft: check every title and number against the report.", "Fix each slide in PowerPoint. Write one line in the notes: what was wrong."],
+      "hint": "Check the numbers first. Then ask of each title: does it say what the reader should learn?", "after": "Compare your 4 with a neighbor.",
+      "answer": [("table", [["Mistake", "The draft says", "Why it is wrong"]] + [list(r) for r in D.AI_MISTAKES])]},
+     {"n": 2, "title": "Headline drill: 8 titles in 8 minutes", "tool": "PowerPoint or Word", "minutes": 8, "files": [FILE_REPORT],
+      "steps": ["Rewrite each topic title as a headline: a full sentence, under 12 words, with one finding from the report.",
+                "The 8 titles: " + ", ".join(t for t, _h in _HEAD_DRILL) + ".", "Read your 8 headlines alone, top to bottom. Do they tell a story?"],
+      "hint": "Every headline needs a verb and, if you can, a number.", "after": "Pick your best 3 and read them to a neighbor.",
+      "answer": [("table", [["Topic title", "A model headline"]] + [[t, h] for t, h in _HEAD_DRILL])]},
+     {"n": 3, "title": "Brief it three ways", "tool": "Claude", "minutes": 12, "files": [FILE_REPORT],
+      "steps": [f"Open 3 new chats in claude.ai. Attach {FILE_REPORT} in each.", "Chat 1: ask for “a storyline for my Q3 update”, nothing more.",
+                "Chat 2: add the goal and the context: who reads it and what they must decide.", "Chat 3: add the source rule (NOT IN SOURCE) and what good looks like. Compare the three answers."],
+      "hint": "Look at slide 1 in each answer. Which one leads with the main message?", "after": "Write one line: what made the biggest difference?",
+      "answer": [("ul", ["Chat 1: topic titles, and often an invented or missing number.", "Chat 2: better order for the reader, but numbers still need checking.",
+                         f"Chat 3: answer first ({D.KEY_HEADLINE}), the line from the report behind each title, and gaps marked NOT IN SOURCE."])]},
+     {"n": 4, "title": "Chart makeover from the KPI file", "tool": "Excel or PowerPoint", "minutes": 12, "files": [FILE_KPI],
+      "steps": [f"Download {FILE_KPI}. Open it in Excel.", "Build one chart that shows one point about Salmiya. Gray for every other branch, one strong color for Salmiya.",
+                "Give it a headline title that states the point. Paste it on a slide."],
+      "hint": "One chart, one message. Remove the legend if the title and the color say it all.", "after": "Add it to deck v1 if it is better than your data slide.",
+      "answer": [("ul", ["A line chart of deposits Jan to Nov, Salmiya highlighted, dipping in July and August during the refit.", f"Title close to “{D.KEY_HEADLINE}”.", "No 3D, no legend, no more than one strong color."])]}],
+ 2: [{"n": 5, "title": "Audience switch: the branch staff version", "tool": "Claude or your deck tool", "minutes": 12, "files": [FILE_DECK],
+      "steps": ["Open your own deck, or download the sample deck.", "Make a 3-slide version for the branch staff, not the CFO.", "Change the ask: what should the staff do next week?"],
+      "hint": "Staff care about what changes for them and their customers, not the budget.", "after": "Read your 3 titles to a neighbor.",
+      "answer": [("ul", ["Slide 1: what happened at Salmiya, in one line.", "Slide 2: what the campaign means for customers and staff.", "Slide 3: one action for next week, for example call 10 lapsed customers each."])]},
+     {"n": 6, "title": "Objection drill", "tool": "Claude", "minutes": 12, "files": [FILE_DECK],
+      "steps": ["Attach your deck, or the sample deck, in a new Claude chat.", f"Ask: “List the 5 hardest objections {D.CFO.split()[0]}, the CFO, could raise. Do not answer them.”",
+                "Answer each one in 2 sentences, with a number from your deck.", "Add one backup slide for the hardest objection."],
+      "hint": "An answer with a number and an owner beats a long answer.", "after": "Ask a neighbor to read you the hardest one.",
+      "answer": [("ul", [f"Typical objections: the cost ({D.kwd(D.WINBACK_COST, 0)}), the return ({D.kwd(D.WINBACK_TARGET)} million), why Salmiya and not others, the risk that customers do not come back, and who owns the result.",
+                         "A good answer has a number and names an owner and a date."])]},
+     {"n": 7, "title": "The 60-second version", "tool": "Your deck and a timer", "minutes": 8, "files": [],
+      "steps": ["Start a 60-second timer on your phone or laptop.", "Say your whole deck: the hook, one number, the ask and the date.", "Do it again. Cut one sentence each time until it fits."],
+      "hint": "If it does not fit in 60 seconds, your main message is not clear yet.", "after": "Say it to a neighbor without notes.",
+      "answer": [("ul", ["A good 60-second version has one hook, one number and one ask with a date.", "No agenda and no thank-you slide."])]},
+     {"n": 8, "title": "Wallet memo, round 2: pitch it to the CFO", "tool": "Any tool", "minutes": 15, "files": [FILE_WALLET],
+      "steps": [f"Open {FILE_WALLET} again.", f"Rebuild slide 1 of your team's deck for {D.CFO.split()[0]}, the CFO: what does he need first?",
+                "Write the 3 questions he will ask, and answer each from the memo. Write NOT IN MEMO where the memo has no answer."],
+      "hint": "A CFO looks for the money first: the cost, the return and when it pays back.", "after": "Compare your 3 questions with another team.",
+      "answer": [("ul", [f"Slide 1: approve the pilot and {D.kwd(D.WALLET['budget'], 0)} for year 1, with break-even in {D.WALLET['break_even']}.",
+                         "Likely questions: how the break-even was worked out (NOT IN MEMO), what the cashback costs (NOT IN MEMO), and what happens if the regulator says no.",
+                         f"Good answers quote the memo: {D.WALLET['users_y1']:,} users in year 1, the pilot with {D.WALLET['pilot']}."])]}],
+}
 
 # ------------------------------------------------------------------ portal surveys (bilingual; the only Arabic in the workshop)
 CLIENT_AR = "بنك برقان"

@@ -196,13 +196,13 @@
 "fallback": "Anyone without deck v1 uses liwan-deck-v1-sample.pptx.",
 "more": [
 "Give the hint at about 6 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it."
 ],
 "time": "20 min work, then share",
 "t": "c1",
 "k": "task",
 "h": "Your turn 2.1: Hot seat: answer the CFO (20 min, in pairs)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person fixes 3 slides and has 5 short answers ready. · Give the hint at about 6 min. · Fast finishers have an extra task on the slide. · Fallback: Anyone without deck v1 uses liwan-deck-v1-sample.pptx. · Say: “Short answers win. If you need a long answer, the slide is missing something.”"
+"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person fixes 3 slides and has 5 short answers ready. · Give the hint at about 6 min. · Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Fallback: Anyone without deck v1 uses liwan-deck-v1-sample.pptx. · Say: “Short answers win. If you need a long answer, the slide is missing something.”"
 },
 {
 "say": null,
@@ -334,13 +334,13 @@
 "fallback": "Anyone without their own deck uses the Liwan storyline.",
 "more": [
 "Give the hint at about 5 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask."
 ],
 "time": "15 min work, then share",
 "t": "c2",
 "k": "task",
 "h": "Your turn 2.2: Rewrite your opening and your close (15 min, on your own)",
-"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 5 min. · Fast finishers have an extra task on the slide. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”"
+"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 5 min. · Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”"
 },
 {
 "say": null,
@@ -396,7 +396,7 @@
 },
 {
 "say": null,
-"do": "Hand out the cards. Walk through the four areas.",
+"do": "Ask everyone to open the card file. Walk through the four areas.",
 "expect": "People ask about scoring: there is no score.",
 "silent": "Fill one card live for a volunteer's opening.",
 "fallback": null,
@@ -405,7 +405,7 @@
 "t": "c3",
 "k": "table",
 "h": "Four things to listen for.",
-"flat": "5 min. · Do: Hand out the cards. Walk through the four areas. · Expect: People ask about scoring: there is no score. · If the room is silent: Fill one card live for a volunteer's opening."
+"flat": "5 min. · Do: Ask everyone to open the card file. Walk through the four areas. · Expect: People ask about scoring: there is no score. · If the room is silent: Fill one card live for a volunteer's opening."
 },
 {
 "say": null,
@@ -441,13 +441,13 @@
 "fallback": "If a trio runs late, cut the feedback to 2 minutes each.",
 "more": [
 "Give the hint at about 8 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute."
 ],
 "time": "25 min work, then share",
 "t": "c3",
 "k": "task",
 "h": "Your turn 2.3: Practice trios with feedback cards (25 min, trios)",
-"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask. · Give the hint at about 8 min. · Fast finishers have an extra task on the slide. · Fallback: If a trio runs late, cut the feedback to 2 minutes each. · Say: “Feedback is a gift with a structure: what worked, what to change, where I got lost.”"
+"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask. · Give the hint at about 8 min. · Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Fallback: If a trio runs late, cut the feedback to 2 minutes each. · Say: “Feedback is a gift with a structure: what worked, what to change, where I got lost.”"
 },
 {
 "say": null,
@@ -522,13 +522,13 @@
 "fallback": "If time is short, teams pitch the storyline only.",
 "more": [
 "Give the hint at about 6 min.",
-"Fast finishers have an extra task on the slide."
+"Fast finishers: Spicy: Add one native chart built from the memo's numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer."
 ],
 "time": "20 min work, then share",
 "t": "c4",
 "k": "task",
 "h": "Your turn 2.4: Cold brief: a new memo, 20 minutes (20 min, teams of 4)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000. · Give the hint at about 6 min. · Fast finishers have an extra task on the slide. · Fallback: If time is short, teams pitch the storyline only. · Say: “New material, same method. This is how you know you can do it alone.”"
+"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000. · Give the hint at about 6 min. · Fast finishers: Spicy: Add one native chart built from the memo's numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Fallback: If time is short, teams pitch the storyline only. · Say: “New material, same method. This is how you know you can do it alone.”"
 },
 {
 "say": null,
@@ -571,7 +571,7 @@
 },
 {
 "say": null,
-"do": "Name the timekeeper. Show the cards.",
+"do": "Name the timekeeper. Show the timer slide.",
 "expect": "Nervous laughter.",
 "silent": "Go first as a model if nobody volunteers.",
 "fallback": null,
@@ -580,7 +580,7 @@
 "t": "c5",
 "k": "table",
 "h": "Twenty talks. Ninety minutes.",
-"flat": "Do: Name the timekeeper. Show the cards. · Expect: Nervous laughter. · If the room is silent: Go first as a model if nobody volunteers."
+"flat": "Do: Name the timekeeper. Show the timer slide. · Expect: Nervous laughter. · If the room is silent: Go first as a model if nobody volunteers."
 },
 {
 "say": null,
@@ -612,7 +612,7 @@
 },
 {
 "say": null,
-"do": "Hand out three dots per person. Count while the post-MAP runs.",
+"do": "Read out the shortlist for each award. People raise one hand per award. Count before the post-MAP.",
 "expect": "Clear winners in at least two categories.",
 "silent": null,
 "fallback": null,
@@ -620,8 +620,8 @@
 "time": null,
 "t": "c5",
 "k": "cards",
-"h": "Three awards. Your dots decide.",
-"flat": "Do: Hand out three dots per person. Count while the post-MAP runs. · Expect: Clear winners in at least two categories."
+"h": "Three awards. Your votes decide.",
+"flat": "Do: Read out the shortlist for each award. People raise one hand per award. Count before the post-MAP. · Expect: Clear winners in at least two categories."
 },
 {
 "say": "Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.",

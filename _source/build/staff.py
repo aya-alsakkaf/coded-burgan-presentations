@@ -76,7 +76,7 @@ def lesson_plan(recs):
         inner = blocks_html([("p", f"<b>{e(Dd['claim'])}</b> · {len(recs[d])} slides · {tot} minutes on the agenda. You build: {e(Dd['artifact'])}."),
                              ("table", [["Time", "Min", "Block", "What happens"]] + rows)])
         trs = [[f'<b>{e(v["card"])}</b>', e(v["title"]), (f'{v["minutes"]} min · {e(v["solo"])}' + (f' · {v["points"]} points' if v.get("points") else "")) if v.get("hands_on") else "in the slide",
-                ", ".join(f"<code>{e(f)}</code>" for f in v["files"]) or "none", e(v["deliverable"] or v["point"]), " · ".join(e(x) for x in v["stretch"]) or "none"] for _k, v in day_demos(d)]
+                ", ".join(f"<code>{e(f)}</code>" for f in v["files"]) or "none", e(v["deliverable"] or v["point"]), (" · ".join(f"{e(l)}: {e(t)}" for l, t in v["levels"]) or " · ".join(e(x) for x in v["stretch"])) or "none"] for _k, v in day_demos(d)]
         for rng, nm, segs in wk.SEGMENTS.get(d, []):
             inner += blocks_html([("h", f"{rng} · {nm} · minutes inside the session"), ("table", [["Time", "Min", "Block"]] + [[t, m, x] for t, m, x in segs] + [["", f"<b>{sum(m for _t, m, _x in segs)}</b>", "<b>Total</b>"]])])
         inner += blocks_html([("h", "Demos and tasks"), ("table", [["Card", "What", "Time", "Files", "Deliverable", "Finished early?"]] + trs)])
@@ -120,7 +120,7 @@ def runbook(d):
               + (f'<div class="say"><span class="ic">▶</span><span class="t"><span class="lbl">Say</span>“{e(v["say"])}”</span></div>' if v["say"] else "")
               + f'<ol class="steps">{steps}</ol>' + (f'<div class="plabel">{"Prompts: paste in this order" if wk.AI else "Templates"}</div>{chips}' if chips else "")
               + f'<div class="expect"><span class="lbl">What you should see</span>{e(v["expected"])}</div>'
-              + (f'<div class="point"><span class="ic">+</span><span class="t"><span class="lbl">Finished early</span>{" · ".join(e(x) for x in v["stretch"])}</span></div>' if v["stretch"] else "")
+              + (f'<div class="point"><span class="ic">+</span><span class="t"><span class="lbl">Finished early</span>{" · ".join(f"{e(l)}: {e(t)}" for l, t in v["levels"]) or " · ".join(e(x) for x in v["stretch"])}</span></div>' if (v["levels"] or v["stretch"]) else "")
               + f'<div class="point fail"><span class="ic">!</span><span class="t"><span class="lbl">If it fails</span>{e(v["fallback"])} The result is on the backup results page.</span></div>'
               + dl(v["files"]) + f'<div class="point"><span class="ic">◆</span><span class="t"><span class="lbl">Land this</span>{e(v["point"])}</span></div></div>\n')
     return shell(f"Day {d} · Demo runbook", b + "</main>\n")
@@ -137,13 +137,18 @@ def backups(d):
 def answer_key(d, recs):
     tasks = [(k, v) for k, v in day_demos(d) if v.get("hands_on")]
     checks = [r for r in recs[d] if r["kind"] == "check"]
-    tabs = [(f"t{v['skill']}", f"Task {v['skill']}") for _k, v in tasks] + [("checks", "Quick checks")] + ([("mapkey", "MAP key")] if d == wk.LAST else [])
+    extras = opt("EXTRAS", {}).get(d, [])
+    tabs = [(f"t{v['skill']}", f"Task {v['skill']}") for _k, v in tasks] + ([("extras", "Extra exercises")] if extras else []) + [("checks", "Quick checks")] + ([("mapkey", "MAP key")] if d == wk.LAST else [])
     b = bar(f"Day {d}", "Answer keys", tabs) + '<main><div class="intro"><b>Trainer only.</b> Every task answer and every quick-check answer. Participant pages give hints, never these answers.</div>'
     for _k, v in tasks:
         inner = (f'<div class="card lab"><span class="tag">{e(v["card"])} · {v["minutes"]} min · {e(v["solo"])}' + (f' · {v["points"]} points' if v.get("points") else "") + f'</span><h3>{e(v["title"])}</h3>'
                  f'<div class="meta">{", ".join(e(f) for f in v["files"]) or "No file"}</div><div class="hint"><span class="lbl">Hint (the participant pages show this)</span>{e(v["hint"])}</div>'
                  f'<div class="ans"><span class="lbl">Answer</span>{blocks_html(v["answer"] or v["backup"])}</div></div>')
         b += sec(f"t{v['skill']}", f"Task {v['skill']}", v["deliverable"], "", inner)
+    if extras:
+        inner = "".join(f'<div class="card lab"><span class="tag">Exercise {x["n"]} · {x["minutes"]} min · {e(x["tool"])}</span><h3>{e(x["title"])}</h3>'
+                        f'<div class="hint"><span class="lbl">Hint (the lab page shows this)</span>{e(x["hint"])}</div><div class="ans"><span class="lbl">Answer</span>{blocks_html(x["answer"])}</div></div>' for x in extras)
+        b += sec("extras", "Extra exercises", f"{len(extras)} on the lab page", "For people who finish a task early. The lab page has the steps, never these answers.", inner)
     rows = [["Slide", "Question", "Answer"]] + [[r["n"], e(r["question"]), f"<b>{e(r['answer'])}</b>"] for r in checks]
     b += sec("checks", "Quick checks", f"{len(checks)} in the deck", "Each quick check shows the right answer in green after the first tap.", blocks_html([("table", rows)]))
     if d == wk.LAST:

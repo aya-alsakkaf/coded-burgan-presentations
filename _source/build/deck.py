@@ -213,9 +213,11 @@ def task(sid, topic, did, title=None, steps=None, n=None):
     d = DEMOS[did]; mins = d["minutes"]; solo = d["solo"]
     st = steps or wk.task_steps(d)
     pts = f' · {d["points"]} points' if d.get("points") else ""
-    fin = f'<p class="wk-more"><b>Finished early?</b> {e(" ".join(d["stretch"]))}</p>' if d["stretch"] else ""
+    lvl_line = f'{" and ".join(l for l, _t in d["levels"])} levels are on your {wk.SHEET["name"].lower()} page.' if d["levels"] else ""
+    fin = (f'<p class="wk-more"><b>Finished early?</b> {e(lvl_line)}</p>' if d["levels"]
+           else f'<p class="wk-more"><b>Finished early?</b> {e(" ".join(d["stretch"]))}</p>' if d["stretch"] else "")
     ex_ = table(["Weak prompt", "Your rewrite"], [[f"“{e(a)}”", "…"] for a in d["examples"]], "wk-table--tight") if d.get("examples") else ""
-    kit = [d["card"], solo, d["tool"], title, d["hint"], " ".join(d["stretch"])] + list(d["files"]) + list(st) + list(d.get("examples", []))
+    kit = [d["card"], solo, d["tool"], title, d["hint"], lvl_line or " ".join(d["stretch"])] + list(d["files"]) + list(st) + list(d.get("examples", []))
     chrome = ["Your turn", "Finished early?", "What to look for", "Weak prompt", "Your rewrite", "points"] + TIMER_WORDS
     if wk.AI and d["prompts"]:
         tl = sum(len(t) for _l, t in d["prompts"])
@@ -239,7 +241,8 @@ def task(sid, topic, did, title=None, steps=None, n=None):
              f'    <ol class="cd-steps">{steps_html}</ol>\n    {ex_}{panel}\n  </div>')
     base = {"time": f"{mins} min work, then share", "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
             "expect": d["expected"], "more": [f"Give the hint at about {max(3, mins // 3)} min."], "fallback": d["fallback"], "say": d["say"]}
-    if d["stretch"]: base["more"].append("Fast finishers have an extra task on the slide.")
+    if d["levels"]: base["more"].append("Fast finishers: " + " · ".join(f"{l}: {t}" for l, t in d["levels"]))
+    elif d["stretch"]: base["more"].append("Fast finishers have an extra task on the slide.")
     kit += [topics(STATE["day"]).get(topic, "")]
     chrome += ["Where we are"] + flow(STATE["day"])[0]
     return _slide(section("cd-slide--split cd-slide--exercise", inner, f"Your turn {d['skill']}", sid=sid, dur=mins * 60), sid, "task", f"Your turn {d['skill']}", topic,

@@ -62,7 +62,7 @@
 "PowerPoint: open a blank deck. Look for the Copilot button.",
 "Claude: open claude.ai and sign in.",
 "Gamma: open gamma.app and create a free account.",
-"The site: open the workshop page for today's files."
+"The site: open today's lab page. Use only the Liwan files until Block 6."
 ],
 "chrome": []
 },
@@ -114,25 +114,25 @@
 "10 minutes. Scan the QR code. It also checks your laptop",
 "08:20-08:55",
 "Block 1 · The 15-minute deck",
-"A weak and a strong prompt · Task 1.1 · an AI deck in 90 seconds",
-"08:55-09:20",
-"Block 2 · Safe AI use in a bank",
-"Green, amber, red · Task 1.3",
-"09:35-10:35",
-"Block 3 · What science says makes a good slide",
-"Myth or fact, the Columbia slide, Mayer's rules · Task 1.4",
-"10:35-11:40",
-"Block 4 · Story before slides",
-"Answer first and SCQA · Task 1.5",
-"12:05-13:15",
-"Block 5 · Tool face-off",
-"PowerPoint with Copilot, Claude and Gamma · Task 1.6",
-"13:15-13:50",
-"Block 6 · Build sprint",
-"One chart, one message · Task 1.7",
+"A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds",
+"08:55-09:55",
+"Block 2 · What science says makes a good slide",
+"Myth or fact, the Columbia slide, Mayer's rules · Task 1.3",
+"10:10-11:15",
+"Block 3 · Story before slides",
+"Answer first and SCQA · Task 1.4",
+"11:40-12:50",
+"Block 4 · Tool face-off",
+"PowerPoint with Copilot, Claude and Gamma · Task 1.5",
+"12:50-13:25",
+"Block 5 · Build sprint",
+"One chart, one message · Task 1.6",
+"13:25-13:50",
+"Block 6 · Safe AI use in a bank",
+"Green, amber, red, now that you know the tools · Task 1.7",
 "13:50-14:00",
 "Wrap and the hook for Day 2",
-"Dot vote on the strongest slide"
+"Gallery vote on the strongest slide"
 ],
 "chrome": [
 "The shape of Day"
@@ -165,29 +165,29 @@
 "topic": "b1",
 "kit": [
 "Opener · the same report",
-"Same tool. Same report. Two prompts.",
+"Same tool. Same report. One brief.",
 "liwan-branch-report-q3-2026.docx",
 "Make a presentation from this report.",
 "Claude",
 "AI is fast, not smart.",
-"Same tool, same report. You decide the message.",
+"No magic words. Give it the goal, the context, the source and what good looks like.",
 "1. Q3 Branch Performance",
 "2. Overview · 3. Deposits · 4. New Accounts",
 "5. Customer Experience · 6. Next Steps",
 "Topics, not findings",
 "No main message",
 "Who decides what?",
-"Role",
-"You are a senior analyst in Branch Performance at Liwan Bank. You write for busy senior managers.",
-"Task",
-"Read the attached Q3 branch report. Find the one main message and build a storyline: 6 to 10 slide titles, each a full sentence that states a finding. Use only facts from the report.",
-"Audience",
-"The reader is Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next.",
-"Format",
-"Answer first: the main message as slide 1, then the evidence, then the ask. A numbered list of titles, under 15 words each. After the list, quote the line in the report behind each title.",
+"Goal",
+"Build a storyline for my Q3 branch update: 6 to 10 slide titles, each a full sentence that states one finding.",
+"Context",
+"I present to Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next, so she needs the main message first.",
+"Source",
+"Use only the attached Q3 branch report. If something is not in the report, write NOT IN SOURCE.",
+"Expectations",
+"Slide 1 is the main message, then the evidence, then the ask. Keep each title under 15 words. After the list, quote the line in the report behind each title.",
 "Part",
-"Weak deck",
-"Strong deck",
+"Vague ask",
+"Briefed ask",
 "Slide 1",
 "“Q3 Branch Performance”",
 "“Salmiya deposits fell 12% after the refit”",
@@ -241,6 +241,40 @@
 },
 {
 "n": 9,
+"id": "b1brief",
+"kind": "list",
+"title": "No magic words. Give it what only you know.",
+"topic": "b1",
+"kit": [
+"Block 1 · brief it like a colleague",
+"No magic words. Give it what only you know.",
+"Then keep talking: the first answer is a draft.",
+"Goal: what you need, in one line.",
+"Context: who it is for, and what they must decide.",
+"Source: the file or facts to use, and nothing else.",
+"Expectations: what good looks like: length, tone, format."
+],
+"chrome": []
+},
+{
+"n": 10,
+"id": "b1talk",
+"kind": "list",
+"title": "The first answer is a draft.",
+"topic": "b1",
+"kit": [
+"Block 1 · keep the conversation going",
+"The first answer is a draft.",
+"You still check every number yourself.",
+"Let it interview you: “Before you start, ask me the 3 questions you need answered.”",
+"Say why: “Keep it to 6 slides, because I have 10 minutes.”",
+"Allow “I don't know”: “If the report does not say it, write NOT IN SOURCE.”",
+"Follow up: narrow it, ask why, ask it to check its numbers."
+],
+"chrome": []
+},
+{
+"n": 11,
 "id": "b1story",
 "kind": "story",
 "title": "Block 1 · The 15-minute deck",
@@ -250,7 +284,7 @@
 "Monday, 08:25",
 "The report is two pages. The key finding is buried on page 2. Noura has 10 minutes in her meeting and must decide what to do next.",
 "Find the message before you make a slide.",
-"Plan a deck by hand, then check what AI builds.",
+"Plan a deck without AI, then check what AI builds.",
 "01"
 ],
 "chrome": [
@@ -259,7 +293,7 @@
 ]
 },
 {
-"n": 10,
+"n": 12,
 "id": "b1task",
 "kind": "task",
 "title": "Your turn 1.1",
@@ -267,15 +301,15 @@
 "kit": [
 "Task 1.1",
 "on your own",
-"Paper and pen",
+"A blank PowerPoint deck, no AI",
 "Read the whole report, including page 2, before you write a title.",
-"Write the one sentence Noura must remember after the meeting.",
+"Spicy and Boss levels are on your lab page.",
 "liwan-branch-report-q3-2026.docx",
 "Download liwan-branch-report-q3-2026.docx and open it. You have 12 minutes.",
-"Plan 3 slides for Noura, the area manager: write each title and sketch what is on it.",
-"No AI. Paper, pen and the report.",
-"3 slide titles and one sketch, on paper.",
-"Your turn: plan a deck by hand in 12 minutes.",
+"Plan 3 slides for Noura, the area manager: type each title on a blank slide and add a rough sketch: a shape, a chart or 3 words.",
+"No AI. Only you, the report and a blank deck.",
+"3 slide titles and one rough sketch, in a blank PowerPoint deck.",
+"Your turn: plan a deck without AI in 12 minutes.",
 "Block 1 · The 15-minute deck"
 ],
 "chrome": [
@@ -301,7 +335,7 @@
 ]
 },
 {
-"n": 11,
+"n": 13,
 "id": "b1race",
 "kind": "timer",
 "title": "AI builds the same deck. Time it.",
@@ -309,7 +343,7 @@
 "kit": [
 "Demo 1.2 · the race",
 "AI builds the same deck. Time it.",
-"Gamma gets the weak prompt and the report. Watch the clock. Then we check every line."
+"Gamma gets the vague ask and the report. Watch the clock. Then we check every line."
 ],
 "chrome": [
 "+1 min",
@@ -320,7 +354,7 @@
 ]
 },
 {
-"n": 12,
+"n": 14,
 "id": "b1hunt",
 "kind": "sort",
 "title": "Matches the report, or a mistake?",
@@ -344,7 +378,7 @@
 ]
 },
 {
-"n": 13,
+"n": 15,
 "id": "b1four",
 "kind": "table",
 "title": "Four kinds of mistake in a polished deck.",
@@ -372,7 +406,23 @@
 "chrome": []
 },
 {
-"n": 14,
+"n": 16,
+"id": "b1res",
+"kind": "list",
+"title": "Looks right is not the same as right.",
+"topic": "b1",
+"kit": [
+"Block 1 · the research",
+"Looks right is not the same as right.",
+"Unchecked AI work costs time and trust.",
+"2026: students rated AI-made lecture slides as good as human ones, and could not tell which were AI. One tool's slides were very incomplete.",
+"2025: 40% of 1,150 desk workers got low-effort AI work in one month. Each case took about 2 hours to fix.",
+"About half then saw the sender as less capable and reliable."
+],
+"chrome": []
+},
+{
+"n": 17,
 "id": "b1llm",
 "kind": "llm",
 "title": "It writes by guessing the next word.",
@@ -441,7 +491,7 @@
 ]
 },
 {
-"n": 15,
+"n": 18,
 "id": "b1t1",
 "kind": "term",
 "title": "Fluent and wrong.",
@@ -460,7 +510,7 @@
 ]
 },
 {
-"n": 16,
+"n": 19,
 "id": "b1chk",
 "kind": "check",
 "title": "Quick check",
@@ -481,214 +531,20 @@
 ]
 },
 {
-"n": 17,
-"id": "b2story",
-"kind": "story",
-"title": "Block 2 · Safe AI use in a bank",
-"topic": "b2",
-"kit": [
-"Block 2 · Safe AI use in a bank",
-"Monday, 09:00",
-"Bader wants a slide on a customer complaint. He copies the memo, with two customer names and an account number, into a free AI account. Then he stops.",
-"The slide might be good. The decision is wrong.",
-"Sort any material into green, amber or red before you use AI.",
-"02"
-],
-"chrome": [
-"The starting point",
-"By the end of this block:"
-]
-},
-{
-"n": 18,
-"id": "b2an",
-"kind": "rule",
-"title": "The front counter and the back office.",
-"topic": "b2",
-"kit": [
-"Block 2 · the picture",
-"The front counter and the back office.",
-"Some things you show any visitor. Some stay behind the door. Some never leave the vault."
-],
-"chrome": []
-},
-{
-"n": 19,
-"id": "b2t1",
-"kind": "term",
-"title": "Sort the data before you paste.",
-"topic": "b2",
-"kit": [
-"Block 2 · the idea",
-"Sort the data before you paste.",
-"Data classification",
-"Every piece of material has a level: public, internal or confidential. The level decides which tool may see it.",
-"Like the counter, the office and the vault…",
-"…green, amber and red tell you which tool, if any.",
-"The bank's policy comes first."
-],
-"chrome": [
-"The idea"
-]
-},
-{
 "n": 20,
-"id": "b2cards",
-"kind": "cards",
-"title": "Green, amber, red: sort before you type.",
-"topic": "b2",
-"kit": [
-"Block 2 · the safe-use card",
-"Green, amber, red: sort before you type.",
-"When you are not sure, treat it as red.",
-"Green",
-"Go ahead",
-"Public or fictional data. Your own wording and ideas.",
-"The Liwan sample files · A public annual report · Your own slide titles with no bank figures",
-"Amber",
-"Approved tool, minimum data",
-"Internal content, only in a tool the bank approved, with names and numbers removed.",
-"An internal update with no customer data · Branch totals with no names",
-"Red",
-"Never in an outside AI tool",
-"Customer data, account numbers, civil IDs, salaries, confidential board material.",
-"A customer complaint with names · A salary list · Board papers marked confidential"
-],
-"chrome": []
-},
-{
-"n": 21,
-"id": "b2sort",
-"kind": "sort",
-"title": "Green, amber or red? Tap a card.",
-"topic": "b2",
-"kit": [
-"Demo 1.3 · the sort",
-"Green, amber or red? Tap a card.",
-"Turn the Liwan sample report into a storyline",
-"Paste a customer complaint with the customer's name and account number",
-"Rewrite your own slide titles to make them shorter",
-"Summarize an internal branch update in a bank-approved tool, no customer data",
-"Upload the salary list to make a chart for HR",
-"Ask for chart ideas for branch totals with no names, in an approved tool",
-"Paste board papers marked confidential into a free AI account",
-"Ask for three hooks for a talk on a public topic",
-"Green · go ahead",
-"Amber · approved tool, no names",
-"Red · never in an outside tool"
-],
-"chrome": [
-"tap to reveal"
-]
-},
-{
-"n": 22,
-"id": "b2chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b2",
-"kit": [
-"You want Copilot, which the bank approves, to suggest a layout for team targets with no names. Which color?",
-"Green: any tool is fine",
-"Amber: the approved tool, with names removed",
-"Red: never"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 23,
-"id": "b2task",
-"kind": "task",
-"title": "Your turn 1.3",
-"topic": "b2",
-"kit": [
-"Task 1.3",
-"on your own",
-"Word, by hand",
-"There are 7 items: 2 names, 2 account numbers, a civil ID, a mobile number and a salary.",
-"Write the one question you would ask Compliance before you use a real complaint in a deck.",
-"liwan-memo-to-anonymize.docx",
-"Download liwan-memo-to-anonymize.docx and open it in Word.",
-"Find every item that identifies a customer or is personal.",
-"Replace each one with a neutral label, for example [Customer A] or [removed].",
-"Keep the story: what happened and why it matters.",
-"A safe version of the memo with 7 items replaced.",
-"Your turn: make a memo safe before AI sees it.",
-"Block 2 · Safe AI use in a bank"
-],
-"chrome": [
-"Your turn",
-"Finished early?",
-"What to look for",
-"Weak prompt",
-"Your rewrite",
-"points",
-"+1 min",
-"Reset",
-"Your time",
-"min",
-"Time",
-"You hand in",
-"Where we are",
-"B1",
-"B2",
-"B3",
-"B4",
-"B5",
-"B6"
-]
-},
-{
-"n": 24,
-"id": "b2deb",
-"kind": "table",
-"title": "Seven items. All gone.",
-"topic": "b2",
-"kit": [
-"Task 1.3 · debrief",
-"Seven items. All gone.",
-"Remove the person. Keep the point.",
-"Item",
-"Replace with",
-"Customer name",
-"[Customer A]",
-"Customer name",
-"[Customer B]",
-"Account number",
-"[account]",
-"Account number",
-"[account]",
-"Civil ID",
-"[removed]",
-"Mobile number",
-"[removed]",
-"Salary",
-"[salary band]"
-],
-"chrome": []
-},
-{
-"n": 25,
 "id": "b3myth",
 "kind": "rule",
 "title": "What does research really say?",
 "topic": "b3",
 "kit": [
-"Block 3 · myth or fact?",
+"Block 2 · myth or fact?",
 "What does research really say?",
 "Four claims you have heard about presentations. Vote: myth or fact."
 ],
 "chrome": []
 },
 {
-"n": 26,
+"n": 21,
 "id": "b3m1",
 "kind": "check",
 "title": "Quick check",
@@ -707,7 +563,7 @@
 ]
 },
 {
-"n": 27,
+"n": 22,
 "id": "b3m2",
 "kind": "check",
 "title": "Quick check",
@@ -726,7 +582,7 @@
 ]
 },
 {
-"n": 28,
+"n": 23,
 "id": "b3m3",
 "kind": "check",
 "title": "Quick check",
@@ -745,7 +601,7 @@
 ]
 },
 {
-"n": 29,
+"n": 24,
 "id": "b3m4",
 "kind": "check",
 "title": "Quick check",
@@ -764,13 +620,13 @@
 ]
 },
 {
-"n": 30,
+"n": 25,
 "id": "b3col",
 "kind": "widget",
-"title": "Demo 1.4",
+"title": "Demo 1.3",
 "topic": "b3",
 "kit": [
-"Demo 1.4 · slide autopsy",
+"Demo 1.3 · slide autopsy",
 "Find the line that mattered.",
 "Bullets and a calm title can hide the one thing that matters.",
 "A real slide, recreated",
@@ -779,42 +635,42 @@
 "chrome": []
 },
 {
-"n": 31,
+"n": 26,
 "id": "b3caib",
 "kind": "rule",
 "title": "The danger was hidden in a bullet.",
 "topic": "b3",
 "kit": [
-"Block 3 · the lesson",
+"Block 2 · the lesson",
 "The danger was hidden in a bullet.",
 "The Columbia accident board found that a manager reading the key slide would not see it described a life-threatening situation. The fact sat in a small bullet under a reassuring title."
 ],
 "chrome": []
 },
 {
-"n": 32,
+"n": 27,
 "id": "b3an",
 "kind": "rule",
 "title": "A crowded shop window sells nothing.",
 "topic": "b3",
 "kit": [
-"Block 3 · the picture",
+"Block 2 · the picture",
 "A crowded shop window sells nothing.",
 "When everything is on show, the eye finds nothing. One product, well lit, sells."
 ],
 "chrome": []
 },
 {
-"n": 33,
+"n": 28,
 "id": "b3mayer",
 "kind": "cards",
 "title": "Three rules from multimedia research.",
 "topic": "b3",
 "kit": [
-"Block 3 · Mayer's rules",
+"Block 2 · Mayer's rules",
 "Three rules from multimedia research.",
 "Less on the slide. More in your voice.",
-"Richard Mayer, Multimedia Learning (Cambridge University Press).",
+"Mayer (2024), Educational Psychology Review: 15 principles from 200+ experiments. A 2025 meta-analysis confirms them.",
 "Coherence",
 "Cut what does not help",
 "Extra words, pictures and decoration lower what people learn.",
@@ -831,13 +687,13 @@
 "chrome": []
 },
 {
-"n": 34,
+"n": 29,
 "id": "b3t1",
 "kind": "term",
 "title": "The title states the finding.",
 "topic": "b3",
 "kit": [
-"Block 3 · the idea",
+"Block 2 · the idea",
 "The title states the finding.",
 "Assertion-evidence",
 "The title is a full sentence that says what the slide proves. The body is the evidence: a chart, a picture, a number. Not bullets.",
@@ -850,13 +706,13 @@
 ]
 },
 {
-"n": 35,
+"n": 30,
 "id": "b3swap",
 "kind": "table",
 "title": "From a topic to a finding.",
 "topic": "b3",
 "kit": [
-"Block 3 · topic to headline",
+"Block 2 · topic to headline",
 "From a topic to a finding.",
 "Pictures over bullets: people remember pictures better.",
 "Topic title",
@@ -871,13 +727,13 @@
 "chrome": []
 },
 {
-"n": 36,
+"n": 31,
 "id": "b3t2",
 "kind": "term",
 "title": "A picture beats a bullet.",
 "topic": "b3",
 "kit": [
-"Block 3 · the evidence",
+"Block 2 · the evidence",
 "A picture beats a bullet.",
 "Picture superiority",
 "People remember pictures better than the same idea in words, days later.",
@@ -890,7 +746,7 @@
 ]
 },
 {
-"n": 37,
+"n": 32,
 "id": "b3chk",
 "kind": "check",
 "title": "Quick check",
@@ -911,27 +767,27 @@
 ]
 },
 {
-"n": 38,
+"n": 33,
 "id": "b3task",
 "kind": "task",
-"title": "Your turn 1.4",
+"title": "Your turn 1.3",
 "topic": "b3",
 "kit": [
-"Task 1.4",
+"Task 1.3",
 "teams of 4",
-"PowerPoint, Claude or paper",
+"PowerPoint, with Claude if you like",
 "Ask of every line: does it support the headline? If not, cut it.",
-"Write a 2-line speaker note for your best slide: what you say that is not on the slide.",
+"Spicy and Boss levels are on your lab page.",
 "liwan-bad-slides.pptx",
 "Download liwan-bad-slides.pptx: a wall of bullets, a cluttered chart and a topic title.",
 "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
-"Rebuild the slides in PowerPoint, or sketch them on paper.",
-"Stick your best slide on the wall for the dot vote.",
+"Rebuild the slides in PowerPoint.",
+"Leave your best slide full screen on one laptop for the gallery vote.",
 "Optional: ask Claude for headline ideas",
 "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]",
 "Tool slow, or a free account at its limit? Continue from the backup.",
 "Your turn: makeover battle: rebuild 3 bad slides.",
-"Block 3 · What science says makes a good slide"
+"Block 2 · What science says makes a good slide"
 ],
 "chrome": [
 "Your turn",
@@ -960,15 +816,15 @@
 ]
 },
 {
-"n": 39,
+"n": 34,
 "id": "b3vote",
 "kind": "timer",
-"title": "Walk the wall. Vote with dots.",
+"title": "Walk the room. Vote with your hands.",
 "topic": "b3",
 "kit": [
-"Block 3 · gallery vote",
-"Walk the wall. Vote with dots.",
-"Every team's best slide is on the wall. Put your two dots on the slides you understand fastest."
+"Block 2 · gallery vote",
+"Walk the room. Vote with your hands.",
+"Every team's best slide is full screen on a laptop. Walk past each one. Then vote for the slide you understood fastest."
 ],
 "chrome": [
 "+1 min",
@@ -979,18 +835,18 @@
 ]
 },
 {
-"n": 40,
+"n": 35,
 "id": "b4story",
 "kind": "story",
-"title": "Block 4 · Story before slides",
+"title": "Block 3 · Story before slides",
 "topic": "b4",
 "kit": [
-"Block 4 · Story before slides",
+"Block 3 · Story before slides",
 "Monday, 09:40",
 "Bader has 30 findings and 10 minutes with Noura. Last quarter he started with the method. She stopped him on slide 4 and asked: “So what do you want from me?”",
 "Lead with the answer. Then prove it.",
 "Build a storyline of headline titles before any slide.",
-"04"
+"03"
 ],
 "chrome": [
 "The starting point",
@@ -998,39 +854,39 @@
 ]
 },
 {
-"n": 41,
+"n": 36,
 "id": "b4duarte",
 "kind": "rule",
 "title": "Move between what is and what could be.",
 "topic": "b4",
 "kit": [
-"Block 4 · clip · Nancy Duarte",
+"Block 3 · clip · Nancy Duarte",
 "Move between what is and what could be.",
 "Great talks contrast today with a better future, again and again, then end with a call to act."
 ],
 "chrome": []
 },
 {
-"n": 42,
+"n": 37,
 "id": "b4an",
 "kind": "rule",
 "title": "A newspaper puts the news in the headline.",
 "topic": "b4",
 "kit": [
-"Block 4 · the picture",
+"Block 3 · the picture",
 "A newspaper puts the news in the headline.",
 "You read the headline and know the story. The detail comes after, for those who want it."
 ],
 "chrome": []
 },
 {
-"n": 43,
+"n": 38,
 "id": "b4t1",
 "kind": "term",
 "title": "Start with the answer.",
 "topic": "b4",
 "kit": [
-"Block 4 · the idea",
+"Block 3 · the idea",
 "Start with the answer.",
 "The Pyramid Principle",
 "Barbara Minto's rule: put the main answer first, then the few points that support it, then the detail.",
@@ -1043,13 +899,13 @@
 ]
 },
 {
-"n": 44,
+"n": 39,
 "id": "b4scqa",
 "kind": "table",
 "title": "Four steps to the answer.",
 "topic": "b4",
 "kit": [
-"Block 4 · SCQA",
+"Block 3 · SCQA",
 "Four steps to the answer.",
 "Situation, Complication, Question, Answer.",
 "Step",
@@ -1071,24 +927,24 @@
 "chrome": []
 },
 {
-"n": 45,
+"n": 40,
 "id": "b4pp",
 "kind": "player",
-"title": "Demo 1.5 · playback",
+"title": "Demo 1.4 · playback",
 "topic": "b4",
 "kit": [
-"Demo 1.5",
+"Demo 1.4",
 "Claude finds the storyline in a report",
 "Claude",
 "Read the titles alone. Check every number against the report.",
-"Role",
-"You are a senior analyst in Branch Performance at Liwan Bank. You write for busy senior managers.",
-"Task",
-"Read the attached Q3 branch report. Find the one main message and build a storyline: 6 to 10 slide titles, each a full sentence that states a finding. Use only facts from the report.",
-"Audience",
-"The reader is Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next.",
-"Format",
-"Answer first: the main message as slide 1, then the evidence, then the ask. A numbered list of titles, under 15 words each. After the list, quote the line in the report behind each title.",
+"Goal",
+"Build a storyline for my Q3 branch update: 6 to 10 slide titles, each a full sentence that states one finding.",
+"Context",
+"I present to Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next, so she needs the main message first.",
+"Source",
+"Use only the attached Q3 branch report. If something is not in the report, write NOT IN SOURCE.",
+"Expectations",
+"Slide 1 is the main message, then the evidence, then the ask. Keep each title under 15 words. After the list, quote the line in the report behind each title.",
 "#",
 "Headline title",
 "1",
@@ -1147,13 +1003,13 @@
 ]
 },
 {
-"n": 46,
+"n": 41,
 "id": "b4cmp",
 "kind": "table",
 "title": "Topics, or a story?",
 "topic": "b4",
 "kit": [
-"Block 4 · two storylines",
+"Block 3 · two storylines",
 "Topics, or a story?",
 "Read the right column alone: it tells the story.",
 "Topic titles",
@@ -1172,7 +1028,7 @@
 "chrome": []
 },
 {
-"n": 47,
+"n": 42,
 "id": "b4chk",
 "kind": "check",
 "title": "Quick check",
@@ -1193,17 +1049,17 @@
 ]
 },
 {
-"n": 48,
+"n": 43,
 "id": "b4task",
 "kind": "task",
-"title": "Your turn 1.5",
+"title": "Your turn 1.4",
 "topic": "b4",
 "kit": [
-"Task 1.5",
+"Task 1.4",
 "on your own",
 "Claude",
 "Write the ask first, then the main message, then only the evidence that leads there.",
-"Ask Claude: “What would a CEO ask after slide 3?” Add the missing answer to your storyline.",
+"Spicy and Boss levels are on your lab page.",
 "liwan-branch-report-q3-2026.docx",
 "liwan-storyline-sample.docx",
 "Download the branch report, or use your own material in a bank-approved tool.",
@@ -1211,12 +1067,12 @@
 "Edit the titles yourself until they tell the story with no slides.",
 "Swap with a partner: they read only your titles and retell your story.",
 "Storyline prompt",
-"You are a senior analyst in Branch Performance at Liwan Bank. You write for busy senior managers. Read the attached Q3 branch report. Find the one main message and build a storyline: 6 to 10 slide titles, each a full sentence that states a finding. Use only facts from the report. The reader is Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next. Answer first: the main message as slide 1, then the evidence, then the ask. A numbered list of titles, under 15 words each. After the list, quote the line in the report behind each title.",
+"Build a storyline for my Q3 branch update: 6 to 10 slide titles, each a full sentence that states one finding. I present to Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next, so she needs the main message first. Use only the attached Q3 branch report. If something is not in the report, write NOT IN SOURCE. Slide 1 is the main message, then the evidence, then the ask. Keep each title under 15 words. After the list, quote the line in the report behind each title.",
 "Test the gaps",
 "Read my storyline as the area manager. What would you ask after slide 3? Which title is not supported by the report?",
 "Tool slow, or a free account at its limit? Continue from the backup.",
 "Your turn: build your storyline before any slide.",
-"Block 4 · Story before slides"
+"Block 3 · Story before slides"
 ],
 "chrome": [
 "Your turn",
@@ -1245,13 +1101,13 @@
 ]
 },
 {
-"n": 49,
+"n": 44,
 "id": "b4swap",
 "kind": "timer",
 "title": "Swap storylines. Retell the story.",
 "topic": "b4",
 "kit": [
-"Block 4 · headline swap",
+"Block 3 · headline swap",
 "Swap storylines. Retell the story.",
 "Give your titles to a partner. They retell your story from the titles alone. Where they get lost, fix the title."
 ],
@@ -1264,13 +1120,13 @@
 ]
 },
 {
-"n": 50,
+"n": 45,
 "id": "b4deb",
 "kind": "list",
 "title": "What a strong storyline always has.",
 "topic": "b4",
 "kit": [
-"Block 4 · debrief",
+"Block 3 · debrief",
 "What a strong storyline always has.",
 "Story before slides.",
 "Slide 1 states the main message.",
@@ -1281,18 +1137,18 @@
 "chrome": []
 },
 {
-"n": 51,
+"n": 46,
 "id": "b5story",
 "kind": "story",
-"title": "Block 5 · Tool face-off",
+"title": "Block 4 · Tool face-off",
 "topic": "b5",
 "kit": [
-"Block 5 · Tool face-off",
-"Monday, 12:05",
+"Block 4 · Tool face-off",
+"Monday, 11:40",
 "The Retail committee wants a 5-slide deck on Liwan Express, a small digital branch. Three colleagues build it in three tools. Who wins?",
 "No tool wins everything. Choose by the job.",
 "Choose between PowerPoint with Copilot, Claude and Gamma, and explain why.",
-"05"
+"04"
 ],
 "chrome": [
 "The starting point",
@@ -1300,13 +1156,13 @@
 ]
 },
 {
-"n": 52,
+"n": 47,
 "id": "b5three",
 "kind": "table",
 "title": "Three tools, three strengths.",
 "topic": "b5",
 "kit": [
-"Block 5 · three tools",
+"Block 4 · three tools",
 "Three tools, three strengths.",
 "Check every fact in every tool.",
 "PowerPoint with Copilot",
@@ -1328,24 +1184,24 @@
 "chrome": []
 },
 {
-"n": 53,
+"n": 48,
 "id": "b5pp",
 "kind": "player",
-"title": "Demo 1.6 · playback",
+"title": "Demo 1.5 · playback",
 "topic": "b5",
 "kit": [
-"Demo 1.6",
+"Demo 1.5",
 "The same brief in three tools",
 "PowerPoint with Copilot",
 "Choose the tool for the job. Check every fact against the brief.",
-"Role",
-"You are a presentation designer for the Retail Banking committee at Liwan Bank.",
-"Task",
-"Build a 5-slide deck from the attached brief for Liwan Express: the problem, the idea, the numbers, the risks, the decision we ask for.",
-"Audience",
-"Five senior managers. They have 5 minutes and must approve or reject the pilot.",
-"Format",
-"One message per slide, as a full-sentence title. Little text. One chart for the numbers. Use the bank's template if you can. Use only facts from the brief.",
+"Goal",
+"Build a 5-slide deck on Liwan Express: the problem, the idea, the numbers, the risks and the decision we need.",
+"Context",
+"It goes to the Retail Banking committee at Liwan Bank: five senior managers with 5 minutes, who must approve or reject the pilot.",
+"Source",
+"Use only the attached brief. Do not add numbers or images that are not in it.",
+"Expectations",
+"One message per slide, written as a full-sentence title. Little text and one chart for the numbers. Use the bank's template if you can.",
 "PowerPoint with Copilot",
 "Claude",
 "Gamma",
@@ -1407,27 +1263,27 @@
 ]
 },
 {
-"n": 54,
+"n": 49,
 "id": "b5task",
 "kind": "task",
-"title": "Your turn 1.6",
+"title": "Your turn 1.5",
 "topic": "b5",
 "kit": [
-"Task 1.6",
+"Task 1.5",
 "three teams of about 7",
 "Your team's tool",
 "Check every number against the brief. Tools invent numbers and images.",
-"Export the Gamma draft to PowerPoint and list what broke.",
+"Spicy and Boss levels are on your lab page.",
 "liwan-digital-branch-brief.docx",
 "Download liwan-digital-branch-brief.docx. Your team gets one tool: PowerPoint with Copilot, Claude or Gamma.",
 "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
 "Prepare a 3-minute demo: show the deck, then say honestly what the tool did well and badly.",
 "After the demos, score every tool on the scorecard.",
 "Brief prompt",
-"You are a presentation designer for the Retail Banking committee at Liwan Bank. Build a 5-slide deck from the attached brief for Liwan Express: the problem, the idea, the numbers, the risks, the decision we ask for. Five senior managers. They have 5 minutes and must approve or reject the pilot. One message per slide, as a full-sentence title. Little text. One chart for the numbers. Use the bank's template if you can. Use only facts from the brief.",
+"Build a 5-slide deck on Liwan Express: the problem, the idea, the numbers, the risks and the decision we need. It goes to the Retail Banking committee at Liwan Bank: five senior managers with 5 minutes, who must approve or reject the pilot. Use only the attached brief. Do not add numbers or images that are not in it. One message per slide, written as a full-sentence title. Little text and one chart for the numbers. Use the bank's template if you can.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
 "Your turn: tool face-off: three teams, one brief.",
-"Block 5 · Tool face-off"
+"Block 4 · Tool face-off"
 ],
 "chrome": [
 "Your turn",
@@ -1456,13 +1312,13 @@
 ]
 },
 {
-"n": 55,
+"n": 50,
 "id": "b5demos",
 "kind": "timer",
 "title": "Three minutes each. Be honest.",
 "topic": "b5",
 "kit": [
-"Block 5 · team demos",
+"Block 4 · team demos",
 "Three minutes each. Be honest.",
 "Show your deck. Then say one thing the tool did well and one thing you had to fix."
 ],
@@ -1475,13 +1331,13 @@
 ]
 },
 {
-"n": 56,
+"n": 51,
 "id": "b5score",
 "kind": "table",
 "title": "Score every tool on five things.",
 "topic": "b5",
 "kit": [
-"Block 5 · the scorecard",
+"Block 4 · the scorecard",
 "Score every tool on five things.",
 "Vote 1 to 5 on each. Data safety can veto.",
 "Criterion",
@@ -1500,7 +1356,7 @@
 "chrome": []
 },
 {
-"n": 57,
+"n": 52,
 "id": "b5chk",
 "kind": "check",
 "title": "Quick check",
@@ -1521,13 +1377,13 @@
 ]
 },
 {
-"n": 58,
+"n": 53,
 "id": "b5facts",
 "kind": "list",
 "title": "Four facts that decide the tool.",
 "topic": "b5",
 "kit": [
-"Block 5 · know before you choose",
+"Block 4 · know before you choose",
 "Four facts that decide the tool.",
 "Check the license and the policy before you choose.",
 "Copilot in PowerPoint needs a Microsoft 365 Copilot license. It can start from the bank's template and a Word file.",
@@ -1538,15 +1394,15 @@
 "chrome": []
 },
 {
-"n": 59,
+"n": 54,
 "id": "b5own",
 "kind": "timer",
 "title": "Pick your tool. Start your deck.",
 "topic": "b5",
 "kit": [
-"Block 5 · your own draft",
+"Block 4 · your own draft",
 "Pick your tool. Start your deck.",
-"Open your storyline from Task 1.5. Choose the tool for your job and build the first slides."
+"Open your storyline from Task 1.4. Choose the tool for your job and build the first slides."
 ],
 "chrome": [
 "+1 min",
@@ -1557,26 +1413,26 @@
 ]
 },
 {
-"n": 60,
+"n": 55,
 "id": "b6rule",
 "kind": "rule",
 "title": "One chart, one message.",
 "topic": "b6",
 "kit": [
-"Block 6 · Build sprint",
+"Block 5 · Build sprint",
 "One chart, one message.",
 "Highlight the point in one strong color. Gray the rest. Say the finding in the title. For change over time, use a line."
 ],
 "chrome": []
 },
 {
-"n": 61,
+"n": 56,
 "id": "b6charts",
 "kind": "cards",
 "title": "Same data. One clear chart.",
 "topic": "b6",
 "kit": [
-"Block 6 · three charts",
+"Block 5 · three charts",
 "Same data. One clear chart.",
 "Highlight the point. Gray the rest.",
 "Pie chart",
@@ -1595,24 +1451,24 @@
 "chrome": []
 },
 {
-"n": 62,
+"n": 57,
 "id": "b6pp",
 "kind": "player",
-"title": "Demo 1.7 · playback",
+"title": "Demo 1.6 · playback",
 "topic": "b6",
 "kit": [
-"Demo 1.7",
+"Demo 1.6",
 "One chart, one message",
 "Claude",
 "One chart, one message. Check the numbers in the file.",
-"Role",
-"You are a data analyst at Liwan Bank.",
-"Task",
-"Use code on the attached file liwan-branch-kpis-2026.xlsx. Make one chart that shows how Salmiya deposits moved from June to September 2026 compared with the other five branches.",
-"Audience",
-"Senior managers who will look at the chart for 10 seconds.",
-"Format",
-"One chart, one message. Highlight Salmiya in one strong color and the other branches in gray. Write the title as a full sentence that states the finding. Show the numbers you used.",
+"Goal",
+"Make one chart that shows how Salmiya deposits moved from June to September 2026 compared with the other five branches.",
+"Context",
+"Senior managers will look at it for about 10 seconds. They must see the drop at once.",
+"Source",
+"Use the attached file liwan-branch-kpis-2026.xlsx. Use code to read it, and show me the numbers you used.",
+"Expectations",
+"Salmiya in one strong color and the other branches in gray. The title is a full sentence that states the finding.",
 "Branch",
 "June",
 "September",
@@ -1687,7 +1543,7 @@
 ]
 },
 {
-"n": 63,
+"n": 58,
 "id": "b6chk",
 "kind": "check",
 "title": "Quick check",
@@ -1708,13 +1564,13 @@
 ]
 },
 {
-"n": 64,
+"n": 59,
 "id": "b6list",
 "kind": "list",
 "title": "Before you call it version 1.",
 "topic": "b6",
 "kit": [
-"Block 6 · deck v1 checklist",
+"Block 5 · deck v1 checklist",
 "Before you call it version 1.",
 "Raise your hand for a 1-to-1 check.",
 "Slide 1 states the main message.",
@@ -1725,22 +1581,22 @@
 "chrome": []
 },
 {
-"n": 65,
+"n": 60,
 "id": "b6task",
 "kind": "task",
-"title": "Your turn 1.7",
+"title": "Your turn 1.6",
 "topic": "b6",
 "kit": [
-"Task 1.7",
+"Task 1.6",
 "on your own",
 "Your chosen tool",
 "Copy your titles first. Fill the evidence second. Design last.",
-"Paste your deck into Claude with the “Check against the evidence” prompt, and fix what it finds.",
+"Spicy and Boss levels are on your lab page.",
 "liwan-branch-kpis-2026.xlsx",
 "liwan-storyline-sample.docx",
-"Open your storyline from Task 1.5, or download liwan-storyline-sample.docx.",
+"Open your storyline from Task 1.4, or download liwan-storyline-sample.docx.",
 "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.",
-"Add one data slide: one chart, one message. Reuse the Demo 1.7 chart prompt.",
+"Add one data slide: one chart, one message. Reuse the Demo 1.6 chart prompt.",
 "Check every number and claim against your source. Raise your hand for a 1-to-1 check.",
 "Build from the storyline",
 "Build one slide for each of these headline titles. Keep each title exactly as written. Under each title, add only the evidence that supports it, as one chart, one picture or at most 3 short lines. Titles: [paste your storyline]",
@@ -1748,7 +1604,7 @@
 "Check this deck against these rules: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
 "Your turn: build deck v1.",
-"Block 6 · Build sprint"
+"Block 5 · Build sprint"
 ],
 "chrome": [
 "Your turn",
@@ -1777,7 +1633,201 @@
 ]
 },
 {
+"n": 61,
+"id": "b2story",
+"kind": "story",
+"title": "Block 6 · Safe AI use in a bank",
+"topic": "b2",
+"kit": [
+"Block 6 · Safe AI use in a bank",
+"Monday, 13:25",
+"Bader wants a slide on a customer complaint. He copies the memo, with two customer names and an account number, into a free AI account. Then he stops.",
+"The slide might be good. The decision is wrong.",
+"Sort any material into green, amber or red before you use AI.",
+"06"
+],
+"chrome": [
+"The starting point",
+"By the end of this block:"
+]
+},
+{
+"n": 62,
+"id": "b2an",
+"kind": "rule",
+"title": "The front counter and the back office.",
+"topic": "b2",
+"kit": [
+"Block 6 · the picture",
+"The front counter and the back office.",
+"Some things you show any visitor. Some stay behind the door. Some never leave the vault."
+],
+"chrome": []
+},
+{
+"n": 63,
+"id": "b2t1",
+"kind": "term",
+"title": "Sort the data before you paste.",
+"topic": "b2",
+"kit": [
+"Block 6 · the idea",
+"Sort the data before you paste.",
+"Data classification",
+"Every piece of material has a level: public, internal or confidential. The level decides which tool may see it.",
+"Like the counter, the office and the vault…",
+"…green, amber and red tell you which tool, if any.",
+"The bank's policy comes first."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 64,
+"id": "b2cards",
+"kind": "cards",
+"title": "Green, amber, red: sort before you type.",
+"topic": "b2",
+"kit": [
+"Block 6 · the safe-use card",
+"Green, amber, red: sort before you type.",
+"When you are not sure, treat it as red.",
+"Green",
+"Go ahead",
+"Public or fictional data. Your own wording and ideas.",
+"The Liwan sample files · A public annual report · Your own slide titles with no bank figures",
+"Amber",
+"Approved tool, minimum data",
+"Internal content, only in a tool the bank approved, with names and numbers removed.",
+"An internal update with no customer data · Branch totals with no names",
+"Red",
+"Never in an outside AI tool",
+"Customer data, account numbers, civil IDs, salaries, confidential board material.",
+"A customer complaint with names · A salary list · Board papers marked confidential"
+],
+"chrome": []
+},
+{
+"n": 65,
+"id": "b2sort",
+"kind": "sort",
+"title": "Green, amber or red? Tap a card.",
+"topic": "b2",
+"kit": [
+"Demo 1.7 · the sort",
+"Green, amber or red? Tap a card.",
+"Turn the Liwan sample report into a storyline",
+"Paste a customer complaint with the customer's name and account number",
+"Rewrite your own slide titles to make them shorter",
+"Summarize an internal branch update in a bank-approved tool, no customer data",
+"Upload the salary list to make a chart for HR",
+"Ask for chart ideas for branch totals with no names, in an approved tool",
+"Paste board papers marked confidential into a free AI account",
+"Ask for three hooks for a talk on a public topic",
+"Green · go ahead",
+"Amber · approved tool, no names",
+"Red · never in an outside tool"
+],
+"chrome": [
+"tap to reveal"
+]
+},
+{
 "n": 66,
+"id": "b2chk",
+"kind": "check",
+"title": "Quick check",
+"topic": "b2",
+"kit": [
+"You want Copilot, which the bank approves, to suggest a layout for team targets with no names. Which color?",
+"Green: any tool is fine",
+"Amber: the approved tool, with names removed",
+"Red: never"
+],
+"chrome": [
+"Quick check",
+"A",
+"B",
+"C",
+"Correct",
+"Not quite"
+]
+},
+{
+"n": 67,
+"id": "b2task",
+"kind": "task",
+"title": "Your turn 1.7",
+"topic": "b2",
+"kit": [
+"Task 1.7",
+"on your own",
+"Word, no AI",
+"There are 7 items: 2 names, 2 account numbers, a civil ID, a mobile number and a salary.",
+"Spicy and Boss levels are on your lab page.",
+"liwan-memo-to-anonymize.docx",
+"Download liwan-memo-to-anonymize.docx and open it in Word.",
+"Find every item that identifies a customer or is personal.",
+"Replace each one with a neutral label, for example [Customer A] or [removed].",
+"Keep the story: what happened and why it matters.",
+"A safe version of the memo with 7 items replaced.",
+"Your turn: make a memo safe before AI sees it.",
+"Block 6 · Safe AI use in a bank"
+],
+"chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
+"+1 min",
+"Reset",
+"Your time",
+"min",
+"Time",
+"You hand in",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"B4",
+"B5",
+"B6"
+]
+},
+{
+"n": 68,
+"id": "b2deb",
+"kind": "table",
+"title": "Seven items. All gone.",
+"topic": "b2",
+"kit": [
+"Task 1.7 · debrief",
+"Seven items. All gone.",
+"Remove the person. Keep the point.",
+"Item",
+"Replace with",
+"Customer name",
+"[Customer A]",
+"Customer name",
+"[Customer B]",
+"Account number",
+"[account]",
+"Account number",
+"[account]",
+"Civil ID",
+"[removed]",
+"Mobile number",
+"[removed]",
+"Salary",
+"[salary band]"
+],
+"chrome": []
+},
+{
+"n": 69,
 "id": "w1",
 "kind": "wrap",
 "title": "Wrap-up",
@@ -1802,7 +1852,7 @@
 ]
 },
 {
-"n": 67,
+"n": 70,
 "id": "w1hook",
 "kind": "rule",
 "title": "Tomorrow, a room that does not care yet.",
@@ -1815,7 +1865,7 @@
 "chrome": []
 },
 {
-"n": 68,
+"n": 71,
 "id": "close1",
 "kind": "close",
 "title": "Close",
