@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-14 (later)
+- AI basics at the start of Day 1 Block 1, before the opener demo and Task 1.1: what AI is, everyday examples, AI vs machine learning vs generative AI vs LLMs, the next-word slide (moved here), how an LLM learns, and what it means for a deck. Block 1 is now 08:20-09:05 and Block 2 09:05-09:55.
+- Removed every quick-check slide from both decks (Aya does not use them). The myth-or-fact round in Block 2 stays. The Day 2 callback is now a one-line recap plus the one-line ask.
+
 ## 2026-12-14
 - Prompting reframe: "brief it like a colleague" with Microsoft's four elements (goal, context, source, expectations) replaces weak vs strong prompts and Role, Task, Audience, Format. New slides: "No magic words" and "The first answer is a draft" (interview me first, say why, allow NOT IN SOURCE, ask it to check itself). Every prompt rewritten in the four parts.
 - Levels on all 10 tasks: Basic (the steps), Spicy and Boss on the lab page. The task slide shows one line that points to the lab page. Level answers are on the staff answer keys.

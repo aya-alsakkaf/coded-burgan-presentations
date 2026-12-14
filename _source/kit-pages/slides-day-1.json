@@ -86,6 +86,7 @@
 "title": "Outcomes",
 "topic": "open",
 "kit": [
+"Explain in plain words what AI, generative AI and an LLM are, and why an LLM can sound right and be wrong.",
 "Check an AI deck against its source and find what is wrong.",
 "Sort bank data into green, amber or red, and remove sensitive data first.",
 "Apply research-based slide rules: one message, a headline title, less text.",
@@ -112,10 +113,10 @@
 "08:10-08:20",
 "Pre-MAP test",
 "10 minutes. Scan the QR code. It also checks your laptop",
-"08:20-08:55",
-"Block 1 · The 15-minute deck",
-"A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds",
-"08:55-09:55",
+"08:20-09:05",
+"Block 1 · AI basics and the 15-minute deck",
+"What AI, generative AI and LLMs are · A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds",
+"09:05-09:55",
 "Block 2 · What science says makes a good slide",
 "Myth or fact, the Columbia slide, Mayer's rules · Task 1.3",
 "10:10-11:15",
@@ -140,6 +141,202 @@
 },
 {
 "n": 7,
+"id": "b1ai0",
+"kind": "rule",
+"title": "Before the tools: what is AI, really?",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics",
+"Before the tools: what is AI, really?",
+"Ten minutes on what AI is, how a large language model writes, and what that means for your slides."
+],
+"chrome": []
+},
+{
+"n": 8,
+"id": "b1aidef",
+"kind": "term",
+"title": "AI learns patterns from data.",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics",
+"AI learns patterns from data.",
+"Artificial intelligence",
+"Computer systems that do tasks that usually need human thinking: recognize, predict, decide and create.",
+"Old software follows rules a person writes…",
+"…AI learns the patterns itself, from many examples.",
+"Same idea, more data: that is most of modern AI."
+],
+"chrome": [
+"The idea"
+]
+},
+{
+"n": 9,
+"id": "b1aiex",
+"kind": "cards",
+"title": "You already use AI every day.",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics",
+"You already use AI every day.",
+"The first two choose an answer. The third makes something new.",
+"Recognize",
+"Face unlock and cheque scanning",
+"It matches a new image to patterns it learned.",
+"Classic AI",
+"Predict",
+"Card fraud alerts",
+"It flags a payment that does not fit your usual pattern.",
+"Machine learning",
+"Create",
+"Claude, Copilot and Gamma",
+"They write new text, slides and images from your request.",
+"Generative AI"
+],
+"chrome": []
+},
+{
+"n": 10,
+"id": "b1ailayers",
+"kind": "table",
+"title": "Four words, one inside the other.",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics",
+"Four words, one inside the other.",
+"Each row sits inside the one above it.",
+"Term",
+"What it means",
+"Example",
+"AI",
+"Machines doing tasks that need human thinking",
+"A chess program, a route planner",
+"Machine learning",
+"AI that learns patterns from data, not fixed rules",
+"Card fraud detection, credit scoring",
+"Generative AI",
+"Machine learning that creates new content",
+"Images, music, slides, text",
+"Large language model (LLM)",
+"Generative AI trained on huge amounts of text",
+"The models inside Claude and Copilot"
+],
+"chrome": []
+},
+{
+"n": 11,
+"id": "b1llm",
+"kind": "llm",
+"title": "It writes by guessing the next word.",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics · how an LLM writes",
+"It writes by guessing the next word.",
+"At each step, every possible next word gets a score. The model picks one and repeats.",
+"It predicts likely words. It does not check if they are true.",
+"In the Q3 report, Salmiya deposits",
+"Percentages are illustrative.",
+"fell",
+"grew",
+"reached",
+"were",
+"moved",
+"stayed",
+"danced"
+],
+"chrome": [
+"How it writes",
+"What word comes next? Click one.",
+"Temperature",
+"balanced",
+"Pick the top word",
+"Let the AI choose",
+"Start again",
+"Step",
+"of",
+"focused",
+"creative",
+"Sentence complete",
+"It added",
+"Now it predicts again, using the whole sentence so far",
+"12%",
+"2%",
+"29.5 million.",
+"30 million.",
+"4 million.",
+"July.",
+"KWD",
+"Mars",
+"a",
+"a camel.",
+"after",
+"after the refit.",
+"again",
+"down",
+"in July.",
+"in Q3.",
+"last quarter.",
+"like a camel.",
+"lower",
+"lunch.",
+"on Mars.",
+"purple",
+"record",
+"sharply",
+"slowly",
+"the refit.",
+"the summer.",
+"this quarter.",
+"this year.",
+"upstairs",
+"wings"
+]
+},
+{
+"n": 12,
+"id": "b1aihow",
+"kind": "list",
+"title": "How an LLM learns to write.",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics",
+"How an LLM learns to write.",
+"It knows patterns, not your facts.",
+"Training: it reads a huge amount of text and learns which words tend to follow which.",
+"Tokens: it reads and writes in small pieces of words, one piece at a time.",
+"Tuning: people then teach it to follow instructions and answer helpfully.",
+"Your chat: it works from its training, plus what you type and attach. It does not know your bank."
+],
+"chrome": []
+},
+{
+"n": 13,
+"id": "b1aipres",
+"kind": "cards",
+"title": "What this means for your deck.",
+"topic": "b1",
+"kit": [
+"Block 1 · AI basics",
+"What this means for your deck.",
+"AI drafts. You decide the message and check the facts.",
+"Great at",
+"Drafting and structure",
+"A first storyline, titles, rewording, a summary in seconds.",
+"Use it",
+"Weak at",
+"Facts it was not given",
+"It can invent a number that sounds right.",
+"Check it",
+"Cannot know",
+"Your audience and your message",
+"Who decides, what matters to them, what you want them to do.",
+"Brief it"
+],
+"chrome": []
+},
+{
+"n": 14,
 "id": "b0story",
 "kind": "story",
 "title": "Block 1 · the Monday deck",
@@ -158,7 +355,7 @@
 ]
 },
 {
-"n": 8,
+"n": 15,
 "id": "ws",
 "kind": "showcase",
 "title": "Opener · weak and strong prompt",
@@ -240,7 +437,7 @@
 ]
 },
 {
-"n": 9,
+"n": 16,
 "id": "b1brief",
 "kind": "list",
 "title": "No magic words. Give it what only you know.",
@@ -257,7 +454,7 @@
 "chrome": []
 },
 {
-"n": 10,
+"n": 17,
 "id": "b1talk",
 "kind": "list",
 "title": "The first answer is a draft.",
@@ -274,7 +471,7 @@
 "chrome": []
 },
 {
-"n": 11,
+"n": 18,
 "id": "b1story",
 "kind": "story",
 "title": "Block 1 · The 15-minute deck",
@@ -293,7 +490,7 @@
 ]
 },
 {
-"n": 12,
+"n": 19,
 "id": "b1task",
 "kind": "task",
 "title": "Your turn 1.1",
@@ -310,7 +507,7 @@
 "No AI. Only you, the report and a blank deck.",
 "3 slide titles and one rough sketch, in a blank PowerPoint deck.",
 "Your turn: plan a deck without AI in 12 minutes.",
-"Block 1 · The 15-minute deck"
+"Block 1 · AI basics and the 15-minute deck"
 ],
 "chrome": [
 "Your turn",
@@ -335,7 +532,7 @@
 ]
 },
 {
-"n": 13,
+"n": 20,
 "id": "b1race",
 "kind": "timer",
 "title": "AI builds the same deck. Time it.",
@@ -354,7 +551,7 @@
 ]
 },
 {
-"n": 14,
+"n": 21,
 "id": "b1hunt",
 "kind": "sort",
 "title": "Matches the report, or a mistake?",
@@ -378,7 +575,7 @@
 ]
 },
 {
-"n": 15,
+"n": 22,
 "id": "b1four",
 "kind": "table",
 "title": "Four kinds of mistake in a polished deck.",
@@ -406,7 +603,7 @@
 "chrome": []
 },
 {
-"n": 16,
+"n": 23,
 "id": "b1res",
 "kind": "list",
 "title": "Looks right is not the same as right.",
@@ -422,76 +619,7 @@
 "chrome": []
 },
 {
-"n": 17,
-"id": "b1llm",
-"kind": "llm",
-"title": "It writes by guessing the next word.",
-"topic": "b1",
-"kit": [
-"Block 1 · why it happens",
-"It writes by guessing the next word.",
-"At each step, every possible next word gets a score. The model picks one and repeats.",
-"It predicts likely words. It does not check if they are true.",
-"In the Q3 report, Salmiya deposits",
-"Percentages are illustrative.",
-"fell",
-"grew",
-"reached",
-"were",
-"moved",
-"stayed",
-"danced"
-],
-"chrome": [
-"How it writes",
-"What word comes next? Click one.",
-"Temperature",
-"balanced",
-"Pick the top word",
-"Let the AI choose",
-"Start again",
-"Step",
-"of",
-"focused",
-"creative",
-"Sentence complete",
-"It added",
-"Now it predicts again, using the whole sentence so far",
-"12%",
-"2%",
-"29.5 million.",
-"30 million.",
-"4 million.",
-"July.",
-"KWD",
-"Mars",
-"a",
-"a camel.",
-"after",
-"after the refit.",
-"again",
-"down",
-"in July.",
-"in Q3.",
-"last quarter.",
-"like a camel.",
-"lower",
-"lunch.",
-"on Mars.",
-"purple",
-"record",
-"sharply",
-"slowly",
-"the refit.",
-"the summer.",
-"this quarter.",
-"this year.",
-"upstairs",
-"wings"
-]
-},
-{
-"n": 18,
+"n": 24,
 "id": "b1t1",
 "kind": "term",
 "title": "Fluent and wrong.",
@@ -510,28 +638,7 @@
 ]
 },
 {
-"n": 19,
-"id": "b1chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b1",
-"kit": [
-"The AI deck says “Customer satisfaction rose to 92%”. The report has no such number. What happened?",
-"Gamma found it on the bank's website",
-"The tool predicted a likely line, and nothing checked it",
-"The report must be out of date"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 20,
+"n": 25,
 "id": "b3myth",
 "kind": "rule",
 "title": "What does research really say?",
@@ -544,7 +651,7 @@
 "chrome": []
 },
 {
-"n": 21,
+"n": 26,
 "id": "b3m1",
 "kind": "check",
 "title": "Quick check",
@@ -563,7 +670,7 @@
 ]
 },
 {
-"n": 22,
+"n": 27,
 "id": "b3m2",
 "kind": "check",
 "title": "Quick check",
@@ -582,7 +689,7 @@
 ]
 },
 {
-"n": 23,
+"n": 28,
 "id": "b3m3",
 "kind": "check",
 "title": "Quick check",
@@ -601,7 +708,7 @@
 ]
 },
 {
-"n": 24,
+"n": 29,
 "id": "b3m4",
 "kind": "check",
 "title": "Quick check",
@@ -620,7 +727,7 @@
 ]
 },
 {
-"n": 25,
+"n": 30,
 "id": "b3col",
 "kind": "widget",
 "title": "Demo 1.3",
@@ -635,7 +742,7 @@
 "chrome": []
 },
 {
-"n": 26,
+"n": 31,
 "id": "b3caib",
 "kind": "rule",
 "title": "The danger was hidden in a bullet.",
@@ -648,7 +755,7 @@
 "chrome": []
 },
 {
-"n": 27,
+"n": 32,
 "id": "b3an",
 "kind": "rule",
 "title": "A crowded shop window sells nothing.",
@@ -661,7 +768,7 @@
 "chrome": []
 },
 {
-"n": 28,
+"n": 33,
 "id": "b3mayer",
 "kind": "cards",
 "title": "Three rules from multimedia research.",
@@ -687,7 +794,7 @@
 "chrome": []
 },
 {
-"n": 29,
+"n": 34,
 "id": "b3t1",
 "kind": "term",
 "title": "The title states the finding.",
@@ -706,7 +813,7 @@
 ]
 },
 {
-"n": 30,
+"n": 35,
 "id": "b3swap",
 "kind": "table",
 "title": "From a topic to a finding.",
@@ -727,7 +834,7 @@
 "chrome": []
 },
 {
-"n": 31,
+"n": 36,
 "id": "b3t2",
 "kind": "term",
 "title": "A picture beats a bullet.",
@@ -746,28 +853,7 @@
 ]
 },
 {
-"n": 32,
-"id": "b3chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b3",
-"kit": [
-"Your slide has a decorative photo, three clip-art icons and a patterned background. Which rule says cut them?",
-"Coherence",
-"Redundancy",
-"Signaling"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 33,
+"n": 37,
 "id": "b3task",
 "kind": "task",
 "title": "Your turn 1.3",
@@ -816,7 +902,7 @@
 ]
 },
 {
-"n": 34,
+"n": 38,
 "id": "b3vote",
 "kind": "timer",
 "title": "Walk the room. Vote with your hands.",
@@ -835,7 +921,7 @@
 ]
 },
 {
-"n": 35,
+"n": 39,
 "id": "b4story",
 "kind": "story",
 "title": "Block 3 · Story before slides",
@@ -854,7 +940,7 @@
 ]
 },
 {
-"n": 36,
+"n": 40,
 "id": "b4duarte",
 "kind": "rule",
 "title": "Move between what is and what could be.",
@@ -867,7 +953,7 @@
 "chrome": []
 },
 {
-"n": 37,
+"n": 41,
 "id": "b4an",
 "kind": "rule",
 "title": "A newspaper puts the news in the headline.",
@@ -880,7 +966,7 @@
 "chrome": []
 },
 {
-"n": 38,
+"n": 42,
 "id": "b4t1",
 "kind": "term",
 "title": "Start with the answer.",
@@ -899,7 +985,7 @@
 ]
 },
 {
-"n": 39,
+"n": 43,
 "id": "b4scqa",
 "kind": "table",
 "title": "Four steps to the answer.",
@@ -927,7 +1013,7 @@
 "chrome": []
 },
 {
-"n": 40,
+"n": 44,
 "id": "b4pp",
 "kind": "player",
 "title": "Demo 1.4 · playback",
@@ -1003,7 +1089,7 @@
 ]
 },
 {
-"n": 41,
+"n": 45,
 "id": "b4cmp",
 "kind": "table",
 "title": "Topics, or a story?",
@@ -1028,28 +1114,7 @@
 "chrome": []
 },
 {
-"n": 42,
-"id": "b4chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b4",
-"kit": [
-"Your email to the area manager has three paragraphs of background before the request. What does answer first tell you to do?",
-"Move the request to the first line",
-"Add a summary table at the end",
-"Delete all the background"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 43,
+"n": 46,
 "id": "b4task",
 "kind": "task",
 "title": "Your turn 1.4",
@@ -1101,7 +1166,7 @@
 ]
 },
 {
-"n": 44,
+"n": 47,
 "id": "b4swap",
 "kind": "timer",
 "title": "Swap storylines. Retell the story.",
@@ -1120,7 +1185,7 @@
 ]
 },
 {
-"n": 45,
+"n": 48,
 "id": "b4deb",
 "kind": "list",
 "title": "What a strong storyline always has.",
@@ -1137,7 +1202,7 @@
 "chrome": []
 },
 {
-"n": 46,
+"n": 49,
 "id": "b5story",
 "kind": "story",
 "title": "Block 4 · Tool face-off",
@@ -1156,7 +1221,7 @@
 ]
 },
 {
-"n": 47,
+"n": 50,
 "id": "b5three",
 "kind": "table",
 "title": "Three tools, three strengths.",
@@ -1184,7 +1249,7 @@
 "chrome": []
 },
 {
-"n": 48,
+"n": 51,
 "id": "b5pp",
 "kind": "player",
 "title": "Demo 1.5 · playback",
@@ -1263,7 +1328,7 @@
 ]
 },
 {
-"n": 49,
+"n": 52,
 "id": "b5task",
 "kind": "task",
 "title": "Your turn 1.5",
@@ -1312,7 +1377,7 @@
 ]
 },
 {
-"n": 50,
+"n": 53,
 "id": "b5demos",
 "kind": "timer",
 "title": "Three minutes each. Be honest.",
@@ -1331,7 +1396,7 @@
 ]
 },
 {
-"n": 51,
+"n": 54,
 "id": "b5score",
 "kind": "table",
 "title": "Score every tool on five things.",
@@ -1356,28 +1421,7 @@
 "chrome": []
 },
 {
-"n": 52,
-"id": "b5chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b5",
-"kit": [
-"You have 30 minutes to show a visual first draft of an idea, using only public data. Which tool is fastest?",
-"PowerPoint with Copilot, from a blank file",
-"Gamma",
-"Claude, asking for a full outline first"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 53,
+"n": 55,
 "id": "b5facts",
 "kind": "list",
 "title": "Four facts that decide the tool.",
@@ -1394,7 +1438,7 @@
 "chrome": []
 },
 {
-"n": 54,
+"n": 56,
 "id": "b5own",
 "kind": "timer",
 "title": "Pick your tool. Start your deck.",
@@ -1413,7 +1457,7 @@
 ]
 },
 {
-"n": 55,
+"n": 57,
 "id": "b6rule",
 "kind": "rule",
 "title": "One chart, one message.",
@@ -1426,7 +1470,7 @@
 "chrome": []
 },
 {
-"n": 56,
+"n": 58,
 "id": "b6charts",
 "kind": "cards",
 "title": "Same data. One clear chart.",
@@ -1451,7 +1495,7 @@
 "chrome": []
 },
 {
-"n": 57,
+"n": 59,
 "id": "b6pp",
 "kind": "player",
 "title": "Demo 1.6 · playback",
@@ -1543,28 +1587,7 @@
 ]
 },
 {
-"n": 58,
-"id": "b6chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b6",
-"kit": [
-"You want to show how Salmiya's deposits changed month by month this year. Which chart?",
-"A pie chart for each month",
-"A line chart, Salmiya in color, the others gray",
-"Eleven separate bar charts"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
-]
-},
-{
-"n": 59,
+"n": 60,
 "id": "b6list",
 "kind": "list",
 "title": "Before you call it version 1.",
@@ -1581,7 +1604,7 @@
 "chrome": []
 },
 {
-"n": 60,
+"n": 61,
 "id": "b6task",
 "kind": "task",
 "title": "Your turn 1.6",
@@ -1633,7 +1656,7 @@
 ]
 },
 {
-"n": 61,
+"n": 62,
 "id": "b2story",
 "kind": "story",
 "title": "Block 6 · Safe AI use in a bank",
@@ -1652,7 +1675,7 @@
 ]
 },
 {
-"n": 62,
+"n": 63,
 "id": "b2an",
 "kind": "rule",
 "title": "The front counter and the back office.",
@@ -1665,7 +1688,7 @@
 "chrome": []
 },
 {
-"n": 63,
+"n": 64,
 "id": "b2t1",
 "kind": "term",
 "title": "Sort the data before you paste.",
@@ -1684,7 +1707,7 @@
 ]
 },
 {
-"n": 64,
+"n": 65,
 "id": "b2cards",
 "kind": "cards",
 "title": "Green, amber, red: sort before you type.",
@@ -1709,7 +1732,7 @@
 "chrome": []
 },
 {
-"n": 65,
+"n": 66,
 "id": "b2sort",
 "kind": "sort",
 "title": "Green, amber or red? Tap a card.",
@@ -1731,27 +1754,6 @@
 ],
 "chrome": [
 "tap to reveal"
-]
-},
-{
-"n": 66,
-"id": "b2chk",
-"kind": "check",
-"title": "Quick check",
-"topic": "b2",
-"kit": [
-"You want Copilot, which the bank approves, to suggest a layout for team targets with no names. Which color?",
-"Green: any tool is fine",
-"Amber: the approved tool, with names removed",
-"Red: never"
-],
-"chrome": [
-"Quick check",
-"A",
-"B",
-"C",
-"Correct",
-"Not quite"
 ]
 },
 {

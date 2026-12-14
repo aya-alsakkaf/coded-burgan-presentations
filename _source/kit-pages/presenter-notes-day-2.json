@@ -7,13 +7,13 @@
 "fallback": null,
 "more": [
 "Today ends with the showcase: everyone presents for 3 minutes.",
-"The callback quiz comes after the day plan."
+"The callback comes after the day plan: a one-line recap, then the one-line ask."
 ],
 "time": "08:00 · cover",
 "t": "open",
 "k": "cover",
 "h": "Cover: welcome",
-"flat": "08:00 · cover. · Do: Welcome back. Check that every laptop has deck v1 open. · Today ends with the showcase: everyone presents for 3 minutes. · The callback quiz comes after the day plan. · If the room is silent: ask one person to read their slide 1 title aloud. · Say: “Yesterday you built a deck. Today you make a room act on it.”"
+"flat": "08:00 · cover. · Do: Welcome back. Check that every laptop has deck v1 open. · Today ends with the showcase: everyone presents for 3 minutes. · The callback comes after the day plan: a one-line recap, then the one-line ask. · If the room is silent: ask one person to read their slide 1 title aloud. · Say: “Yesterday you built a deck. Today you make a room act on it.”"
 },
 {
 "say": "Four things you will do yourself today.",
@@ -42,7 +42,7 @@
 "flat": "Do: Point to the breaks: the cup button starts the break clock. · If the room is silent: ask which block they expect to be hardest. · Say: “Liwan Bank is made up, so you can practice safely. Your own material is welcome in a bank-approved tool, with sensitive data removed.”"
 },
 {
-"say": "Three questions, then we make the room act.",
+"say": "One line from yesterday, then we make the room act.",
 "do": "Ask: who opened deck v1 again last night?",
 "expect": "A few hands.",
 "silent": null,
@@ -52,46 +52,7 @@
 "t": "c0",
 "k": "rule",
 "h": "AI drafts. You check and decide.",
-"flat": "08:00-08:15. · Do: Ask: who opened deck v1 again last night? · Expect: A few hands. · Say: “Three questions, then we make the room act.”"
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c0",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c0",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option C.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c0",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option C. · If the room is silent: ask one table to choose together, then tap their choice."
+"flat": "08:00-08:15. · Do: Ask: who opened deck v1 again last night? · Expect: A few hands. · Say: “One line from yesterday, then we make the room act.”"
 },
 {
 "say": null,
@@ -161,19 +122,6 @@
 "flat": "8 min. · Do: Ask each table to pick one room and say what it needs. · Expect: Boards want risk; teams want owners. · If the room is silent: Start with the board."
 },
 {
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c1",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
 "say": "Better to hear these questions from Claude today than from the CFO tomorrow.",
 "do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
 "expect": "Five hard questions on the source of the numbers, the cost, the downside, the timing and the owner, each linked to a slide.",
@@ -203,19 +151,6 @@
 "k": "task",
 "h": "Your turn 2.1: Hot seat: answer the CFO (20 min, in pairs)",
 "flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person fixes 3 slides and has 5 short answers ready. · Give the hint at about 6 min. · Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Fallback: Anyone without deck v1 uses liwan-deck-v1-sample.pptx. · Say: “Short answers win. If you need a long answer, the slide is missing something.”"
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c1",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
 "say": null,
@@ -284,19 +219,6 @@
 "k": "term",
 "h": "Start strong. End strong.",
 "flat": "Do: Ask: what was the last slide of your last deck? · Expect: A summary or a contact slide. · If the room is silent: Show a typical last slide and ask what it asks for."
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c2",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
 "say": "Claude gives you options. You pick the one you can say with conviction.",
@@ -421,19 +343,6 @@
 "flat": "Do: Form trios from different tables. · Expect: Questions about time: you will call each change. · If the room is silent: Assign the trios yourself."
 },
 {
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c3",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
 "say": "Feedback is a gift with a structure: what worked, what to change, where I got lost.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
 "expect": "Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask.",
@@ -500,19 +409,6 @@
 "k": "story",
 "h": "Block 4 · Cold brief",
 "flat": "11:15-11:45. · Do: Form teams of 4. Each team uses a tool they did not use for their own deck. · Expect: Some groan. Good. · If the room is silent: Assign the tools."
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "c4",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
 "say": "New material, same method. This is how you know you can do it alone.",

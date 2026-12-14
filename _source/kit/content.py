@@ -53,12 +53,12 @@ OUTCOMES = ["I can turn a raw report into a storyline of headline titles before 
 DAYS = {
 1: {"title": "From raw material to a first draft", "claim": "AI is fast, not smart. You are the editor.",
     "sub": "Find the message, check what AI gets wrong, apply what research says about slides, and build deck v1 in the right tool.",
-    "brief": "Day 1 starts with a deck the area manager needs by 10:00. You see what AI builds in 90 seconds and what it gets wrong. You learn what research says makes a good slide, build a storyline before any slide, compare three tools on one brief and build deck v1. You end by sorting bank data into green, amber and red, now that you know the tools.",
+    "brief": "Day 1 starts with the basics: what AI, generative AI and large language models are, and how an LLM writes. Then comes a deck the area manager needs by 10:00. You see what AI builds in 90 seconds and what it gets wrong. You learn what research says makes a good slide, build a storyline before any slide, compare three tools on one brief and build deck v1. You end by sorting bank data into green, amber and red, now that you know the tools.",
     "artifact": "Deck v1: 8 to 10 slides with headline titles and one data slide",
     "blocks": [("08:00-08:10", "Welcome and tool check", "Sign in to PowerPoint, Claude and Gamma"),
                ("08:10-08:20", "Pre-MAP test", "10 minutes. Scan the QR code. It also checks your laptop"),
-               ("08:20-08:55", "Block 1 · The 15-minute deck", "A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds"),
-               ("08:55-09:55", "Block 2 · What science says makes a good slide", "Myth or fact, the Columbia slide, Mayer's rules · Task 1.3"),
+               ("08:20-09:05", "Block 1 · AI basics and the 15-minute deck", "What AI, generative AI and LLMs are · A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds"),
+               ("09:05-09:55", "Block 2 · What science says makes a good slide", "Myth or fact, the Columbia slide, Mayer's rules · Task 1.3"),
                ("09:55-10:10", "Break", ""),
                ("10:10-11:15", "Block 3 · Story before slides", "Answer first and SCQA · Task 1.4"),
                ("11:15-11:40", "Lunch and Dhuhr break", ""),
@@ -66,7 +66,8 @@ DAYS = {
                ("12:50-13:25", "Block 5 · Build sprint", "One chart, one message · Task 1.6"),
                ("13:25-13:50", "Block 6 · Safe AI use in a bank", "Green, amber, red, now that you know the tools · Task 1.7"),
                ("13:50-14:00", "Wrap and the hook for Day 2", "Gallery vote on the strongest slide")],
-    "outcomes": ["Check an AI deck against its source and <b>find what is wrong</b>.",
+    "outcomes": ["Explain in plain words what <b>AI, generative AI and an LLM</b> are, and why an LLM can sound right and be wrong.",
+                 "Check an AI deck against its source and <b>find what is wrong</b>.",
                  "Sort bank data into <b>green, amber or red</b>, and remove sensitive data first.",
                  "Apply <b>research-based slide rules</b>: one message, a headline title, less text.",
                  "Build a <b>storyline of headline titles</b> before any slide, then deck v1 in the right tool."]},
@@ -74,7 +75,7 @@ DAYS = {
     "sub": "Shape the deck for its audience, test it with hard questions, open with a hook, close with an ask, and present it.",
     "brief": "Day 2 turns deck v1 into a talk. You map your audience, let Claude play a skeptical CFO, and rewrite your opening and your close. Then you practice in trios with feedback cards, build a deck from a new memo, and present in the final showcase.",
     "artifact": "Your finished deck, presented in the final showcase",
-    "blocks": [("08:00-08:15", "Callback · The one-line ask", "Three questions on Day 1, then pairs"),
+    "blocks": [("08:00-08:15", "Callback · The one-line ask", "One line from Day 1, then pairs"),
                ("08:15-09:00", "Block 1 · Know your audience", "The audience map and a skeptical CFO · Task 2.1"),
                ("09:00-09:50", "Block 2 · Openings, closes and delivery", "TED bingo, hooks and your voice · Task 2.2"),
                ("09:50-10:05", "Break", ""),
@@ -182,7 +183,7 @@ MAP_KEY = " · ".join(f"{i} {'abcd'[q['a']]}" for i, q in enumerate(MAP, 1))
 assert MAP_KEY == "1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c", MAP_KEY
 
 # ------------------------------------------------------------------ the approved slide plan (the validator checks the decks against it)
-SLIDES = {1: 71, 2: 52}
+SLIDES = {1: 71, 2: 44}
 
 # ------------------------------------------------------------------ MAP tests and the final survey (CODED portal)
 PORTAL = "https://platform.joincoded.com/sv/"

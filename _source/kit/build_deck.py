@@ -22,7 +22,7 @@ COVER_NOTES = {
  1: N(do="Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series.",
       more=["Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets.", "Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now."],
       say="By 2 pm today you will have a first deck you are proud of.", silent="ask who presented something at work this month."),
- 2: N(do="Welcome back. Check that every laptop has deck v1 open.", more=["Today ends with the showcase: everyone presents for 3 minutes.", "The callback quiz comes after the day plan."],
+ 2: N(do="Welcome back. Check that every laptop has deck v1 open.", more=["Today ends with the showcase: everyone presents for 3 minutes.", "The callback comes after the day plan: a one-line recap, then the one-line ask."],
       say="Yesterday you built a deck. Today you make a room act on it.", silent="ask one person to read their slide 1 title aloud."),
 }
 OUTCOMES_NOTES = {d: N(do="Read the four outcomes. Ask which one people need most at the bank.", expect="Most choose the one tied to their next real deck.",
@@ -80,6 +80,43 @@ def day1():
              "Think of one. What made it so bad?", n=N(do="Ask five people to call out one word each. Write the words on the board.", expect="Too much text, tiny charts, read aloud, no point.", silent="Give your own worst slide in one sentence.", time="2 min"))
     ]
     s = opening(1, opener=opener)
+    # Block 1 · AI basics (Aya, 2026-12-14): the foundation before any tool or task
+    s.append(rule("b1ai0", "b1", "Block 1 · AI basics", f"Before the tools: {HL('what is AI, really?')}",
+        "Ten minutes on what AI is, how a large language model writes, and what that means for your slides.",
+        n=N(do="Ask: where did you use AI this week, without thinking about it?", expect="Phone face unlock, maps, a card fraud text, a chatbot.", silent="Give one of your own: the bank's fraud alert on your card.", time="08:20-08:32")))
+    s.append(term("b1aidef", "b1", "Block 1 · AI basics", f"AI learns patterns {HL('from data.')}", "Artificial intelligence",
+        "Computer systems that do tasks that usually need human thinking: <b>recognize</b>, <b>predict</b>, <b>decide</b> and <b>create</b>.",
+        "Old software follows rules a person writes…", "…AI learns the patterns itself, from many examples.", "Same idea, more data: that is most of modern AI.",
+        n=N(do="Read the four verbs. Ask for one bank example of each.", expect="Recognize a cheque, predict fraud, decide on a credit limit, create a letter.", time="2 min")))
+    s.append(cards3("b1aiex", "b1", "Block 1 · AI basics", f"You already use AI {HL('every day.')}",
+        [("Recognize", "Face unlock and cheque scanning", "It matches a new image to patterns it learned.", "Classic AI"),
+         ("Predict", "Card fraud alerts", "It flags a payment that does not fit your usual pattern.", "Machine learning"),
+         ("Create", "Claude, Copilot and Gamma", "They write new text, slides and images from your request.", "Generative AI")],
+        "The first two choose an answer. The third makes something new.",
+        n=N(do="Ask who got a fraud text from their bank. That was AI.", expect="Most hands go up.", silent="Point at the last card: that is today's subject.", time="2 min")))
+    s.append(tslide("b1ailayers", "b1", "Block 1 · AI basics", f"Four words, {HL('one inside the other.')}", ["Term", "What it means", "Example"],
+        [["<b>AI</b>", "Machines doing tasks that need human thinking", "A chess program, a route planner"],
+         ["<b>Machine learning</b>", "AI that learns patterns from data, not fixed rules", "Card fraud detection, credit scoring"],
+         ["<b>Generative AI</b>", "Machine learning that creates new content", "Images, music, slides, text"],
+         ["<b>Large language model (LLM)</b>", "Generative AI trained on huge amounts of text", "The models inside Claude and Copilot"]],
+        "Each row sits inside the one above it.", cls="tight",
+        n=N(do="Draw four circles inside each other on the board, or point down the rows.", expect="People mix up AI and generative AI. That is the point of this slide.", time="2 min")))
+    s.append(llmslide("b1llm", "b1", "Block 1 · AI basics · how an LLM writes", f"It writes by guessing {HL('the next word.')}",
+        "At each step, every possible next word gets a score. The model picks one and repeats.", "It predicts <b>likely</b> words. It does not check if they are <b>true</b>.",
+        n=N(do="Read the start of the sentence. Let the room choose each word.", more=["Pick grew, then 2%: fluent, and wrong for Salmiya.", "The percentages are illustrative."],
+            say="It does not look facts up when it writes. It predicts. Keep this in mind for the whole day.", silent="ask one person to choose for the room.", time="3 min")))
+    s.append(listslide("b1aihow", "b1", "Block 1 · AI basics", f"How an LLM {HL('learns to write.')}",
+             ["<b>Training:</b> it reads a huge amount of text and learns which words tend to follow which.", "<b>Tokens:</b> it reads and writes in small pieces of words, one piece at a time.",
+              "<b>Tuning:</b> people then teach it to follow instructions and answer helpfully.", "<b>Your chat:</b> it works from its training, plus what you type and attach. It does not know your bank."],
+             "It knows patterns, not your facts.",
+             n=N(do="Read the four lines. Stop on the last one.", more=["Some tools can also search the web or your company files when this is switched on. Even then, check the result."],
+                 say="It has read more than any of us, but it has never read your report until you attach it.", time="1 min")))
+    s.append(cards3("b1aipres", "b1", "Block 1 · AI basics", f"What this means {HL('for your deck.')}",
+        [("Great at", "Drafting and structure", "A first storyline, titles, rewording, a summary in seconds.", "Use it"),
+         ("Weak at", "Facts it was not given", "It can invent a number that sounds right.", "Check it"),
+         ("Cannot know", "Your audience and your message", "Who decides, what matters to them, what you want them to do.", "Brief it")],
+        "AI drafts. You decide the message and check the facts.",
+        n=N(do="Read the three cards. Say: the rest of today trains these three habits.", say="Use it, check it, brief it. Now let's see what a brief changes.", time="1 min")))
     # Block 1 · The 15-minute deck
     s.append(story("b0story", "b1", "Block 1 · the Monday deck", "Monday, 08:20",
               f"{D.AREA_MGR}, the area manager at {D.BANK}, needs a deck on the Q3 branch report <b>by 10:00</b>. {D.ANALYST} opens an AI tool and types one short line.",
@@ -107,7 +144,7 @@ def day1():
     s.append(story("b1story", "b1", "Block 1 · The 15-minute deck", "Monday, 08:25",
         f"The report is two pages. The key finding is <b>buried on page 2</b>. {D.AREA_MGR_SHORT} has 10 minutes in her meeting and must decide what to do next.",
         f"Find the message {HL('before you make a slide.')}", "Plan a deck without AI, then check what AI builds.",
-        n=N(do="Ask everyone to download the report, but not open it yet.", expect="People want to start on slides at once.", silent="Ask: what is the first thing you do with a report like this?", time="08:20-08:55")))
+        n=N(do="Ask everyone to download the report, but not open it yet.", expect="People want to start on slides at once.", silent="Ask: what is the first thing you do with a report like this?", time="08:40-09:05")))
     s.append(task("b1task", "b1", "t11"))
     s.append(timer_slide("b1race", "b1", "Demo 1.2 · the race", f"AI builds the same deck. {HL('Time it.')}",
         "Gamma gets the vague ask and the report. Watch the clock. Then we check every line.", 2,
@@ -124,22 +161,14 @@ def day1():
              "Unchecked AI work costs time and trust.",
              n=N(do="Read the two findings. Ask: who has received a deck like this?", more=["Leinonen, Hellas and Zhang, AI-Generated Slides: Are They Good? Can Students Tell? (2026).", "Stanford Social Media Lab and BetterUp Labs, the “workslop” survey (2025)."],
                  say="Your name is on the deck, not the tool's.", time="2 min")))
-    s.append(llmslide("b1llm", "b1", "Block 1 · why it happens", f"It writes by guessing {HL('the next word.')}",
-        "At each step, every possible next word gets a score. The model picks one and repeats.", "It predicts <b>likely</b> words. It does not check if they are <b>true</b>.",
-        n=N(do="Read the start of the sentence. Let the room choose each word.", more=["Pick grew, then 2%: fluent, and wrong for Salmiya.", "The percentages are illustrative."],
-            say="It is not reading the report when it writes. It predicts.", silent="ask one person to choose for the room.", time="2 min")))
     s.append(term("b1t1", "b1", "Block 1 · the risk", f"Fluent {HL('and wrong.')}", "Hallucination",
         "When AI writes something that <b>sounds right but is not true</b>: a number, a name, a source or a main message.",
         "A likely next word…", "…is not always a <b>true</b> one. Nothing checks it for you.", "You are the editor: check every number and claim.",
         n=N(do="Link back to the invented 92%.", expect="Hallucination means confident and wrong.", silent="Ask: who in the bank would notice a wrong number first?")))
-    s.append(check("b1chk", "b1", "The AI deck says “Customer satisfaction rose to 92%”. The report has no such number. <b>What happened?</b>",
-        [("Gamma found it on the bank's website", 0, "It used only the report. The number is in no source."),
-         ("The tool predicted a likely line, and nothing checked it", 1, "Right. It predicts. You check."),
-         ("The report must be out of date", 0, "The report is the source. The deck must match it.")]))
     # Block 2 · What science says makes a good slide
     s.append(rule("b3myth", "b3", "Block 2 · myth or fact?", f"What does research {HL('really say?')}",
         "Four claims you have heard about presentations. Vote: myth or fact.",
-        n=N(do="Everyone stands. Hands up for fact, hands down for myth.", say="You will hear these in every presentation course. Some are false.", time="08:55-09:55")))
+        n=N(do="Everyone stands. Hands up for fact, hands down for myth.", say="You will hear these in every presentation course. Some are false.", time="09:05-09:55", more=["Block 2 is 50 minutes. If you run late, play only two of the four myths."])))
     s.append(check("b3m1", "b3", "“Our attention span is now 8 seconds, shorter than a goldfish.” <b>Myth or fact?</b>",
         [("Fact", 0, "No study measured this. The number came from a marketing report with no source."), ("Myth", 1, "Right. Attention depends on the task, not a fixed number of seconds.")]))
     s.append(check("b3m2", "b3", "“93% of communication is body language and voice, only 7% is words.” <b>Myth or fact?</b>",
@@ -175,10 +204,6 @@ def day1():
         "People remember <b>pictures</b> better than the same idea in words, days later.",
         "Seven bullets about the branches…", "…one chart where the Salmiya drop stands out.", "Show the evidence. Say the words.",
         n=N(do="Ask: which slide from yesterday's meetings do you still see in your head?", expect="One with a picture or a big number.", silent="Show a slide with one big number.")))
-    s.append(check("b3chk", "b3", "Your slide has a decorative photo, three clip-art icons and a patterned background. <b>Which rule says cut them?</b>",
-        [("Coherence", 1, "Right. Cut anything that does not support the message."),
-         ("Redundancy", 0, "Redundancy is about saying and showing the same words."),
-         ("Signaling", 0, "Signaling is about pointing to what matters.")]))
     s.append(task("b3task", "b3", "t14"))
     s.append(timer_slide("b3vote", "b3", "Block 2 · gallery vote", f"Walk the room. {HL('Vote with your hands.')}",
         "Every team's best slide is full screen on a laptop. Walk past each one. Then vote for the slide you understood fastest.", 5,
@@ -207,10 +232,6 @@ def day1():
     s.append(tslide("b4cmp", "b4", "Block 3 · two storylines", f"Topics, or {HL('a story?')}", ["Topic titles", "Headline titles"],
         [[a, b] for a, b in zip(D.AI_DRAFT_TITLES[1:], D.STORYLINE[:5])], "Read the right column alone: it tells the story.", cls="tight",
         n=N(do="Cover the right column, then reveal it.", expect="The right column can be presented with no slides.", silent="Read the right column aloud as one paragraph.")))
-    s.append(check("b4chk", "b4", "Your email to the area manager has three paragraphs of background before the request. <b>What does answer first tell you to do?</b>",
-        [("Move the request to the first line", 1, "Right. The reader gets the point even if they stop early."),
-         ("Add a summary table at the end", 0, "The end is too late. Many readers stop early."),
-         ("Delete all the background", 0, "Keep it, but after the answer, for those who need it.")]))
     s.append(task("b4task", "b4", "t15"))
     s.append(timer_slide("b4swap", "b4", "Block 3 · headline swap", f"Swap storylines. {HL('Retell the story.')}",
         "Give your titles to a partner. They retell your story from the titles alone. Where they get lost, fix the title.", 10,
@@ -236,10 +257,6 @@ def day1():
          ["<b>Editing</b>", "How easy to change one slide?"], ["<b>Data safety</b>", "Where does the material go?"]],
         "Vote 1 to 5 on each. Data safety can veto.", cls="tight",
         n=N(do="Vote by hands for each tool and criterion. Write the totals on the board.", expect="No tool wins all five.", silent="Start the vote with data safety.", time="10 min")))
-    s.append(check("b5chk", "b5", "You have 30 minutes to show a visual first draft of an idea, using only public data. <b>Which tool is fastest?</b>",
-        [("PowerPoint with Copilot, from a blank file", 0, "It works, but the draft is plainer and needs more design time."),
-         ("Gamma", 1, "Right. A polished visual draft in minutes, and public data is green."),
-         ("Claude, asking for a full outline first", 0, "Strong for thinking, but the slides come later.")]))
     s.append(listslide("b5facts", "b5", "Block 4 · know before you choose", f"Four facts {HL('that decide the tool.')}",
         ["<b>Copilot in PowerPoint</b> needs a Microsoft 365 Copilot license. It can start from the bank's template and a Word file.", "<b>Claude for PowerPoint</b> is an add-in for paid Claude plans only.",
          "<b>Gamma's free plan</b> adds a Made by Gamma badge to exports.", "<b>Gamma's PowerPoint export</b> has a blank slide master: some styling falls back."],
@@ -258,9 +275,6 @@ def day1():
         "Highlight the point. Gray the rest.",
         n=N(do="Ask which chart answers the question “which branch fell?”", expect="The highlighted bars.", silent="Cover the titles and ask again.")))
     s.append(player("b6pp", "b6", "d17"))
-    s.append(check("b6chk", "b6", "You want to show how Salmiya's deposits changed <b>month by month</b> this year. <b>Which chart?</b>",
-        [("A pie chart for each month", 0, "Eleven pies cannot show a trend."), ("A line chart, Salmiya in color, the others gray", 1, "Right. A line shows change over time, and color shows the point."),
-         ("Eleven separate bar charts", 0, "The reader must compare across eleven charts.")]))
     s.append(listslide("b6list", "b6", "Block 5 · deck v1 checklist", f"Before you call it {HL('version 1.')}",
         ["<b>Slide 1</b> states the main message.", "<b>Every title</b> is a full sentence.", "<b>One data slide</b> with one point, highlighted.", "<b>No customer data</b>, and every number is in the source."],
         "Raise your hand for a 1-to-1 check.", n=N(do="Leave this on screen during the sprint start.", expect="People keep the list open in a second tab.", silent="Ask: which line will you fail first?")))
@@ -282,10 +296,6 @@ def day1():
         n=N(do="Read one example from each card.", expect="Questions about Copilot inside Microsoft 365: amber, if the bank approves it.", silent="Ask where a board paper marked confidential goes.")))
     s.append(sortslide("b2sort", "b2", "Demo 1.7 · the sort", f"Green, amber or red? {HL('Tap a card.')}", CD.SORT, CD.SORT_LABELS, did="d13",
         n=N(time="5 min")))
-    s.append(check("b2chk", "b2", "You want Copilot, which the bank approves, to suggest a layout for <b>team targets with no names</b>. <b>Which color?</b>",
-        [("Green: any tool is fine", 0, "Internal numbers are not public. Use the approved tool."),
-         ("Amber: the approved tool, with names removed", 1, "Right. Internal content, minimum data, approved tool."),
-         ("Red: never", 0, "With no names and an approved tool, it can be amber.")]))
     s.append(task("b2task", "b2", "t13"))
     s.append(tslide("b2deb", "b2", "Task 1.7 · debrief", f"Seven items. {HL('All gone.')}", ["Item", "Replace with"],
         [[a, c] for a, _b, c in D.MEMO_ITEMS], "Remove the person. Keep the point.", cls="tight",
@@ -304,13 +314,7 @@ def day2():
     s = opening(2)
     s.append(rule("c0rule", "c0", "Callback · Day 1", f"AI drafts. {HL('You check and decide.')}",
         "Yesterday: four kinds of mistake found, a storyline of headline titles, deck v1. Three quick questions.",
-        n=N(do="Ask: who opened deck v1 again last night?", expect="A few hands.", say="Three questions, then we make the room act.", time="08:00-08:15")))
-    s.append(check("c0chk1", "c0", "Turn the topic title “New Accounts” into a <b>headline</b>. Which is best?",
-        [("New Accounts: Q3 Figures", 0, "Still a topic, not a finding."), ("Salmiya opened the fewest new accounts in Q3: 310", 1, "Right. A full sentence with the finding."), ("New Accounts Overview and Analysis", 0, "Still a topic, not a finding.")]))
-    s.append(check("c0chk2", "c0", "In <b>SCQA</b>, what comes right after the Complication?",
-        [("The Answer", 0, "The Answer comes after the Question."), ("The Question it raises", 1, "Right. Situation, Complication, Question, Answer."), ("The Situation", 0, "The Situation comes first.")]))
-    s.append(check("c0chk3", "c0", "Customer names and account numbers are which color?",
-        [("Green", 0, "Customer data is never green."), ("Amber", 0, "Not even in an approved tool without removing them first."), ("Red", 1, "Right. Remove them before any outside tool.")]))
+        n=N(do="Ask: who opened deck v1 again last night?", expect="A few hands.", say="One line from yesterday, then we make the room act.", time="08:00-08:15")))
     s.append(timer_slide("c0ask", "c0", "Callback · the one-line ask", f"After my deck, the audience {HL('must ___.')}",
         "Complete the sentence for your deck v1. Say it to your partner. They ask: by when?", 10,
         n=N(do="Pairs. Each person says their one-line ask in under 15 seconds.", expect="Vague asks like “understand the results”. Push for a decision and a date.", silent="Model it with the Liwan ask.")))
@@ -330,14 +334,8 @@ def day2():
          ("Client", "What is in it for me?", "Benefit, price, next step.", "No internal data"), ("Team", "Who does what?", "Owners, dates, how.", "Detail is fine")],
         "The detail and the ask change. The message stays.",
         n=N(do="Ask each table to pick one room and say what it needs.", expect="Boards want risk; teams want owners.", silent="Start with the board.", time="8 min")))
-    s.append(check("c1chk", "c1", "Your audience is the <b>Salmiya branch tellers</b>. What do they need most from your deck?",
-        [("The full cost breakdown of the campaign", 0, "That is for the CFO."), ("What changes in their work, and what to do on Sunday", 1, "Right. Each audience needs its own decision."),
-         ("The board's strategy slides", 0, "Too far from their daily work.")]))
     s.append(player("c1pp", "c1", "d21"))
     s.append(task("c1task", "c1", "t21"))
-    s.append(check("c1chk2", "c1", "Claude asks: “Why KWD 45,000?” <b>You cannot answer in two sentences. What now?</b>",
-        [("Remove the cost from the deck", 0, "Hiding the number makes the CFO trust you less."), ("Fix the cost slide so it shows what the money buys", 1, "Right. The question shows a gap in the deck."),
-         ("Talk more about the campaign idea", 0, "The question is about money, not the idea.")]))
     s.append(listslide("c1deb", "c1", "Block 1 · debrief", f"What the hot seat {HL('taught you.')}",
         ["<b>Short answers win.</b> One or two sentences.", "<b>A long answer</b> means a slide is missing something.", "<b>Name the owner</b> of the result on a slide.", "<b>Numbers</b> answer money questions faster than words."],
         "Test the deck before the room tests you.", n=N(do="Ask which question was hardest.", expect="The downside question.", silent="Read the hardest CFO question aloud.", time="5 min")))
@@ -356,10 +354,6 @@ def day2():
         "People remember the <b>first</b> and the <b>last</b> things best. The middle fades.",
         "Agenda first, a summary last…", "…a <b>hook</b> first, the <b>ask and a date</b> last.", "Spend your effort on the start and the end.",
         n=N(do="Ask: what was the last slide of your last deck?", expect="A summary or a contact slide.", silent="Show a typical last slide and ask what it asks for.")))
-    s.append(check("c2chk", "c2", "Which opening fits a <b>wide room of branch staff</b>?",
-        [("A table of Q3 deposits by branch", 0, "A table is evidence, not an opening."),
-         ("A short story about one customer they can picture", 1, "Right. A person makes the problem real."),
-         ("The agenda for the next 20 minutes", 0, "An agenda says what, not why.")]))
     s.append(player("c2pp", "c2", "d22"))
     s.append(tslide("c2hooks", "c2", "Block 2 · three kinds of hook", f"A number, a question, {HL('a story.')}", ["Kind", "Example"],
         [[a, b] for a, b in D.HOOKS], "Pick the one you can say with conviction.", cls="tight",
@@ -386,9 +380,6 @@ def day2():
     s.append(tslide("c3trio", "c3", "Block 3 · how the trios run", f"Three rounds. {HL('Everyone presents.')}", ["Round", "Presenter", "Feedback"],
         [["1", "Person A, 4 minutes", "B and C fill the card, 4 minutes"], ["2", "Person B, 4 minutes", "A and C"], ["3", "Person C, 4 minutes", "A and B"]],
         "Feedback first on what worked.", cls="tight", n=N(do="Form trios from different tables.", expect="Questions about time: you will call each change.", silent="Assign the trios yourself.")))
-    s.append(check("c3chk", "c3", "Your peer's slides have too much text. <b>Which feedback helps most?</b>",
-        [("“Too much text.”", 0, "True, but it does not say where or what to do."), ("“Slide 3 has 60 words. Can the title carry the point, with the rest in your notes?”", 1, "Right. Specific, and it suggests a fix."),
-         ("“It is fine, everyone does it.”", 0, "Kind, but it does not help.")]))
     s.append(task("c3task", "c3", "t23"))
     s.append(timer_slide("c3rev", "c3", "Block 3 · revise", f"Use the cards. {HL('Fix the deck.')}",
         "Change at least one slide and your opening line. Aya coaches one trio at a time.", 20,
@@ -404,9 +395,6 @@ def day2():
         f"A memo lands on your desk: <b>{D.WALLET['name']}</b>, a digital wallet. The Executive Committee meets in 20 minutes. <b>Nobody has seen the memo.</b>",
         f"New material. {HL('Same method.')}", "Use the workflow on material you have never seen.",
         n=N(do="Form teams of 4. Each team uses a tool they did not use for their own deck.", expect="Some groan. Good.", silent="Assign the tools.", time="11:15-11:45")))
-    s.append(check("c4chk", "c4", "You get an unseen memo and 20 minutes. <b>What do you find first?</b>",
-        [("The nicest picture for slide 1", 0, "Design comes last."), ("The decision the memo asks for", 1, "Right. Build backwards from the decision."),
-         ("Every number, to put on the slides", 0, "Only the numbers the decision needs.")]))
     s.append(task("c4task", "c4", "t24"))
     s.append(timer_slide("c4pitch", "c4", "Block 4 · pitches", f"Two teams. {HL('Two minutes each.')}",
         "Pitch your five slides. The room asks one hard question.", 5,
@@ -450,7 +438,7 @@ def day2():
         n=N(do="Thank the group. Point to the cheat sheet and the take-home guide.", say="Use the workflow on one real deck this week.")))
     return s
 
-TOPICS = {1: {"open": "Opening", "b1": "Block 1 · The 15-minute deck", "b2": "Block 6 · Safe AI use in a bank", "b3": "Block 2 · What science says makes a good slide",
+TOPICS = {1: {"open": "Opening", "b1": "Block 1 · AI basics and the 15-minute deck", "b2": "Block 6 · Safe AI use in a bank", "b3": "Block 2 · What science says makes a good slide",
               "b4": "Block 3 · Story before slides", "b5": "Block 4 · Tool face-off", "b6": "Block 5 · Build sprint", "close": "Close"},
           2: {"open": "Opening", "c0": "Callback · The one-line ask", "c1": "Block 1 · Know your audience", "c2": "Block 2 · Openings, closes and delivery",
               "c3": "Block 3 · Practice rounds and coaching", "c4": "Block 4 · Cold brief speed round", "c5": "Final showcase", "c6": "Post-MAP, survey and close", "close": "Close"}}

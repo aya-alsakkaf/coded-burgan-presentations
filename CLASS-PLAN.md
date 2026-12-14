@@ -15,8 +15,8 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 |---|---|---|---|
 | 08:00-08:10 | 10 | Welcome and tool check | Sign in to PowerPoint, Claude and Gamma |
 | 08:10-08:20 | 10 | Pre-MAP test | 10 minutes. Scan the QR code. It also checks your laptop |
-| 08:20-08:55 | 35 | Block 1 · The 15-minute deck | A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds |
-| 08:55-09:55 | 60 | Block 2 · What science says makes a good slide | Myth or fact, the Columbia slide, Mayer's rules · Task 1.3 |
+| 08:20-09:05 | 45 | Block 1 · AI basics and the 15-minute deck | What AI, generative AI and LLMs are · A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds |
+| 09:05-09:55 | 50 | Block 2 · What science says makes a good slide | Myth or fact, the Columbia slide, Mayer's rules · Task 1.3 |
 | 09:55-10:10 | 15 | Break |  |
 | 10:10-11:15 | 65 | Block 3 · Story before slides | Answer first and SCQA · Task 1.4 |
 | 11:15-11:40 | 25 | Lunch and Dhuhr break |  |
@@ -47,6 +47,7 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 
 **Outcomes**
 
+- Explain in plain words what **AI, generative AI and an LLM** are, and why an LLM can sound right and be wrong.
 - Check an AI deck against its source and **find what is wrong**.
 - Sort bank data into **green, amber or red**, and remove sensitive data first.
 - Apply **research-based slide rules**: one message, a headline title, less text.
@@ -60,7 +61,7 @@ Artifact: Your finished deck, presented in the final showcase
 
 | Time | Min | Block | What happens |
 |---|---|---|---|
-| 08:00-08:15 | 15 | Callback · The one-line ask | Three questions on Day 1, then pairs |
+| 08:00-08:15 | 15 | Callback · The one-line ask | One line from Day 1, then pairs |
 | 08:15-09:00 | 45 | Block 1 · Know your audience | The audience map and a skeptical CFO · Task 2.1 |
 | 09:00-09:50 | 50 | Block 2 · Openings, closes and delivery | TED bingo, hooks and your voice · Task 2.2 |
 | 09:50-10:05 | 15 | Break |  |
@@ -99,7 +100,7 @@ Artifact: Your finished deck, presented in the final showcase
 
 ## Slides
 
-Day 1: 71 slides · Day 2: 52 slides.
+Day 1: 71 slides · Day 2: 44 slides.
 
 ## MAP test
 

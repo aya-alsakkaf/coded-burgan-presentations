@@ -86,6 +86,102 @@
 },
 {
 "say": null,
+"do": "Ask: where did you use AI this week, without thinking about it?",
+"expect": "Phone face unlock, maps, a card fraud text, a chatbot.",
+"silent": "Give one of your own: the bank's fraud alert on your card.",
+"fallback": null,
+"more": [],
+"time": "08:20-08:32",
+"t": "b1",
+"k": "rule",
+"h": "Before the tools: what is AI, really?",
+"flat": "08:20-08:32. · Do: Ask: where did you use AI this week, without thinking about it? · Expect: Phone face unlock, maps, a card fraud text, a chatbot. · If the room is silent: Give one of your own: the bank's fraud alert on your card."
+},
+{
+"say": null,
+"do": "Read the four verbs. Ask for one bank example of each.",
+"expect": "Recognize a cheque, predict fraud, decide on a credit limit, create a letter.",
+"silent": null,
+"fallback": null,
+"more": [],
+"time": "2 min",
+"t": "b1",
+"k": "term",
+"h": "AI learns patterns from data.",
+"flat": "2 min. · Do: Read the four verbs. Ask for one bank example of each. · Expect: Recognize a cheque, predict fraud, decide on a credit limit, create a letter."
+},
+{
+"say": null,
+"do": "Ask who got a fraud text from their bank. That was AI.",
+"expect": "Most hands go up.",
+"silent": "Point at the last card: that is today's subject.",
+"fallback": null,
+"more": [],
+"time": "2 min",
+"t": "b1",
+"k": "cards",
+"h": "You already use AI every day.",
+"flat": "2 min. · Do: Ask who got a fraud text from their bank. That was AI. · Expect: Most hands go up. · If the room is silent: Point at the last card: that is today's subject."
+},
+{
+"say": null,
+"do": "Draw four circles inside each other on the board, or point down the rows.",
+"expect": "People mix up AI and generative AI. That is the point of this slide.",
+"silent": null,
+"fallback": null,
+"more": [],
+"time": "2 min",
+"t": "b1",
+"k": "table",
+"h": "Four words, one inside the other.",
+"flat": "2 min. · Do: Draw four circles inside each other on the board, or point down the rows. · Expect: People mix up AI and generative AI. That is the point of this slide."
+},
+{
+"say": "It does not look facts up when it writes. It predicts. Keep this in mind for the whole day.",
+"do": "Read the start of the sentence. Let the room choose each word.",
+"expect": null,
+"silent": "ask one person to choose for the room.",
+"fallback": null,
+"more": [
+"Pick grew, then 2%: fluent, and wrong for Salmiya.",
+"The percentages are illustrative."
+],
+"time": "3 min",
+"t": "b1",
+"k": "llm",
+"h": "It writes by guessing the next word.",
+"flat": "3 min. · Do: Read the start of the sentence. Let the room choose each word. · Pick grew, then 2%: fluent, and wrong for Salmiya. · The percentages are illustrative. · If the room is silent: ask one person to choose for the room. · Say: “It does not look facts up when it writes. It predicts. Keep this in mind for the whole day.”"
+},
+{
+"say": "It has read more than any of us, but it has never read your report until you attach it.",
+"do": "Read the four lines. Stop on the last one.",
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [
+"Some tools can also search the web or your company files when this is switched on. Even then, check the result."
+],
+"time": "1 min",
+"t": "b1",
+"k": "list",
+"h": "How an LLM learns to write.",
+"flat": "1 min. · Do: Read the four lines. Stop on the last one. · Some tools can also search the web or your company files when this is switched on. Even then, check the result. · Say: “It has read more than any of us, but it has never read your report until you attach it.”"
+},
+{
+"say": "Use it, check it, brief it. Now let's see what a brief changes.",
+"do": "Read the three cards. Say: the rest of today trains these three habits.",
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [],
+"time": "1 min",
+"t": "b1",
+"k": "cards",
+"h": "What this means for your deck.",
+"flat": "1 min. · Do: Read the three cards. Say: the rest of today trains these three habits. · Say: “Use it, check it, brief it. Now let's see what a brief changes.”"
+},
+{
+"say": null,
 "do": "Read the story aloud. Ask: what would you type?",
 "expect": "“Make a presentation from this report.”",
 "silent": "Say what most people type: one short line.",
@@ -152,11 +248,11 @@
 "silent": "Ask: what is the first thing you do with a report like this?",
 "fallback": null,
 "more": [],
-"time": "08:20-08:55",
+"time": "08:40-09:05",
 "t": "b1",
 "k": "story",
 "h": "Block 1 · The 15-minute deck",
-"flat": "08:20-08:55. · Do: Ask everyone to download the report, but not open it yet. · Expect: People want to start on slides at once. · If the room is silent: Ask: what is the first thing you do with a report like this?"
+"flat": "08:40-09:05. · Do: Ask everyone to download the report, but not open it yet. · Expect: People want to start on slides at once. · If the room is silent: Ask: what is the first thing you do with a report like this?"
 },
 {
 "say": "Feel how long the thinking takes. Then we will see what AI does in 90 seconds.",
@@ -230,22 +326,6 @@
 "flat": "2 min. · Do: Read the two findings. Ask: who has received a deck like this? · Leinonen, Hellas and Zhang, AI-Generated Slides: Are They Good? Can Students Tell? (2026). · Stanford Social Media Lab and BetterUp Labs, the “workslop” survey (2025). · Say: “Your name is on the deck, not the tool's.”"
 },
 {
-"say": "It is not reading the report when it writes. It predicts.",
-"do": "Read the start of the sentence. Let the room choose each word.",
-"expect": null,
-"silent": "ask one person to choose for the room.",
-"fallback": null,
-"more": [
-"Pick grew, then 2%: fluent, and wrong for Salmiya.",
-"The percentages are illustrative."
-],
-"time": "2 min",
-"t": "b1",
-"k": "llm",
-"h": "It writes by guessing the next word.",
-"flat": "2 min. · Do: Read the start of the sentence. Let the room choose each word. · Pick grew, then 2%: fluent, and wrong for Salmiya. · The percentages are illustrative. · If the room is silent: ask one person to choose for the room. · Say: “It is not reading the report when it writes. It predicts.”"
-},
-{
 "say": null,
 "do": "Link back to the invented 92%.",
 "expect": "Hallucination means confident and wrong.",
@@ -259,30 +339,19 @@
 "flat": "Do: Link back to the invented 92%. · Expect: Hallucination means confident and wrong. · If the room is silent: Ask: who in the bank would notice a wrong number first?"
 },
 {
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b1",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
 "say": "You will hear these in every presentation course. Some are false.",
 "do": "Everyone stands. Hands up for fact, hands down for myth.",
 "expect": null,
 "silent": null,
 "fallback": null,
-"more": [],
-"time": "08:55-09:55",
+"more": [
+"Block 2 is 50 minutes. If you run late, play only two of the four myths."
+],
+"time": "09:05-09:55",
 "t": "b3",
 "k": "rule",
 "h": "What does research really say?",
-"flat": "08:55-09:55. · Do: Everyone stands. Hands up for fact, hands down for myth. · Say: “You will hear these in every presentation course. Some are false.”"
+"flat": "09:05-09:55. · Do: Everyone stands. Hands up for fact, hands down for myth. · Block 2 is 50 minutes. If you run late, play only two of the four myths. · Say: “You will hear these in every presentation course. Some are false.”"
 },
 {
 "say": null,
@@ -433,19 +502,6 @@
 "flat": "Do: Ask: which slide from yesterday's meetings do you still see in your head? · Expect: One with a picture or a big number. · If the room is silent: Show a slide with one big number."
 },
 {
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option A.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b3",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option A. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
 "say": "Use the evidence, not taste: one message, a headline that says it, less text.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
 "expect": "Three rebuilt slides with headlines like: “Online account opening launched in August and app downloads grew”; “Salmiya customers wait twice as long as Jabriya”; “Q3 deposits grew to KWD 171.0 million, but Salmiya fell”.",
@@ -566,19 +622,6 @@
 "k": "table",
 "h": "Topics, or a story?",
 "flat": "Do: Cover the right column, then reveal it. · Expect: The right column can be presented with no slides. · If the room is silent: Read the right column aloud as one paragraph."
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option A.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b4",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option A. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
 "say": "If your partner cannot retell it from the titles, the deck will not work either.",
@@ -709,19 +752,6 @@
 },
 {
 "say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b5",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
-},
-{
-"say": null,
 "do": "Read each fact. Ask which one changes their choice at the bank.",
 "expect": "The license and the policy.",
 "silent": "Ask: who has a Copilot license today?",
@@ -788,19 +818,6 @@
 "k": "player",
 "h": "Prompt playback, Demo 1.6: One chart, one message",
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup table and draw the chart in PowerPoint live. · Say: “The chart has one job: make the room see the drop in 10 seconds.”"
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b6",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
 "say": null,
@@ -897,19 +914,6 @@
 "k": "sort",
 "h": "Green, amber or red? Tap a card.",
 "flat": "5 min. · Do: Read each card aloud. The room calls the answer, then tap the card. · Expect: Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers. · Fallback: Read the answers from the backup table. · Say: “Before you paste anything, look at the light.”"
-},
-{
-"say": null,
-"do": "Read the question. Ask for hands up on each option, then tap the most popular one.",
-"expect": "Option B.",
-"silent": "ask one table to choose together, then tap their choice.",
-"fallback": null,
-"more": [],
-"time": "1 min",
-"t": "b2",
-"k": "check",
-"h": "Quick check",
-"flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option B. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
 "say": "The story stays. The person disappears.",
