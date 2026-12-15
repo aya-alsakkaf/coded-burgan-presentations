@@ -2708,6 +2708,49 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
 .llm-note b{color:var(--rose-lt)}
 .llm-foot{font-family:var(--mono);font-size:11px;color:var(--w6);margin-top:6px}
 
+/* ===== visuals.py: drawn pictures, charts and diagrams ===== */
+.pk-ana .wk-ana-viz{width:min(56%,700px)}
+.pk-wide{width:100%;max-width:1180px;margin:4px 0 2px}
+.pk-wide svg,.pk-ana svg{width:100%;height:auto;display:block;overflow:visible}
+.pk-t{font-family:var(--cd-font-sans);fill:#E8EEF8}
+.pk-m{font-family:var(--cd-font-mono);fill:#C9D3E3;letter-spacing:.04em}
+.pk-hot{fill:var(--cd-accent-soft)}
+.pk-ok{fill:#7FE0A8}.pk-bad{fill:#FF8A8A}.pk-amb{fill:#FFC46B}
+.pk-s{fill:none;stroke:var(--cd-accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-sh{fill:none;stroke:var(--cd-accent-soft);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pk-sd{fill:none;stroke:rgba(255,255,255,.35);stroke-width:2;stroke-linecap:round}
+.pk-sbad{fill:none;stroke:#FF8A8A;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-sok{fill:none;stroke:#7FE0A8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-samb{fill:none;stroke:#FFC46B;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-fill{fill:color-mix(in srgb,var(--cd-accent) 16%,transparent)}
+.pk-paper{fill:#F4F1E8}.pk-ink{fill:#1A1A1A}.pk-ink2{fill:#6B6B6B}.pk-rule{stroke:#1A1A1A;stroke-width:1.6}
+.pk-hl{fill:#FFE08A}
+.pk-in{opacity:0}
+.cd-slide.active .pk-in{animation:pkIn .7s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.pk-pop{opacity:0;transform-box:fill-box;transform-origin:center}
+.cd-slide.active .pk-pop{animation:pkPop .55s cubic-bezier(.2,1.4,.4,1) forwards;animation-delay:var(--d,0s)}
+@keyframes pkPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.pk-draw{stroke-dasharray:var(--len,1400);stroke-dashoffset:var(--len,1400)}
+.cd-slide.active .pk-draw{animation:pkDraw var(--t,1.8s) ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkDraw{to{stroke-dashoffset:0}}
+.pk-grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0)}
+.pk-grow.down{transform-origin:top}
+.cd-slide.active .pk-grow{animation:pkGrow .8s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkGrow{to{transform:scaleY(1)}}
+.pk-sweep{transform-box:fill-box;transform-origin:left;transform:scaleX(0)}
+.cd-slide.active .pk-sweep{animation:pkSweep .9s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkSweep{to{transform:scaleX(1)}}
+.pk-wave{animation:pkWave 3s linear infinite}
+@keyframes pkWave{to{transform:translateX(-120px)}}
+.pk-video{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:center;width:100%;max-width:1180px}
+.pk-frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.pk-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pk-vside{display:flex;flex-direction:column;gap:12px;font-size:18px;line-height:1.5}
+.pk-vside a{color:var(--cd-accent-soft)}
+.pk-vside small{opacity:.7;font-size:13px}
+@media print, (prefers-reduced-motion: reduce){.pk-in,.pk-pop{opacity:1!important;animation:none!important}.pk-draw{stroke-dashoffset:0!important;animation:none!important}.pk-grow,.pk-sweep{transform:none!important;animation:none!important}.pk-wave{animation:none!important}}
+
 .lw-col{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:start;margin-top:6px}
 .lw-paper{background:#F4F1E8;color:#1A1A1A;border-radius:10px;padding:22px 26px;font-family:Georgia,serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .lw-paper h4{font-size:21px;margin:0 0 12px;color:#1A1A1A;font-weight:700;line-height:1.25}
@@ -2863,11 +2906,11 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-key">The first two choose an answer. The third makes something new.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b1ailayers" data-sec="1" data-ch="Four words, one inside the other." data-screen-label="10 Four words, one inside the other.">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="b1ailayers" data-sec="1" data-ch="Four words, one inside the other." data-screen-label="10 Four words, one inside the other.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 1 · AI basics</div><h2 class="cd-h2">Four words, <em>one inside the other.</em></h2></div></div>
-  <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Term</th><th>What it means</th><th>Example</th></tr></thead><tbody><tr><td><b>AI</b></td><td>Machines doing tasks that need human thinking</td><td>A chess program, a route planner</td></tr><tr><td><b>Machine learning</b></td><td>AI that learns patterns from data, not fixed rules</td><td>Card fraud detection, credit scoring</td></tr><tr><td><b>Generative AI</b></td><td>Machine learning that creates new content</td><td>Images, music, slides, text</td></tr><tr><td><b>Large language model (LLM)</b></td><td>Generative AI trained on huge amounts of text</td><td>The models inside Claude and Copilot</td></tr></tbody></table></div>
-  <p class="wk-key">Each row sits inside the one above it.</p>
+  <div class="pk-wide cd-up" style="--i:1"><svg viewBox="0 0 960 400" role="img" aria-label="Four circles, one inside the other: AI, machine learning, generative AI, large language models"><g class="pk-pop" style="--d:0.2s"><ellipse cx="250" cy="210" rx="230" ry="180" class="pk-s pk-fill"/><text x="250" y="56" text-anchor="middle" class="pk-t" style="font:700 18px var(--cd-font-sans)">AI</text></g><g class="pk-in" style="--d:0.4s"><text x="520" y="56" class="pk-t" style="font:700 19px var(--cd-font-sans)">AI</text><text x="520" y="80" class="pk-t" style="font:15px var(--cd-font-sans);opacity:.9">Machines doing tasks that need human thinking</text><text x="520" y="102" class="pk-m" style="font-size:13px">e.g. chess programs, route planners</text></g><g class="pk-pop" style="--d:0.7s"><ellipse cx="250" cy="250" rx="178" ry="140" class="pk-s pk-fill"/><text x="250" y="136" text-anchor="middle" class="pk-t" style="font:700 18px var(--cd-font-sans)">Machine learning</text></g><g class="pk-in" style="--d:0.9s"><text x="520" y="142" class="pk-t" style="font:700 19px var(--cd-font-sans)">Machine learning</text><text x="520" y="166" class="pk-t" style="font:15px var(--cd-font-sans);opacity:.9">Learns patterns from data, not fixed rules</text><text x="520" y="188" class="pk-m" style="font-size:13px">e.g. card fraud detection, credit scoring</text></g><g class="pk-pop" style="--d:1.2s"><ellipse cx="250" cy="290" rx="126" ry="100" class="pk-s pk-fill"/><text x="250" y="216" text-anchor="middle" class="pk-t" style="font:700 18px var(--cd-font-sans)">Generative AI</text></g><g class="pk-in" style="--d:1.4s"><text x="520" y="228" class="pk-t" style="font:700 19px var(--cd-font-sans)">Generative AI</text><text x="520" y="252" class="pk-t" style="font:15px var(--cd-font-sans);opacity:.9">Creates new content</text><text x="520" y="274" class="pk-m" style="font-size:13px">e.g. images, music, slides, text</text></g><g class="pk-pop" style="--d:1.7s"><ellipse cx="250" cy="330" rx="74" ry="60" class="pk-sh pk-fill"/><text x="250" y="296" text-anchor="middle" class="pk-hot" style="font:700 15px var(--cd-font-sans)">LLM</text></g><g class="pk-in" style="--d:1.9s"><text x="520" y="314" class="pk-hot" style="font:700 19px var(--cd-font-sans)">Large language model (LLM)</text><text x="520" y="338" class="pk-t" style="font:15px var(--cd-font-sans);opacity:.9">Generative AI trained on huge amounts of text</text><text x="520" y="360" class="pk-m" style="font-size:13px">e.g. the models inside Claude and Copilot</text></g></svg></div>
+  <p class="wk-key">Each circle sits inside the one before it.</p>
  </div>
 </section>
 <section class="cd-slide cd-slide--stage wk-llm-slide" id="b1llm" data-sec="1" data-ch="It writes by guessing the next word." data-screen-label="11 It writes by guessing the next word.">
@@ -3052,28 +3095,41 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-fb" aria-live="polite"></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-demo" id="b3col" data-sec="1" data-ch="Demo 1.3" data-screen-label="30 Demo 1.3">
+<section class="cd-slide cd-slide--stage" id="b3vid" data-sec="1" data-ch="Columbia, February 2003." data-screen-label="30 Columbia, February 2003.">
+ <div class="cd-wrap">
+<div class="cd-head"><div><div class="cd-eyebrow">Block 2 · what happened</div><h2 class="cd-h2">Columbia, <em>February 2003.</em></h2></div></div>
+  <div class="pk-video cd-up" style="--i:1"><div class="pk-frame"><iframe src="https://www.youtube-nocookie.com/embed/IgQ3ekcvyRA?rel=0" title="Columbia, &lt;span class=&quot;hl&quot;&gt;February 2003.&lt;/span&gt;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><div class="pk-vside"><p>At launch, a piece of foam hit the left wing. Sixteen days later, Columbia broke up on its way home. Seven crew died. Watch what the engineers saw.</p><p><a href="https://www.pbs.org/video/the-failure-that-led-to-the-columbia-tragedy-o3mjlb/" target="_blank" rel="noopener">Open the PBS clip (1:35)</a></p><small>If the video does not play, open the link, or tell the story in your own words.</small></div></div>
+  <p class="wk-key">The engineers knew. The slide hid it.</p>
+ </div>
+</section>
+<section class="cd-slide cd-slide--stage wk-demo" id="b3col" data-sec="1" data-ch="Demo 1.3" data-screen-label="31 Demo 1.3">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Demo 1.3 · slide autopsy</div><h2 class="cd-h2">Find the line <em>that mattered.</em></h2></div><div class="wk-chips"><span class="cd-chip">A real slide, recreated</span></div></div>
   <div class="lw-col"><div class="lw-paper"><h4>Review of Test Data Indicates Conservatism for Tile Penetration</h4><button type="button" class="l1">The existing SOFI on tile test data used to create Crater was reviewed along with STS-87 Southern Tile damage data</button><button type="button" class="l2">Crater overpredicted penetration of tile coating significantly</button><button type="button" class="l1">Significant energy is required for the softer SOFI particle to penetrate the relatively hard tile coating</button><button type="button" class="l2">Test results do show that it is possible at sufficient mass and velocity</button><button type="button" class="l1">Conversely, once tile is penetrated SOFI can cause significant damage</button><button type="button" class="l1">Flight condition is significantly outside of test database</button><button type="button" class="l2 hit">Volume of ramp is 1920cu in vs 3 cu in for test</button></div><div class="lw-side"><p>Tap the line you think matters most. Then reveal.</p><button type="button" class="lw-btn lw-reveal">Reveal</button><div class="lw-ans"><b>The smallest line.</b> The foam block was about 1,920 cubic inches. The tests used about 3. That is 640 times bigger, so the reassuring title was not supported.</div><p class="lw-cap">Recreated from the Columbia Accident Investigation Board report, volume 1, page 191.</p></div></div>
   <p class="wk-key">Bullets and a calm title can hide the one thing that matters.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b3caib" data-sec="1" data-ch="The danger was hidden in a bullet." data-screen-label="31 The danger was hidden in a bullet.">
+<section class="cd-slide cd-slide--stage wk-statement" id="b3caib" data-sec="1" data-ch="The danger was hidden in a bullet." data-screen-label="32 The danger was hidden in a bullet.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 2 · the lesson<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">The danger <em>was hidden</em> in a bullet.</h2>
   <p class="cd-lede wk-lead">The Columbia accident board found that a manager reading the key slide would not see it described a life-threatening situation. The fact sat in a small bullet under a reassuring title.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b3an" data-sec="1" data-ch="A crowded shop window sells nothing." data-screen-label="32 A crowded shop window sells nothing.">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="b3an" data-sec="1" data-ch="A crowded shop window sells nothing." data-screen-label="33 A crowded shop window sells nothing.">
  <div class="cd-wrap">
-  <div class="cd-eyebrow">Block 2 · the picture<span class=cd-rule></span></div>
-  <h2 class="cd-h1 wk-rule">A crowded shop window <em>sells nothing.</em></h2>
-  <p class="cd-lede wk-lead">When everything is on show, the eye finds nothing. One product, well lit, sells.</p>
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 2 · the picture<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">A crowded shop window <em>sells nothing.</em></h2><p class="cd-lede">When everything is on show, the eye finds nothing. One product, well lit, sells.</p><p class="wk-key">One point per slide, well lit.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 600 360" role="img" aria-label="Two shop windows: one crowded with everything, one with a single product under a light">
+<g class="pk-in" style="--d:0s"><rect x="30" y="80" width="240" height="210" rx="6" class="pk-sd"/><path d="M30 80 l20 -34 h200 l20 34" class="pk-sd"/>
+<rect x="330" y="80" width="240" height="210" rx="6" class="pk-s"/><path d="M330 80 l20 -34 h200 l20 34" class="pk-s"/></g>
+<rect x="109" y="133" width="34" height="14" rx="3" class="pk-s pk-pop" style="--d:0.20s"/><rect x="151" y="165" width="16" height="27" rx="3" class="pk-sd pk-pop" style="--d:0.25s"/><rect x="51" y="175" width="16" height="15" rx="3" class="pk-samb pk-pop" style="--d:0.30s"/><rect x="129" y="234" width="18" height="19" rx="3" class="pk-sbad pk-pop" style="--d:0.35s"/><rect x="169" y="252" width="31" height="24" rx="3" class="pk-s pk-pop" style="--d:0.40s"/><rect x="239" y="117" width="40" height="21" rx="3" class="pk-sd pk-pop" style="--d:0.45s"/><rect x="73" y="128" width="23" height="36" rx="3" class="pk-samb pk-pop" style="--d:0.50s"/><rect x="80" y="197" width="33" height="23" rx="3" class="pk-sbad pk-pop" style="--d:0.55s"/><rect x="154" y="119" width="16" height="18" rx="3" class="pk-s pk-pop" style="--d:0.60s"/><rect x="180" y="174" width="23" height="30" rx="3" class="pk-sd pk-pop" style="--d:0.65s"/><rect x="135" y="155" width="38" height="33" rx="3" class="pk-samb pk-pop" style="--d:0.70s"/><rect x="93" y="196" width="30" height="38" rx="3" class="pk-sbad pk-pop" style="--d:0.75s"/><rect x="190" y="153" width="43" height="16" rx="3" class="pk-s pk-pop" style="--d:0.80s"/><rect x="128" y="224" width="19" height="27" rx="3" class="pk-sd pk-pop" style="--d:0.85s"/><rect x="52" y="210" width="37" height="29" rx="3" class="pk-samb pk-pop" style="--d:0.90s"/><rect x="219" y="157" width="35" height="30" rx="3" class="pk-sbad pk-pop" style="--d:0.95s"/><rect x="160" y="178" width="39" height="40" rx="3" class="pk-s pk-pop" style="--d:1.00s"/><rect x="139" y="210" width="16" height="33" rx="3" class="pk-sd pk-pop" style="--d:1.05s"/><rect x="173" y="259" width="39" height="21" rx="3" class="pk-samb pk-pop" style="--d:1.10s"/><rect x="121" y="210" width="15" height="26" rx="3" class="pk-sbad pk-pop" style="--d:1.15s"/><rect x="78" y="128" width="16" height="35" rx="3" class="pk-s pk-pop" style="--d:1.20s"/><rect x="70" y="147" width="26" height="38" rx="3" class="pk-sd pk-pop" style="--d:1.25s"/><rect x="60" y="177" width="30" height="39" rx="3" class="pk-samb pk-pop" style="--d:1.30s"/><rect x="208" y="240" width="22" height="24" rx="3" class="pk-sbad pk-pop" style="--d:1.35s"/><rect x="116" y="243" width="43" height="17" rx="3" class="pk-s pk-pop" style="--d:1.40s"/><rect x="79" y="145" width="21" height="27" rx="3" class="pk-sd pk-pop" style="--d:1.45s"/><text x="162" y="142" class="pk-bad pk-m pk-pop" style="font-size:12px;--d:1.40s">SALE!</text><text x="51" y="167" class="pk-bad pk-m pk-pop" style="font-size:12px;--d:1.48s">SALE!</text><text x="120" y="191" class="pk-bad pk-m pk-pop" style="font-size:12px;--d:1.56s">SALE!</text><text x="231" y="210" class="pk-bad pk-m pk-pop" style="font-size:12px;--d:1.64s">SALE!</text><text x="148" y="199" class="pk-bad pk-m pk-pop" style="font-size:12px;--d:1.72s">SALE!</text><text x="178" y="109" class="pk-bad pk-m pk-pop" style="font-size:12px;--d:1.80s">SALE!</text>
+<path d="M450 92 L392 270 H508 Z" fill="rgba(255,224,138,.13)" class="pk-in" style="--d:1.0s"/>
+<g class="pk-pop" style="--d:1.3s"><path d="M416 222 h68 l-7 46 h-54 Z" class="pk-sh pk-fill"/><path d="M434 222 q16 -34 32 0" class="pk-sh"/></g>
+<text x="150" y="322" text-anchor="middle" class="pk-bad pk-m pk-in" style="font-size:15px;--d:1.8s">Everything on show</text>
+<text x="450" y="322" text-anchor="middle" class="pk-ok pk-m pk-in" style="font-size:15px;--d:2s">One product, well lit</text>
+</svg></div></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b3mayer" data-sec="1" data-ch="Three rules from multimedia research." data-screen-label="33 Three rules from multimedia research.">
+<section class="cd-slide cd-slide--stage" id="b3mayer" data-sec="1" data-ch="Three rules from multimedia research." data-screen-label="34 Three rules from multimedia research.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 2 · Mayer&#x27;s rules</div><h2 class="cd-h2">Three rules from <em>multimedia research.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up wk-c3" style="--i:0"><span class="cd-k">Coherence</span><b>Cut what does not help</b><p>Extra words, pictures and decoration lower what people learn.</p><small>Cut the clutter</small></div><div class="cd-card cd-up wk-c3" style="--i:1"><span class="cd-k">Signaling</span><b>Point to what matters</b><p>Highlight the key word, number or bar so the eye goes there first.</p><small>One color for the point</small></div><div class="cd-card cd-up wk-c3" style="--i:2"><span class="cd-k">Redundancy</span><b>Do not read the slide</b><p>Words on screen plus the same words spoken overload the listener.</p><small>Say it, show a picture</small></div></div>
@@ -3081,7 +3137,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-src">Mayer (2024), Educational Psychology Review: 15 principles from 200+ experiments. A 2025 meta-analysis confirms them.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b3t1" data-sec="1" data-ch="The title states the finding." data-screen-label="34 The title states the finding.">
+<section class="cd-slide cd-slide--stage" id="b3t1" data-sec="1" data-ch="The title states the finding." data-screen-label="35 The title states the finding.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 2 · the idea</div><h2 class="cd-h2">The title <em>states the finding.</em></h2></div><div class="wk-chips"><span class="cd-chip">The idea</span></div></div>
   <div class="wk-def"><span class="cd-k">ASSERTION-EVIDENCE</span><p>The title is a <b>full sentence</b> that says what the slide proves. The body is the <b>evidence</b>: a chart, a picture, a number. Not bullets.</p></div>
@@ -3089,14 +3145,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-key">Topic titles name. Headline titles tell.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b3swap" data-sec="1" data-ch="From a topic to a finding." data-screen-label="35 From a topic to a finding.">
+<section class="cd-slide cd-slide--stage" id="b3swap" data-sec="1" data-ch="From a topic to a finding." data-screen-label="36 From a topic to a finding.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 2 · topic to headline</div><h2 class="cd-h2">From a topic <em>to a finding.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table "><thead><tr><th>Topic title</th><th>Headline title</th></tr></thead><tbody><tr><td>Staffing</td><td>Jahra still has one teller post open</td></tr><tr><td>Jabriya Branch</td><td>Jabriya grew fastest after the August savings campaign</td></tr><tr><td>Facilities</td><td>Salmiya's new counters and self-service area are complete</td></tr></tbody></table></div>
   <p class="wk-key">Pictures over bullets: people remember pictures better.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b3t2" data-sec="1" data-ch="A picture beats a bullet." data-screen-label="36 A picture beats a bullet.">
+<section class="cd-slide cd-slide--stage" id="b3t2" data-sec="1" data-ch="A picture beats a bullet." data-screen-label="37 A picture beats a bullet.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 2 · the evidence</div><h2 class="cd-h2">A picture <em>beats a bullet.</em></h2></div><div class="wk-chips"><span class="cd-chip">The idea</span></div></div>
   <div class="wk-def"><span class="cd-k">PICTURE SUPERIORITY</span><p>People remember <b>pictures</b> better than the same idea in words, days later.</p></div>
@@ -3104,7 +3160,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-key">Show the evidence. Say the words.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="b3task" data-sec="1" data-ch="Your turn 1.3" data-screen-label="37 Your turn 1.3">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="b3task" data-sec="1" data-ch="Your turn 1.3" data-screen-label="38 Your turn 1.3">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 1.3 · Your turn · teams of 4 · 17 min</div>
@@ -3121,7 +3177,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b3vote" data-sec="1" data-ch="Walk the room. Vote with your hands." data-screen-label="38 Walk the room. Vote with your hands.">
+<section class="cd-slide cd-slide--stage wk-statement" id="b3vote" data-sec="1" data-ch="Walk the room. Vote with your hands." data-screen-label="39 Walk the room. Vote with your hands.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 2 · gallery vote<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Walk the room. <em>Vote with your hands.</em></h2>
@@ -3129,7 +3185,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="5" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">5:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--section wk-story-slide" id="b4story" data-sec="2" data-ch="Block 3 · Story before slides" data-screen-label="39 Block 3 · Story before slides">
+<section class="cd-slide cd-slide--section wk-story-slide" id="b4story" data-sec="2" data-ch="Block 3 · Story before slides" data-screen-label="40 Block 3 · Story before slides">
  <div class="cd-wrap">
   <div class="cd-sec-panel"><span class="cd-sec-num">03</span><span class="cd-sec-lbl">Block 3 · Story before slides</span></div>
   <div class="cd-sec-body">
@@ -3140,21 +3196,57 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b4duarte" data-sec="2" data-ch="Move between what is and what could be." data-screen-label="40 Move between what is and what could be.">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="b4duarte" data-sec="2" data-ch="Move between what is and what could be." data-screen-label="41 Move between what is and what could be.">
  <div class="cd-wrap">
-  <div class="cd-eyebrow">Block 3 · clip · Nancy Duarte<span class=cd-rule></span></div>
-  <h2 class="cd-h1 wk-rule">Move between <em>what is and what could be.</em></h2>
-  <p class="cd-lede wk-lead">Great talks contrast today with a better future, again and again, then end with a call to act.</p>
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 3 · clip · Nancy Duarte<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">Move between <em>what is and what could be.</em></h2><p class="cd-lede">Great talks contrast today with a better future, again and again, then end with a call to act.</p><p class="wk-key">Watch the shape, not the speaker.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 640 330" role="img" aria-label="The shape of a talk: it moves between what is and what could be, then ends with a call to act">
+<line x1="40" y1="120" x2="600" y2="120" class="pk-sd" stroke-dasharray="6 6"/><line x1="40" y1="250" x2="600" y2="250" class="pk-sd" stroke-dasharray="6 6"/>
+<text x="40" y="110" class="pk-hot pk-m" style="font-size:14px">WHAT COULD BE</text><text x="40" y="276" class="pk-m" style="font-size:14px">WHAT IS</text>
+<path d="M60 250 L124 120 L188 250 L252 120 L316 250 L380 120 L444 250 L508 120 L578 60" class="pk-sh pk-draw" style="--len:1400;--t:3s;--d:.3s"/>
+<g class="pk-pop" style="--d:3.2s"><circle cx="578" cy="60" r="9" class="pk-hot"/>
+<text x="568" y="42" text-anchor="end" class="pk-t" style="font:700 17px var(--cd-font-sans)">The call to act</text></g>
+<text x="60" y="306" class="pk-m pk-in" style="font-size:13px;--d:.5s">Start: today</text>
+<text x="330" y="306" text-anchor="middle" class="pk-m pk-in" style="font-size:13px;--d:1.5s">Middle: contrast</text>
+<text x="590" y="306" text-anchor="end" class="pk-m pk-in" style="font-size:13px;--d:3s">End: a better future</text>
+</svg></div></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b4an" data-sec="2" data-ch="A newspaper puts the news in the headline." data-screen-label="41 A newspaper puts the news in the headline.">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="b4an" data-sec="2" data-ch="A newspaper puts the news in the headline." data-screen-label="42 A newspaper puts the news in the headline.">
  <div class="cd-wrap">
-  <div class="cd-eyebrow">Block 3 · the picture<span class=cd-rule></span></div>
-  <h2 class="cd-h1 wk-rule">A newspaper puts the news <em>in the headline.</em></h2>
-  <p class="cd-lede wk-lead">You read the headline and know the story. The detail comes after, for those who want it.</p>
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 3 · the picture<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">A newspaper puts the news <em>in the headline.</em></h2><p class="cd-lede">You read the headline and know the story. The detail comes after, for those who want it.</p><p class="wk-key">Your slide title is the headline.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 640 420" role="img" aria-label="A newspaper front page: the headline gives the story, the columns give the detail">
+<g class="pk-in" style="--d:0s">
+  <rect x="20" y="14" width="420" height="392" rx="6" class="pk-paper"/>
+  <text x="230" y="52" text-anchor="middle" class="pk-ink" style="font:700 28px Georgia,serif;letter-spacing:.04em">THE DAILY LEDGER</text>
+  <line x1="40" y1="64" x2="420" y2="64" class="pk-rule"/>
+  <text x="40" y="80" class="pk-ink2" style="font:11px Georgia,serif">TUESDAY · BUSINESS EDITION</text>
+  <text x="420" y="80" text-anchor="end" class="pk-ink2" style="font:11px Georgia,serif">FICTIONAL</text>
+  <line x1="40" y1="88" x2="420" y2="88" class="pk-rule"/>
+</g>
+<rect x="36" y="100" width="388" height="80" rx="4" class="pk-hl pk-sweep" style="--d:0.9s"/>
+<g class="pk-in" style="--d:0.4s">
+  <text x="44" y="134" class="pk-ink" style="font:800 31px Georgia,serif">Salmiya deposits fall 12%</text>
+  <text x="44" y="168" class="pk-ink" style="font:800 31px Georgia,serif">after branch refit</text>
+  <text x="44" y="200" class="pk-ink2" style="font:italic 15px Georgia,serif">Every other branch grew. A win-back plan is ready.</text>
+</g>
+<g class="pk-in" style="--d:1.4s">
+  <rect x="44" y="216" width="150" height="96" class="pk-ink2" opacity=".35"/>
+  <path d="M56 296 l34 -40 l24 22 l20 -16 l48 34" fill="none" stroke="#4A4A4A" stroke-width="3"/>
+  <rect x="206" y="220" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="232" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="244" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="256" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="268" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="280" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="292" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="304" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="316" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="328" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="340" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="352" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="364" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="376" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="206" y="388" width="214" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="44" y="324" width="150" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="44" y="336" width="150" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="44" y="348" width="150" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="44" y="360" width="150" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="44" y="372" width="150" height="5" rx="2" class="pk-ink2" opacity=".55"/><rect x="44" y="384" width="150" height="5" rx="2" class="pk-ink2" opacity=".55"/>
+</g>
+<g class="pk-pop" style="--d:1.9s">
+  <path d="M432 140 C470 140 480 132 500 120" class="pk-sh"/>
+  <text x="508" y="106" class="pk-t" style="font:700 19px var(--cd-font-sans)">The headline</text>
+  <text x="508" y="128" class="pk-hot pk-m" style="font-size:14px">the story in 3 seconds</text>
+</g>
+<g class="pk-pop" style="--d:2.5s">
+  <path d="M432 330 C470 330 480 322 500 310" class="pk-sd"/>
+  <text x="508" y="300" class="pk-t" style="font:700 19px var(--cd-font-sans)">The columns</text>
+  <text x="508" y="322" class="pk-m" style="font-size:14px">detail, for those</text>
+  <text x="508" y="340" class="pk-m" style="font-size:14px">who want it</text>
+</g>
+</svg></div></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b4t1" data-sec="2" data-ch="Start with the answer." data-screen-label="42 Start with the answer.">
+<section class="cd-slide cd-slide--stage" id="b4t1" data-sec="2" data-ch="Start with the answer." data-screen-label="43 Start with the answer.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · the idea</div><h2 class="cd-h2">Start with <em>the answer.</em></h2></div><div class="wk-chips"><span class="cd-chip">The idea</span></div></div>
   <div class="wk-def"><span class="cd-k">THE PYRAMID PRINCIPLE</span><p>Barbara Minto's rule: put the <b>main answer first</b>, then the few points that support it, then the detail.</p></div>
@@ -3162,14 +3254,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-key">Answer first. Then prove it.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b4scqa" data-sec="2" data-ch="Four steps to the answer." data-screen-label="43 Four steps to the answer.">
+<section class="cd-slide cd-slide--stage" id="b4scqa" data-sec="2" data-ch="Four steps to the answer." data-screen-label="44 Four steps to the answer.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · SCQA</div><h2 class="cd-h2">Four steps <em>to the answer.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table "><thead><tr><th>Step</th><th>What it does</th><th>Liwan Bank</th></tr></thead><tbody><tr><td><b>Situation</b></td><td>What everyone agrees on</td><td>Five branches grew in Q3.</td></tr><tr><td><b>Complication</b></td><td>What changed</td><td>Salmiya fell 12% after the refit.</td></tr><tr><td><b>Question</b></td><td>What the reader now asks</td><td>How do we win the deposits back?</td></tr><tr><td><b>Answer</b></td><td>Your recommendation</td><td>A 90-day win-back campaign from 4 January.</td></tr></tbody></table></div>
   <p class="wk-key">Situation, Complication, Question, Answer.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="b4pp" data-sec="2" data-ch="Demo 1.4 · playback" data-screen-label="44 Demo 1.4 · playback">
+<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="b4pp" data-sec="2" data-ch="Demo 1.4 · playback" data-screen-label="45 Demo 1.4 · playback">
  <div class="cd-wrap">
 <div class="wk-widget"><div class="pp-top"><div><div class="cd-eyebrow">Demo 1.4 · Prompt playback</div><span class="cd-chip wk-tool">Claude · Example · typical result</span>
 <h2 class="cd-h2">Claude finds the storyline in a report</h2></div></div>
@@ -3204,14 +3296,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
 <p class="wk-src">Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.</p></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b4cmp" data-sec="2" data-ch="Topics, or a story?" data-screen-label="45 Topics, or a story?">
+<section class="cd-slide cd-slide--stage" id="b4cmp" data-sec="2" data-ch="Topics, or a story?" data-screen-label="46 Topics, or a story?">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · two storylines</div><h2 class="cd-h2">Topics, or <em>a story?</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Topic titles</th><th>Headline titles</th></tr></thead><tbody><tr><td>Overview</td><td>Salmiya deposits fell 12% in Q3 while the other five branches grew</td></tr><tr><td>Deposits</td><td>The 6-week refit closed the branch from 5 July to 16 August</td></tr><tr><td>New Accounts</td><td>KWD 4.0 million left: customers were sent to Sharq and Hawalli, some went to two other banks</td></tr><tr><td>Customer Experience</td><td>Wait times at Salmiya are now 14 minutes, the longest in the network</td></tr><tr><td>Next Steps</td><td>The refitted branch is ready: new counters, two more tellers from January</td></tr></tbody></table></div>
   <p class="wk-key">Read the right column alone: it tells the story.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="b4task" data-sec="2" data-ch="Your turn 1.4" data-screen-label="46 Your turn 1.4">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="b4task" data-sec="2" data-ch="Your turn 1.4" data-screen-label="47 Your turn 1.4">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 1.4 · Your turn · on your own · 25 min</div>
@@ -3228,7 +3320,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b4swap" data-sec="2" data-ch="Swap storylines. Retell the story." data-screen-label="47 Swap storylines. Retell the story.">
+<section class="cd-slide cd-slide--stage wk-statement" id="b4swap" data-sec="2" data-ch="Swap storylines. Retell the story." data-screen-label="48 Swap storylines. Retell the story.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 3 · headline swap<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Swap storylines. <em>Retell the story.</em></h2>
@@ -3236,14 +3328,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="10" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">10:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b4deb" data-sec="2" data-ch="What a strong storyline always has." data-screen-label="48 What a strong storyline always has.">
+<section class="cd-slide cd-slide--stage" id="b4deb" data-sec="2" data-ch="What a strong storyline always has." data-screen-label="49 What a strong storyline always has.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · debrief</div><h2 class="cd-h2">What a strong storyline <em>always has.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Slide 1</b> states the main message.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Every title</b> is a full sentence with a finding.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Each evidence title</b> carries one number from the source.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>The last title</b> is the ask: what, how much, by when.</span></li></ul>
   <p class="wk-key">Story before slides.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--section wk-story-slide" id="b5story" data-sec="3" data-ch="Block 4 · Tool face-off" data-screen-label="49 Block 4 · Tool face-off">
+<section class="cd-slide cd-slide--section wk-story-slide" id="b5story" data-sec="3" data-ch="Block 4 · Tool face-off" data-screen-label="50 Block 4 · Tool face-off">
  <div class="cd-wrap">
   <div class="cd-sec-panel"><span class="cd-sec-num">04</span><span class="cd-sec-lbl">Block 4 · Tool face-off</span></div>
   <div class="cd-sec-body">
@@ -3254,14 +3346,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b5three" data-sec="3" data-ch="Three tools, three strengths." data-screen-label="50 Three tools, three strengths.">
+<section class="cd-slide cd-slide--stage" id="b5three" data-sec="3" data-ch="Three tools, three strengths." data-screen-label="51 Three tools, three strengths.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 4 · three tools</div><h2 class="cd-h2">Three tools, <em>three strengths.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th></th><th>PowerPoint with Copilot</th><th>Claude</th><th>Gamma</th></tr></thead><tbody><tr><td><b>Best at</b></td><td>Works in the bank's template and Microsoft 365</td><td>Storyline, critique, hard questions, editable slides</td><td>A polished visual draft in minutes</td></tr><tr><td><b>Weak at</b></td><td>Generic first drafts; needs a license</td><td>Plain design without a template; prompt quality matters</td><td>Brand control; PowerPoint export loses some styling</td></tr><tr><td><b>Data</b></td><td>Stays inside the bank's Microsoft 365</td><td>Outside account: green data only unless approved</td><td>Third-party web tool: green data only</td></tr></tbody></table></div>
   <p class="wk-key">Check every fact in every tool.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="b5pp" data-sec="3" data-ch="Demo 1.5 · playback" data-screen-label="51 Demo 1.5 · playback">
+<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="b5pp" data-sec="3" data-ch="Demo 1.5 · playback" data-screen-label="52 Demo 1.5 · playback">
  <div class="cd-wrap">
 <div class="wk-widget"><div class="pp-top"><div><div class="cd-eyebrow">Demo 1.5 · Prompt playback</div><span class="cd-chip wk-tool">PowerPoint with Copilot · Example · typical result</span>
 <h2 class="cd-h2">The same brief in three tools</h2></div></div>
@@ -3296,7 +3388,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
 <p class="wk-src">Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.</p></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="b5task" data-sec="3" data-ch="Your turn 1.5" data-screen-label="52 Your turn 1.5">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="b5task" data-sec="3" data-ch="Your turn 1.5" data-screen-label="53 Your turn 1.5">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 1.5 · Your turn · three teams of about 7 · 20 min</div>
@@ -3313,7 +3405,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b5demos" data-sec="3" data-ch="Three minutes each. Be honest." data-screen-label="53 Three minutes each. Be honest.">
+<section class="cd-slide cd-slide--stage wk-statement" id="b5demos" data-sec="3" data-ch="Three minutes each. Be honest." data-screen-label="54 Three minutes each. Be honest.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 4 · team demos<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Three minutes each. <em>Be honest.</em></h2>
@@ -3321,21 +3413,21 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="10" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">10:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b5score" data-sec="3" data-ch="Score every tool on five things." data-screen-label="54 Score every tool on five things.">
+<section class="cd-slide cd-slide--stage" id="b5score" data-sec="3" data-ch="Score every tool on five things." data-screen-label="55 Score every tool on five things.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 4 · the scorecard</div><h2 class="cd-h2">Score every tool <em>on five things.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Criterion</th><th>The question</th></tr></thead><tbody><tr><td><b>Speed</b></td><td>How fast to a usable draft?</td></tr><tr><td><b>Quality</b></td><td>Are the titles findings, and are the facts right?</td></tr><tr><td><b>Brand control</b></td><td>Can it use the bank's template?</td></tr><tr><td><b>Editing</b></td><td>How easy to change one slide?</td></tr><tr><td><b>Data safety</b></td><td>Where does the material go?</td></tr></tbody></table></div>
   <p class="wk-key">Vote 1 to 5 on each. Data safety can veto.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b5facts" data-sec="3" data-ch="Four facts that decide the tool." data-screen-label="55 Four facts that decide the tool.">
+<section class="cd-slide cd-slide--stage" id="b5facts" data-sec="3" data-ch="Four facts that decide the tool." data-screen-label="56 Four facts that decide the tool.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 4 · know before you choose</div><h2 class="cd-h2">Four facts <em>that decide the tool.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Copilot in PowerPoint</b> needs a Microsoft 365 Copilot license. It can start from the bank's template and a Word file.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Claude for PowerPoint</b> is an add-in for paid Claude plans only.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Gamma's free plan</b> adds a Made by Gamma badge to exports.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Gamma's PowerPoint export</b> has a blank slide master: some styling falls back.</span></li></ul>
   <p class="wk-key">Check the license and the policy before you choose.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b5own" data-sec="3" data-ch="Pick your tool. Start your deck." data-screen-label="56 Pick your tool. Start your deck.">
+<section class="cd-slide cd-slide--stage wk-statement" id="b5own" data-sec="3" data-ch="Pick your tool. Start your deck." data-screen-label="57 Pick your tool. Start your deck.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 4 · your own draft<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Pick your tool. <em>Start your deck.</em></h2>
@@ -3343,21 +3435,21 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="20" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">20:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b6rule" data-sec="4" data-ch="One chart, one message." data-screen-label="57 One chart, one message.">
+<section class="cd-slide cd-slide--stage wk-statement" id="b6rule" data-sec="4" data-ch="One chart, one message." data-screen-label="58 One chart, one message.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 5 · Build sprint<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">One chart, <em>one message.</em></h2>
   <p class="cd-lede wk-lead">Highlight the point in one strong color. Gray the rest. Say the finding in the title. For change over time, use a line.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b6charts" data-sec="4" data-ch="Same data. One clear chart." data-screen-label="58 Same data. One clear chart.">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="b6charts" data-sec="4" data-ch="Same data. One clear chart." data-screen-label="59 Same data. One clear chart.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 5 · three charts</div><h2 class="cd-h2">Same data. <em>One clear chart.</em></h2></div></div>
-  <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up wk-c3 wk-c3--red" style="--i:0"><span class="cd-k">Pie chart</span><b>Six similar slices</b><p>Nobody sees the drop.</p><small>Remove</small></div><div class="cd-card cd-up wk-c3 wk-c3--amber" style="--i:1"><span class="cd-k">3D bars</span><b>Every bar a color</b><p>The eye has no place to land.</p><small>Flatten</small></div><div class="cd-card cd-up wk-c3 wk-c3--green" style="--i:2"><span class="cd-k">Highlighted bars</span><b>Salmiya in red, the rest gray</b><p>The drop is seen in seconds.</p><small>Use</small></div></div>
+  <div class="pk-wide cd-up" style="--i:1"><svg viewBox="0 0 960 330" role="img" aria-label="The same data three ways: a pie chart, seventeen colored bars, and bars with Salmiya highlighted"><path d="M150 150 L150.0 50.0 A100 100 0 0 1 238.4 103.2 Z" fill="#6F9CE8" stroke="#0B1A33" stroke-width="2" class="pk-pop" style="--d:0.1s"/><path d="M150 150 L238.4 103.2 A100 100 0 0 1 234.1 204.1 Z" fill="#9FC0F5" stroke="#0B1A33" stroke-width="2" class="pk-pop" style="--d:0.2s"/><path d="M150 150 L234.1 204.1 A100 100 0 0 1 95.5 233.8 Z" fill="#4F7FCF" stroke="#0B1A33" stroke-width="2" class="pk-pop" style="--d:0.30000000000000004s"/><path d="M150 150 L95.5 233.8 A100 100 0 0 1 50.7 161.5 Z" fill="#B9CFF2" stroke="#0B1A33" stroke-width="2" class="pk-pop" style="--d:0.4s"/><path d="M150 150 L50.7 161.5 A100 100 0 0 1 70.3 89.6 Z" fill="#3B6AB8" stroke="#0B1A33" stroke-width="2" class="pk-pop" style="--d:0.5s"/><path d="M150 150 L70.3 89.6 A100 100 0 0 1 150.0 50.0 Z" fill="#8FB0E8" stroke="#0B1A33" stroke-width="2" class="pk-pop" style="--d:0.6s"/><text x="150" y="290" text-anchor="middle" class="pk-bad pk-m pk-in" style="font-size:15px;--d:.8s">Pie: nobody sees the drop</text><rect x="340" y="210" width="11" height="40" fill="#FF8A8A" class="pk-grow" style="--d:0.9s"/><rect x="355" y="173" width="11" height="77" fill="#FFC46B" class="pk-grow" style="--d:0.9400000000000001s"/><rect x="370" y="136" width="11" height="114" fill="#7FE0A8" class="pk-grow" style="--d:0.98s"/><rect x="385" y="209" width="11" height="41" fill="#6F9CE8" class="pk-grow" style="--d:1.02s"/><rect x="400" y="172" width="11" height="78" fill="#C59BFF" class="pk-grow" style="--d:1.06s"/><rect x="415" y="135" width="11" height="115" fill="#FF9BD2" class="pk-grow" style="--d:1.1s"/><rect x="430" y="208" width="11" height="42" fill="#FF8A8A" class="pk-grow" style="--d:1.1400000000000001s"/><rect x="445" y="171" width="11" height="79" fill="#FFC46B" class="pk-grow" style="--d:1.1800000000000002s"/><rect x="460" y="134" width="11" height="116" fill="#7FE0A8" class="pk-grow" style="--d:1.22s"/><rect x="475" y="207" width="11" height="43" fill="#6F9CE8" class="pk-grow" style="--d:1.26s"/><rect x="490" y="170" width="11" height="80" fill="#C59BFF" class="pk-grow" style="--d:1.3s"/><rect x="505" y="133" width="11" height="117" fill="#FF9BD2" class="pk-grow" style="--d:1.34s"/><rect x="520" y="206" width="11" height="44" fill="#FF8A8A" class="pk-grow" style="--d:1.38s"/><rect x="535" y="169" width="11" height="81" fill="#FFC46B" class="pk-grow" style="--d:1.42s"/><rect x="550" y="132" width="11" height="118" fill="#7FE0A8" class="pk-grow" style="--d:1.46s"/><rect x="565" y="205" width="11" height="45" fill="#6F9CE8" class="pk-grow" style="--d:1.5s"/><rect x="580" y="168" width="11" height="82" fill="#C59BFF" class="pk-grow" style="--d:1.54s"/><path d="M334 250 h270 M334 250 v-200" class="pk-sd"/><line x1="334" y1="250" x2="604" y2="250" class="pk-sd" opacity=".4"/><line x1="334" y1="210" x2="604" y2="210" class="pk-sd" opacity=".4"/><line x1="334" y1="170" x2="604" y2="170" class="pk-sd" opacity=".4"/><line x1="334" y1="130" x2="604" y2="130" class="pk-sd" opacity=".4"/><line x1="334" y1="90" x2="604" y2="90" class="pk-sd" opacity=".4"/><text x="470" y="290" text-anchor="middle" class="pk-amb pk-m pk-in" style="font-size:15px;--d:1.6s">17 bars: no place to land</text><rect x="680" y="160" width="30" height="84"  class="pk-bad pk-grow down" style="--d:1.8s"/><text x="695" y="262" text-anchor="middle" class="pk-m" style="font-size:10.5px">Sal</text><rect x="722" y="139" width="30" height="21" fill="rgba(255,255,255,.35)" class=" pk-grow" style="--d:1.8800000000000001s"/><text x="737" y="178" text-anchor="middle" class="pk-m" style="font-size:10.5px">Haw</text><rect x="764" y="132" width="30" height="28" fill="rgba(255,255,255,.35)" class=" pk-grow" style="--d:1.96s"/><text x="779" y="178" text-anchor="middle" class="pk-m" style="font-size:10.5px">Sha</text><rect x="806" y="118" width="30" height="42" fill="rgba(255,255,255,.35)" class=" pk-grow" style="--d:2.04s"/><text x="821" y="178" text-anchor="middle" class="pk-m" style="font-size:10.5px">Jab</text><rect x="848" y="125" width="30" height="35" fill="rgba(255,255,255,.35)" class=" pk-grow" style="--d:2.12s"/><text x="863" y="178" text-anchor="middle" class="pk-m" style="font-size:10.5px">Jah</text><rect x="890" y="146" width="30" height="14" fill="rgba(255,255,255,.35)" class=" pk-grow" style="--d:2.2s"/><text x="905" y="178" text-anchor="middle" class="pk-m" style="font-size:10.5px">Fah</text><line x1="672" y1="160" x2="932" y2="160" class="pk-sd"/><text x="802" y="40" text-anchor="middle" class="pk-t pk-in" style="font:700 15px var(--cd-font-sans);--d:2.4s">Salmiya fell 12%</text><text x="802" y="290" text-anchor="middle" class="pk-ok pk-m pk-in" style="font-size:15px;--d:2.6s">Highlighted: seen in seconds</text></svg></div>
   <p class="wk-key">Highlight the point. Gray the rest.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="b6pp" data-sec="4" data-ch="Demo 1.6 · playback" data-screen-label="59 Demo 1.6 · playback">
+<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="b6pp" data-sec="4" data-ch="Demo 1.6 · playback" data-screen-label="60 Demo 1.6 · playback">
  <div class="cd-wrap">
 <div class="wk-widget"><div class="pp-top"><div><div class="cd-eyebrow">Demo 1.6 · Prompt playback</div><span class="cd-chip wk-tool">Claude · Example · typical result</span>
 <h2 class="cd-h2">One chart, one message</h2></div></div>
@@ -3392,14 +3484,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
 <p class="wk-src">Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.</p></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b6list" data-sec="4" data-ch="Before you call it version 1." data-screen-label="60 Before you call it version 1.">
+<section class="cd-slide cd-slide--stage" id="b6list" data-sec="4" data-ch="Before you call it version 1." data-screen-label="61 Before you call it version 1.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 5 · deck v1 checklist</div><h2 class="cd-h2">Before you call it <em>version 1.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Slide 1</b> states the main message.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Every title</b> is a full sentence.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>One data slide</b> with one point, highlighted.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>No customer data</b>, and every number is in the source.</span></li></ul>
   <p class="wk-key">Raise your hand for a 1-to-1 check.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="b6task" data-sec="4" data-ch="Your turn 1.6" data-screen-label="61 Your turn 1.6">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="b6task" data-sec="4" data-ch="Your turn 1.6" data-screen-label="62 Your turn 1.6">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 1.6 · Your turn · on your own · 27 min</div>
@@ -3411,12 +3503,12 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
   <div class="cd-exercise">
     <div class="cd-exercise-head"><span class="cd-chip">Your time: 27 min</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="27" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">27:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
-    <ol class="cd-steps"><li>Open your storyline from Task 1.4, or download liwan-storyline-sample.docx.</li><li>Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.</li><li>Add one data slide: one chart, one message. Reuse the Demo 1.6 chart prompt.</li><li>Check every number and claim against your source. Raise your hand for a 1-to-1 check.</li></ol>
-    <div class="wk-chat wk-chat--tight"><div class="wk-chat-bar"><span class="wk-chat-av"><svg class="cd-ic"><use href="#i-chat"/></svg></span><div><b>Your chosen tool</b><small>copy, paste, then check</small></div></div><div class="wk-chat-body"><div class="wk-msg wk-msg--me"><span class="wk-msg-k">Build from the storyline</span><span class="ptxt">Build one slide for each of these headline titles. Keep each title exactly as written. Under each title, add only the evidence that supports it, as one chart, one picture or at most 3 short lines. Titles: [paste your storyline]</span><button class="wk-copy" type="button">Copy</button></div><div class="wk-msg wk-msg--me"><span class="wk-msg-k">Check against the evidence</span><span class="ptxt">Check this deck against these rules: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.</span><button class="wk-copy" type="button">Copy</button></div><div class="wk-msg wk-msg--them"><span class="wk-msg-k">What to look for</span>Copy your titles first. Fill the evidence second. Design last.</div></div><div class="wk-chat-foot">Task 1.6 is on your lab. Tool slow, or a free account at its limit? Continue from the backup.</div></div>
+    <ol class="cd-steps"><li>Open your storyline from Task 1.4, or download liwan-storyline-sample.docx.</li><li>Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.</li><li>Add one data slide: one chart, one message. Use the chart prompt on this card.</li><li>Check every number and claim against your source. Raise your hand for a 1-to-1 check.</li></ol>
+    <div class="wk-chat wk-chat--tight"><div class="wk-chat-bar"><span class="wk-chat-av"><svg class="cd-ic"><use href="#i-chat"/></svg></span><div><b>Your chosen tool</b><small>copy, paste, then check</small></div></div><div class="wk-chat-body"><div class="wk-msg wk-msg--me"><span class="wk-msg-k">Build from the storyline</span><span class="ptxt">Build one slide for each of these headline titles. Keep each title exactly as written. Under each title, add only the evidence that supports it, as one chart, one picture or at most 3 short lines. Titles: [paste your storyline]</span><button class="wk-copy" type="button">Copy</button></div><div class="wk-msg wk-msg--me"><span class="wk-msg-k">Chart prompt</span><span class="ptxt">Make one chart from the attached liwan-branch-kpis-2026.xlsx: Salmiya deposits from June to September 2026 against the other five branches. Salmiya in one strong color, the rest gray. The title states the finding.</span><button class="wk-copy" type="button">Copy</button></div><div class="wk-msg wk-msg--me"><span class="wk-msg-k">Check against the evidence</span><span class="ptxt">Check this deck: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.</span><button class="wk-copy" type="button">Copy</button></div><div class="wk-msg wk-msg--them"><span class="wk-msg-k">What to look for</span>Copy your titles first. Fill the evidence second. Design last.</div></div><div class="wk-chat-foot">Task 1.6 is on your lab. Tool slow, or a free account at its limit? Continue from the backup.</div></div>
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--section wk-story-slide" id="b2story" data-sec="4" data-ch="Block 6 · Safe AI use in a bank" data-screen-label="62 Block 6 · Safe AI use in a bank">
+<section class="cd-slide cd-slide--section wk-story-slide" id="b2story" data-sec="4" data-ch="Block 6 · Safe AI use in a bank" data-screen-label="63 Block 6 · Safe AI use in a bank">
  <div class="cd-wrap">
   <div class="cd-sec-panel"><span class="cd-sec-num">06</span><span class="cd-sec-lbl">Block 6 · Safe AI use in a bank</span></div>
   <div class="cd-sec-body">
@@ -3427,14 +3519,24 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="b2an" data-sec="4" data-ch="The front counter and the back office." data-screen-label="63 The front counter and the back office.">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="b2an" data-sec="4" data-ch="The front counter and the back office." data-screen-label="64 The front counter and the back office.">
  <div class="cd-wrap">
-  <div class="cd-eyebrow">Block 6 · the picture<span class=cd-rule></span></div>
-  <h2 class="cd-h1 wk-rule">The front counter and <em>the back office.</em></h2>
-  <p class="cd-lede wk-lead">Some things you show any visitor. Some stay behind the door. Some never leave the vault.</p>
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 6 · the picture<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">The front counter and <em>the back office.</em></h2><p class="cd-lede">Some things you show any visitor. Some stay behind the door. Some never leave the vault.</p><p class="wk-key">AI tools are visitors.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 640 330" role="img" aria-label="A bank in three rooms: the front counter, the back office and the vault">
+<g class="pk-in" style="--d:0s"><path d="M30 280 H610" class="pk-sd"/><rect x="40" y="90" width="560" height="190" rx="6" class="pk-sd"/>
+<line x1="226" y1="90" x2="226" y2="280" class="pk-sd"/><line x1="413" y1="90" x2="413" y2="280" class="pk-sd"/></g>
+<g class="pk-pop" style="--d:0.4s"><rect x="70" y="200" width="126" height="22" rx="3" class="pk-sok"/><rect x="96" y="168" width="22" height="30" rx="2" class="pk-sok"/><rect x="124" y="164" width="22" height="34" rx="2" class="pk-sok"/><rect x="152" y="170" width="22" height="28" rx="2" class="pk-sok"/></g>
+<g class="pk-pop" style="--d:0.9s"><rect x="262" y="150" width="54" height="68" rx="3" class="pk-samb"/><path d="M272 170 h34 M272 182 h34 M272 194 h24" class="pk-samb"/><rect x="330" y="132" width="44" height="118" rx="3" class="pk-samb"/><circle cx="366" cy="192" r="3" class="pk-amb"/></g>
+<g class="pk-pop" style="--d:1.4s"><circle cx="506" cy="186" r="52" class="pk-sbad"/><circle cx="506" cy="186" r="14" class="pk-sbad"/><path d="M506 134 v18 M506 220 v18 M454 186 h18 M540 186 h18" class="pk-sbad"/></g>
+<text x="133" y="118" text-anchor="middle" class="pk-ok pk-m pk-in" style="font-size:15px;--d:.5s">COUNTER</text>
+<text x="320" y="118" text-anchor="middle" class="pk-amb pk-m pk-in" style="font-size:15px;--d:1s">BACK OFFICE</text>
+<text x="506" y="118" text-anchor="middle" class="pk-bad pk-m pk-in" style="font-size:15px;--d:1.5s">VAULT</text>
+<text x="133" y="306" text-anchor="middle" class="pk-t pk-in" style="font:14px var(--cd-font-sans);--d:.6s">Any visitor sees it</text>
+<text x="320" y="306" text-anchor="middle" class="pk-t pk-in" style="font:14px var(--cd-font-sans);--d:1.1s">Staff only</text>
+<text x="506" y="306" text-anchor="middle" class="pk-t pk-in" style="font:14px var(--cd-font-sans);--d:1.6s">Never leaves</text>
+</svg></div></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b2t1" data-sec="4" data-ch="Sort the data before you paste." data-screen-label="64 Sort the data before you paste.">
+<section class="cd-slide cd-slide--stage" id="b2t1" data-sec="4" data-ch="Sort the data before you paste." data-screen-label="65 Sort the data before you paste.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 6 · the idea</div><h2 class="cd-h2">Sort the data <em>before you paste.</em></h2></div><div class="wk-chips"><span class="cd-chip">The idea</span></div></div>
   <div class="wk-def"><span class="cd-k">DATA CLASSIFICATION</span><p>Every piece of material has a level: <b>public, internal or confidential</b>. The level decides which tool may see it.</p></div>
@@ -3442,20 +3544,20 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-key">The bank's policy comes first.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b2cards" data-sec="4" data-ch="Green, amber, red: sort before you type." data-screen-label="65 Green, amber, red: sort before you type.">
+<section class="cd-slide cd-slide--stage" id="b2cards" data-sec="4" data-ch="Green, amber, red: sort before you type." data-screen-label="66 Green, amber, red: sort before you type.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 6 · the safe-use card</div><h2 class="cd-h2">Green, amber, red: <em>sort before you type.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up wk-c3 wk-c3--green" style="--i:0"><span class="cd-k">Green</span><b>Go ahead</b><p>Public or fictional data. Your own wording and ideas.</p><small>The Liwan sample files · A public annual report · Your own slide titles with no bank figures</small></div><div class="cd-card cd-up wk-c3 wk-c3--amber" style="--i:1"><span class="cd-k">Amber</span><b>Approved tool, minimum data</b><p>Internal content, only in a tool the bank approved, with names and numbers removed.</p><small>An internal update with no customer data · Branch totals with no names</small></div><div class="cd-card cd-up wk-c3 wk-c3--red" style="--i:2"><span class="cd-k">Red</span><b>Never in an outside AI tool</b><p>Customer data, account numbers, civil IDs, salaries, confidential board material.</p><small>A customer complaint with names · A salary list · Board papers marked confidential</small></div></div>
   <p class="wk-key">When you are not sure, treat it as red.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-sort-slide" id="b2sort" data-sec="4" data-ch="Green, amber or red? Tap a card." data-screen-label="66 Green, amber or red? Tap a card.">
+<section class="cd-slide cd-slide--stage wk-sort-slide" id="b2sort" data-sec="4" data-ch="Green, amber or red? Tap a card." data-screen-label="67 Green, amber or red? Tap a card.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Demo 1.7 · the sort</div><h2 class="cd-h2">Green, amber or red? <em>Tap a card.</em></h2></div></div>
   <div class="wk-sort wk-sort--4"><button class="wk-sc cd-up wk-sc--green" style="--i:0" type="button"><span class="wk-sc-t">Turn the Liwan sample report into a storyline</span><span class="wk-sc-ans">Green · go ahead</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--red" style="--i:1" type="button"><span class="wk-sc-t">Paste a customer complaint with the customer&#x27;s name and account number</span><span class="wk-sc-ans">Red · never in an outside tool</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--green" style="--i:2" type="button"><span class="wk-sc-t">Rewrite your own slide titles to make them shorter</span><span class="wk-sc-ans">Green · go ahead</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--amber" style="--i:3" type="button"><span class="wk-sc-t">Summarize an internal branch update in a bank-approved tool, no customer data</span><span class="wk-sc-ans">Amber · approved tool, no names</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--red" style="--i:4" type="button"><span class="wk-sc-t">Upload the salary list to make a chart for HR</span><span class="wk-sc-ans">Red · never in an outside tool</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--amber" style="--i:5" type="button"><span class="wk-sc-t">Ask for chart ideas for branch totals with no names, in an approved tool</span><span class="wk-sc-ans">Amber · approved tool, no names</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--red" style="--i:6" type="button"><span class="wk-sc-t">Paste board papers marked confidential into a free AI account</span><span class="wk-sc-ans">Red · never in an outside tool</span><span class="wk-sc-q">tap to reveal</span></button><button class="wk-sc cd-up wk-sc--green" style="--i:7" type="button"><span class="wk-sc-t">Ask for three hooks for a talk on a public topic</span><span class="wk-sc-ans">Green · go ahead</span><span class="wk-sc-q">tap to reveal</span></button></div><div class="wk-sc-legend"><span><i class="wk-dot wk-dot--green"></i>Green · go ahead</span><span><i class="wk-dot wk-dot--amber"></i>Amber · approved tool, no names</span><span><i class="wk-dot wk-dot--red"></i>Red · never in an outside tool</span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="b2task" data-sec="4" data-ch="Your turn 1.7" data-screen-label="67 Your turn 1.7">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="b2task" data-sec="4" data-ch="Your turn 1.7" data-screen-label="68 Your turn 1.7">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 1.7 · Your turn · on your own · 8 min</div>
@@ -3472,28 +3574,28 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="b2deb" data-sec="4" data-ch="Seven items. All gone." data-screen-label="68 Seven items. All gone.">
+<section class="cd-slide cd-slide--stage" id="b2deb" data-sec="4" data-ch="Seven items. All gone." data-screen-label="69 Seven items. All gone.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Task 1.7 · debrief</div><h2 class="cd-h2">Seven items. <em>All gone.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Item</th><th>Replace with</th></tr></thead><tbody><tr><td>Customer name</td><td>[Customer A]</td></tr><tr><td>Customer name</td><td>[Customer B]</td></tr><tr><td>Account number</td><td>[account]</td></tr><tr><td>Account number</td><td>[account]</td></tr><tr><td>Civil ID</td><td>[removed]</td></tr><tr><td>Mobile number</td><td>[removed]</td></tr><tr><td>Salary</td><td>[salary band]</td></tr></tbody></table></div>
   <p class="wk-key">Remove the person. Keep the point.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="w1" data-sec="4" data-ch="Wrap-up" data-screen-label="69 Wrap-up">
+<section class="cd-slide cd-slide--stage" id="w1" data-sec="4" data-ch="Wrap-up" data-screen-label="70 Wrap-up">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Today · wrap-up</div><h2 class="cd-h2">From raw report to <em>deck v1.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up" style="--i:0"><span class="cd-k">Built</span><b>Deck v1</b><p>8 to 10 slides with headline titles and one data slide.</p></div><div class="cd-card cd-up" style="--i:1"><span class="cd-k">Found</span><b>4 kinds of mistake</b><p>Every AI line checked against the source.</p></div><div class="cd-card cd-up" style="--i:2"><span class="cd-k">The habit</span><b>You are the editor</b><p>AI is fast, not smart.</p></div></div>
   <p class="wk-key">Next → Tomorrow: you present this to a room that does not care yet.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="w1hook" data-sec="4" data-ch="Tomorrow, a room that does not care yet." data-screen-label="70 Tomorrow, a room that does not care yet.">
+<section class="cd-slide cd-slide--stage wk-statement" id="w1hook" data-sec="4" data-ch="Tomorrow, a room that does not care yet." data-screen-label="71 Tomorrow, a room that does not care yet.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">The hook for Day 2<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Tomorrow, a room that <em>does not care yet.</em></h2>
   <p class="cd-lede wk-lead">Bring deck v1. You will test it, sharpen the opening and the close, and present it to everyone.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--end wk-close" id="close1" data-sec="4" data-ch="Close" data-screen-label="71 Close">
+<section class="cd-slide cd-slide--end wk-close" id="close1" data-sec="4" data-ch="Close" data-screen-label="72 Close">
  <div class="cd-ghost-word" aria-hidden="true">END</div>
  <div class="cd-wrap">
   <span class="cd-hint">Day 1 · close</span>

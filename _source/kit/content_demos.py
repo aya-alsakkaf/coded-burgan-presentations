@@ -203,10 +203,11 @@ demo("d17", day=1, skill="1.6", sec=6, title="One chart, one message", tool="Cla
          "control": "One chart, one message. Check the numbers in the file."})
 
 demo("t17", day=1, skill="1.6", sec=6, title="Build deck v1", tool="Your chosen tool", files=[FILE_KPI, FILE_STORY], kind="task", hands_on=True, minutes=27, solo="on your own",
- setup=[f"Open your storyline from Task 1.4, or download {FILE_STORY}.", "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.", "Add one data slide: one chart, one message. Reuse the Demo 1.6 chart prompt.",
+ setup=[f"Open your storyline from Task 1.4, or download {FILE_STORY}.", "Build 8 to 10 slides in your chosen tool: one title per slide from your storyline.", "Add one data slide: one chart, one message. Use the chart prompt on this card.",
         "Check every number and claim against your source. Raise your hand for a 1-to-1 check."],
  prompts=[("Build from the storyline", "Build one slide for each of these headline titles. Keep each title exactly as written. Under each title, add only the evidence that supports it, as one chart, one picture or at most 3 short lines. Titles: [paste your storyline]"),
-          ("Check against the evidence", "Check this deck against these rules: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.")],
+          ("Chart prompt", f"Make one chart from the attached {FILE_KPI}: Salmiya deposits from June to September 2026 against the other five branches. Salmiya in one strong color, the rest gray. The title states the finding."),
+          ("Check against the evidence", "Check this deck: one message per slide, the title states it, little text, one chart with one point, answer first. List each slide that breaks a rule and how to fix it.")],
  expected="Deck v1: 8 to 10 slides, full-sentence titles, one data slide with a highlighted chart, every number traceable to the source.",
  say="This is version 1. Tomorrow it meets an audience.",
  point="AI drafts the deck. You own the message.",

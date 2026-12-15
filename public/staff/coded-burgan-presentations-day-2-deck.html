@@ -2708,6 +2708,49 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
 .llm-note b{color:var(--rose-lt)}
 .llm-foot{font-family:var(--mono);font-size:11px;color:var(--w6);margin-top:6px}
 
+/* ===== visuals.py: drawn pictures, charts and diagrams ===== */
+.pk-ana .wk-ana-viz{width:min(56%,700px)}
+.pk-wide{width:100%;max-width:1180px;margin:4px 0 2px}
+.pk-wide svg,.pk-ana svg{width:100%;height:auto;display:block;overflow:visible}
+.pk-t{font-family:var(--cd-font-sans);fill:#E8EEF8}
+.pk-m{font-family:var(--cd-font-mono);fill:#C9D3E3;letter-spacing:.04em}
+.pk-hot{fill:var(--cd-accent-soft)}
+.pk-ok{fill:#7FE0A8}.pk-bad{fill:#FF8A8A}.pk-amb{fill:#FFC46B}
+.pk-s{fill:none;stroke:var(--cd-accent);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-sh{fill:none;stroke:var(--cd-accent-soft);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.pk-sd{fill:none;stroke:rgba(255,255,255,.35);stroke-width:2;stroke-linecap:round}
+.pk-sbad{fill:none;stroke:#FF8A8A;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-sok{fill:none;stroke:#7FE0A8;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-samb{fill:none;stroke:#FFC46B;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.pk-fill{fill:color-mix(in srgb,var(--cd-accent) 16%,transparent)}
+.pk-paper{fill:#F4F1E8}.pk-ink{fill:#1A1A1A}.pk-ink2{fill:#6B6B6B}.pk-rule{stroke:#1A1A1A;stroke-width:1.6}
+.pk-hl{fill:#FFE08A}
+.pk-in{opacity:0}
+.cd-slide.active .pk-in{animation:pkIn .7s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.pk-pop{opacity:0;transform-box:fill-box;transform-origin:center}
+.cd-slide.active .pk-pop{animation:pkPop .55s cubic-bezier(.2,1.4,.4,1) forwards;animation-delay:var(--d,0s)}
+@keyframes pkPop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.pk-draw{stroke-dasharray:var(--len,1400);stroke-dashoffset:var(--len,1400)}
+.cd-slide.active .pk-draw{animation:pkDraw var(--t,1.8s) ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkDraw{to{stroke-dashoffset:0}}
+.pk-grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0)}
+.pk-grow.down{transform-origin:top}
+.cd-slide.active .pk-grow{animation:pkGrow .8s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkGrow{to{transform:scaleY(1)}}
+.pk-sweep{transform-box:fill-box;transform-origin:left;transform:scaleX(0)}
+.cd-slide.active .pk-sweep{animation:pkSweep .9s ease-out forwards;animation-delay:var(--d,0s)}
+@keyframes pkSweep{to{transform:scaleX(1)}}
+.pk-wave{animation:pkWave 3s linear infinite}
+@keyframes pkWave{to{transform:translateX(-120px)}}
+.pk-video{display:grid;grid-template-columns:1.55fr 1fr;gap:28px;align-items:center;width:100%;max-width:1180px}
+.pk-frame{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+.pk-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pk-vside{display:flex;flex-direction:column;gap:12px;font-size:18px;line-height:1.5}
+.pk-vside a{color:var(--cd-accent-soft)}
+.pk-vside small{opacity:.7;font-size:13px}
+@media print, (prefers-reduced-motion: reduce){.pk-in,.pk-pop{opacity:1!important;animation:none!important}.pk-draw{stroke-dashoffset:0!important;animation:none!important}.pk-grow,.pk-sweep{transform:none!important;animation:none!important}.pk-wave{animation:none!important}}
+
 .lw-col{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:start;margin-top:6px}
 .lw-paper{background:#F4F1E8;color:#1A1A1A;border-radius:10px;padding:22px 26px;font-family:Georgia,serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .lw-paper h4{font-size:21px;margin:0 0 12px;color:#1A1A1A;font-weight:700;line-height:1.25}
@@ -2845,18 +2888,32 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c1an" data-sec="1" data-ch="A tailor, not a shop rack." data-screen-label="07 A tailor, not a shop rack." data-notes="Do: Ask: what does a tailor ask before cutting? · Expect: Measurements, the occasion. · Say: “Ask the same of your audience: who are they, and what must they decide?”">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="c1an" data-sec="1" data-ch="A tailor, not a shop rack." data-screen-label="07 A tailor, not a shop rack." data-notes="Do: Ask: what does a tailor ask before cutting? · Expect: Measurements, the occasion. · Say: “Ask the same of your audience: who are they, and what must they decide?”">
  <div class="cd-wrap">
-  <div class="cd-eyebrow">Block 1 · the picture<span class=cd-rule></span></div>
-  <h2 class="cd-h1 wk-rule">A tailor, <em>not a shop rack.</em></h2>
-  <p class="cd-lede wk-lead">The same cloth, cut to fit each person. The same facts, cut to fit each room.</p>
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 1 · the picture<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">A tailor, <em>not a shop rack.</em></h2><p class="cd-lede">The same cloth, cut to fit each person. The same facts, cut to fit each room.</p><p class="wk-key">Measure the room before you cut the deck.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 640 320" role="img" aria-label="A shop rack of identical shirts, and a tailor measuring one person">
+<g class="pk-in" style="--d:0s"><path d="M30 60 H290 M50 60 v200 M270 60 v200" class="pk-sd"/>
+<path d="M54 80 l-16 12 l8 14 l8 -5 v40 h40 v-40 l8 5 l8 -14 l-16 -12 q-12 8 -20 0 Z" class="pk-sd" /><path d="M98 80 l-16 12 l8 14 l8 -5 v40 h40 v-40 l8 5 l8 -14 l-16 -12 q-12 8 -20 0 Z" class="pk-sd" /><path d="M142 80 l-16 12 l8 14 l8 -5 v40 h40 v-40 l8 5 l8 -14 l-16 -12 q-12 8 -20 0 Z" class="pk-sd" /><path d="M186 80 l-16 12 l8 14 l8 -5 v40 h40 v-40 l8 5 l8 -14 l-16 -12 q-12 8 -20 0 Z" class="pk-sd" /><path d="M230 80 l-16 12 l8 14 l8 -5 v40 h40 v-40 l8 5 l8 -14 l-16 -12 q-12 8 -20 0 Z" class="pk-sd" />
+<text x="160" y="196" text-anchor="middle" class="pk-bad pk-m" style="font-size:15px">ONE SIZE FOR</text><text x="160" y="216" text-anchor="middle" class="pk-bad pk-m" style="font-size:15px">EVERY ROOM</text></g>
+<g class="pk-in" style="--d:0.8s"><circle cx="470" cy="84" r="20" class="pk-s"/><path d="M448 108 l-16 12 l8 14 l8 -5 v40 h40 v-40 l8 5 l8 -14 l-16 -12 q-12 8 -20 0 Z" class="pk-sh pk-fill" /><path d="M458 170 l-10 60 M482 170 l10 60" class="pk-s"/></g>
+<path d="M418 128 C440 150 500 150 522 128" class="pk-samb pk-draw" style="--len:140;--d:1.4s" stroke-dasharray="4 4"/>
+<g class="pk-pop" style="--d:1.8s"><circle cx="570" cy="96" r="18" class="pk-s"/><path d="M570 114 v50 M570 126 l-30 12 M570 126 l24 18 M570 164 l-12 46 M570 164 l12 46" class="pk-s"/></g>
+<text x="490" y="270" text-anchor="middle" class="pk-ok pk-m pk-in" style="font-size:15px;--d:2.2s">CUT TO FIT THIS ROOM</text>
+</svg></div></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c1hasson" data-sec="1" data-ch="A clear story syncs brains." data-screen-label="08 A clear story syncs brains." data-notes="4 min. · Do: Play about 3 minutes of Hasson&#x27;s TED talk. · Source: Stephens, Silbert and Hasson, PNAS 2010. · Fallback: Describe the scans: speaker and listener light up in the same pattern. · Say: “If they cannot follow, they cannot agree.”">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="c1hasson" data-sec="1" data-ch="A clear story syncs brains." data-screen-label="08 A clear story syncs brains." data-notes="4 min. · Do: Play about 3 minutes of Hasson&#x27;s TED talk. · Source: Stephens, Silbert and Hasson, PNAS 2010. · Fallback: Describe the scans: speaker and listener light up in the same pattern. · Say: “If they cannot follow, they cannot agree.”">
  <div class="cd-wrap">
-  <div class="cd-eyebrow">Block 1 · clip · Uri Hasson<span class=cd-rule></span></div>
-  <h2 class="cd-h1 wk-rule">A clear story <em>syncs brains.</em></h2>
-  <p class="cd-lede wk-lead">When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not.</p>
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 1 · clip · Uri Hasson<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">A clear story <em>syncs brains.</em></h2><p class="cd-lede">When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not.</p><p class="wk-key">If they cannot follow, they cannot agree.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 640 320" role="img" aria-label="A speaker and a listener with the same brain pattern when the story is clear">
+<defs><clipPath id="pkclip1"><rect x="190" y="40" width="300" height="240"/></clipPath></defs>
+<g class="pk-in" style="--d:0s"><circle cx="100" cy="100" r="40" class="pk-s pk-fill"/><path d="M100 140 v60 M100 160 l-34 26 M100 160 l34 26" class="pk-s"/>
+<text x="100" y="236" text-anchor="middle" class="pk-m" style="font-size:15px">SPEAKER</text></g>
+<g class="pk-in" style="--d:0.4s"><circle cx="560" cy="100" r="40" class="pk-s pk-fill"/><path d="M560 140 v60 M560 160 l-34 26 M560 160 l34 26" class="pk-s"/>
+<text x="560" y="236" text-anchor="middle" class="pk-m" style="font-size:15px">LISTENER</text></g>
+<g clip-path="url(#pkclip1)"><g transform="translate(190,0)"><g transform="translate(0,90)"><path d="M0 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0" class="pk-sh pk-wave"/></g><g transform="translate(0,160)"><path d="M0 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0 q 15 -22 30 0 q 15 22 30 0" class="pk-sh pk-wave"/></g></g></g>
+<text x="340" y="70" text-anchor="middle" class="pk-hot pk-m pk-in" style="font-size:14px;--d:.8s">SPEAKER'S BRAIN</text>
+<text x="340" y="206" text-anchor="middle" class="pk-hot pk-m pk-in" style="font-size:14px;--d:1s">LISTENER'S BRAIN</text>
+<text x="340" y="270" text-anchor="middle" class="pk-ok pk-in" style="font:700 18px var(--cd-font-sans);--d:1.6s">Same pattern = they understand</text>
+</svg></div></div>
  </div>
 </section>
 <section class="cd-slide cd-slide--stage" id="c1map" data-sec="1" data-ch="Four rooms, four questions." data-screen-label="09 Four rooms, four questions." data-notes="8 min. · Do: Ask each table to pick one room and say what it needs. · Expect: Boards want risk; teams want owners. · If the room is silent: Start with the board.">
@@ -2959,7 +3016,21 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <p class="wk-key">Spend your effort on the start and the end.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="c2pp" data-sec="2" data-ch="Demo 2.2 · playback" data-screen-label="17 Demo 2.2 · playback" data-dur="210" data-notes="3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: Three hooks: a number, a question and a short customer story with no names. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup hooks. · Say: “Claude gives you options. You pick the one you can say with conviction.”">
+<section class="cd-slide cd-slide--stage wk-scene-slide" id="c2curve" data-sec="2" data-ch="The middle fades." data-screen-label="17 The middle fades." data-notes="Do: Trace the curve with your hand. Ask: where does your usual summary slide sit? · Expect: At the end, where the ask should be. · If the room is silent: Point at the right end of the curve: that is where the ask goes.">
+ <div class="cd-wrap">
+  <div class="wk-ana pk-ana"><div class="wk-ana-text"><div class="cd-eyebrow">Block 2 · the picture<span class=cd-rule></span></div><h2 class="cd-h1 wk-rule">The middle <em>fades.</em></h2><p class="cd-lede">Memory is high at the start, drops in the middle and rises again at the end.</p><p class="wk-key">Put your hook first and your ask last.</p></div><div class="wk-ana-viz cd-up" style="--i:1"><svg viewBox="0 0 640 330" role="img" aria-label="A U-shaped curve: people remember the start and the end of a talk best, the middle fades">
+<path d="M70 40 V270 H600" class="pk-sd"/>
+<text x="60" y="44" text-anchor="end" class="pk-m" style="font-size:12px">MORE</text><text x="60" y="270" text-anchor="end" class="pk-m" style="font-size:12px">LESS</text>
+<text x="335" y="300" text-anchor="middle" class="pk-m" style="font-size:13px">YOUR TALK, FROM THE FIRST MINUTE TO THE LAST</text>
+<text x="36" y="160" text-anchor="middle" class="pk-m" style="font-size:12px" transform="rotate(-90 36 160)">WHAT PEOPLE REMEMBER</text>
+<path d="M90 60 C150 220, 250 240, 335 240 C420 240, 520 220, 580 60" class="pk-sh pk-draw" style="--len:700;--t:2.2s;--d:.3s"/>
+<g class="pk-pop" style="--d:0.6s"><circle cx="96" cy="72" r="8" class="pk-hot"/><text x="112" y="66" class="pk-t" style="font:700 17px var(--cd-font-sans)">Start: your hook</text></g>
+<g class="pk-pop" style="--d:1.4s"><text x="335" y="226" text-anchor="middle" class="pk-m" style="font-size:14px">the middle fades</text></g>
+<g class="pk-pop" style="--d:2.4s"><circle cx="574" cy="72" r="8" class="pk-hot"/><text x="558" y="66" text-anchor="end" class="pk-t" style="font:700 17px var(--cd-font-sans)">End: your ask and a date</text></g>
+</svg></div></div>
+ </div>
+</section>
+<section class="cd-slide cd-slide--stage wk-pp pp-slide" id="c2pp" data-sec="2" data-ch="Demo 2.2 · playback" data-screen-label="18 Demo 2.2 · playback" data-dur="210" data-notes="3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: Three hooks: a number, a question and a short customer story with no names. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup hooks. · Say: “Claude gives you options. You pick the one you can say with conviction.”">
  <div class="cd-wrap">
 <div class="wk-widget"><div class="pp-top"><div><div class="cd-eyebrow">Demo 2.2 · Prompt playback</div><span class="cd-chip wk-tool">Claude · Example · typical result</span>
 <h2 class="cd-h2">Three hooks from Claude</h2></div></div>
@@ -2994,14 +3065,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
 <p class="wk-src">Playback of the ideal run. The live tool may word it differently. All figures are fictional training data.</p></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c2hooks" data-sec="2" data-ch="A number, a question, a story." data-screen-label="18 A number, a question, a story." data-notes="Do: Read each hook aloud, slowly. Vote by hands for the strongest. · Expect: The number for a finance room, the story for a wider room. · If the room is silent: Say which one you would use for the CFO.">
+<section class="cd-slide cd-slide--stage" id="c2hooks" data-sec="2" data-ch="A number, a question, a story." data-screen-label="19 A number, a question, a story." data-notes="Do: Read each hook aloud, slowly. Vote by hands for the strongest. · Expect: The number for a finance room, the story for a wider room. · If the room is silent: Say which one you would use for the CFO.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 2 · three kinds of hook</div><h2 class="cd-h2">A number, a question, <em>a story.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Kind</th><th>Example</th></tr></thead><tbody><tr><td>A number</td><td>“Salmiya lost KWD 4.0 million in deposits in one quarter.”</td></tr><tr><td>A question</td><td>“What would you do if one of your largest branches lost one dinar in eight in one quarter?”</td></tr><tr><td>A customer story</td><td>“For six weeks this summer, our Salmiya customers were sent to Sharq. Some moved their salary to another bank.”</td></tr></tbody></table></div>
   <p class="wk-key">Pick the one you can say with conviction.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="c2task" data-sec="2" data-ch="Your turn 2.2" data-screen-label="19 Your turn 2.2" data-dur="900" data-notes="15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 5 min. · Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="c2task" data-sec="2" data-ch="Your turn 2.2" data-screen-label="20 Your turn 2.2" data-dur="900" data-notes="15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 5 min. · Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 2.2 · Your turn · on your own · 15 min</div>
@@ -3018,21 +3089,21 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c2close" data-sec="2" data-ch="End with an action and a date." data-screen-label="20 End with an action and a date." data-notes="Do: Ask three people to read their new last slide. · Expect: Some still end with Thank you. Push for a date. · If the room is silent: Read the Liwan close twice: once fast, once slow.">
+<section class="cd-slide cd-slide--stage wk-statement" id="c2close" data-sec="2" data-ch="End with an action and a date." data-screen-label="21 End with an action and a date." data-notes="Do: Ask three people to read their new last slide. · Expect: Some still end with Thank you. Push for a date. · If the room is silent: Read the Liwan close twice: once fast, once slow.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 2 · the close<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">End with <em>an action and a date.</em></h2>
   <p class="cd-lede wk-lead">Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c2voice" data-sec="2" data-ch="Three tools you always carry." data-screen-label="21 Three tools you always carry." data-notes="Do: Say the Salmiya line fast, then slow with a pause. Ask which works. · Expect: The slow one. · If the room is silent: Do it twice yourself.">
+<section class="cd-slide cd-slide--stage" id="c2voice" data-sec="2" data-ch="Three tools you always carry." data-screen-label="22 Three tools you always carry." data-notes="Do: Say the Salmiya line fast, then slow with a pause. Ask which works. · Expect: The slow one. · If the room is silent: Do it twice yourself.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 2 · your voice</div><h2 class="cd-h2">Three tools <em>you always carry.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up wk-c3" style="--i:0"><span class="cd-k">Pace</span><b>Slow down</b><p>Nerves make you fast. Slow is confident.</p><small>Julian Treasure</small></div><div class="cd-card cd-up wk-c3" style="--i:1"><span class="cd-k">Pause</span><b>Stop before the number</b><p>Silence makes the next line land.</p><small>Two seconds</small></div><div class="cd-card cd-up wk-c3" style="--i:2"><span class="cd-k">Pitch</span><b>Go down at the end</b><p>A falling end sounds sure. A rising end sounds like a question.</p><small>Say your ask</small></div></div>
   <p class="wk-key">Your voice is part of the slide.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c2drill" data-sec="2" data-ch="Say your opening three ways." data-screen-label="22 Say your opening three ways." data-dur="480" data-notes="8 min. · Do: Pairs stand up. Start the timer. · Expect: Everyone hears the difference. · Say: “Stand up. It changes your voice.”">
+<section class="cd-slide cd-slide--stage wk-statement" id="c2drill" data-sec="2" data-ch="Say your opening three ways." data-screen-label="23 Say your opening three ways." data-dur="480" data-notes="8 min. · Do: Pairs stand up. Start the timer. · Expect: Everyone hears the difference. · Say: “Stand up. It changes your voice.”">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 2 · voice drill<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Say your opening <em>three ways.</em></h2>
@@ -3040,28 +3111,28 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="8" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">8:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c3rule" data-sec="3" data-ch="Feedback is a gift with a structure." data-screen-label="23 Feedback is a gift with a structure." data-notes="10:05-11:15. · Do: Ask: what is the most useless feedback you ever got? · Expect: “Looks good.” · Say: “Today you give the useful kind.”">
+<section class="cd-slide cd-slide--stage wk-statement" id="c3rule" data-sec="3" data-ch="Feedback is a gift with a structure." data-screen-label="24 Feedback is a gift with a structure." data-notes="10:05-11:15. · Do: Ask: what is the most useless feedback you ever got? · Expect: “Looks good.” · Say: “Today you give the useful kind.”">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 3 · Practice rounds<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Feedback is a gift <em>with a structure.</em></h2>
   <p class="cd-lede wk-lead">“Nice deck” helps nobody. Ask what worked, what to change, and where they got lost.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c3card" data-sec="3" data-ch="Four things to listen for." data-screen-label="24 Four things to listen for." data-notes="5 min. · Do: Ask everyone to open the card file. Walk through the four areas. · Expect: People ask about scoring: there is no score. · If the room is silent: Fill one card live for a volunteer&#x27;s opening.">
+<section class="cd-slide cd-slide--stage" id="c3card" data-sec="3" data-ch="Four things to listen for." data-screen-label="25 Four things to listen for." data-notes="5 min. · Do: Ask everyone to open the card file. Walk through the four areas. · Expect: People ask about scoring: there is no score. · If the room is silent: Fill one card live for a volunteer&#x27;s opening.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · the feedback card</div><h2 class="cd-h2">Four things <em>to listen for.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Area</th><th>Ask yourself</th></tr></thead><tbody><tr><td><b>Message</b></td><td>Can I say the main message in one line?</td></tr><tr><td><b>Story</b></td><td>Did I know where we were going? Where did I get lost?</td></tr><tr><td><b>Visuals</b></td><td>Could I read each slide in a few seconds?</td></tr><tr><td><b>Delivery</b></td><td>Pace, pauses, eye contact. Was the ask clear?</td></tr></tbody></table></div>
   <p class="wk-key">One thing that worked. One thing to change.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c3trio" data-sec="3" data-ch="Three rounds. Everyone presents." data-screen-label="25 Three rounds. Everyone presents." data-notes="Do: Form trios from different tables. · Expect: Questions about time: you will call each change. · If the room is silent: Assign the trios yourself.">
+<section class="cd-slide cd-slide--stage" id="c3trio" data-sec="3" data-ch="Three rounds. Everyone presents." data-screen-label="26 Three rounds. Everyone presents." data-notes="Do: Form trios from different tables. · Expect: Questions about time: you will call each change. · If the room is silent: Assign the trios yourself.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · how the trios run</div><h2 class="cd-h2">Three rounds. <em>Everyone presents.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Round</th><th>Presenter</th><th>Feedback</th></tr></thead><tbody><tr><td>1</td><td>Person A, 4 minutes</td><td>B and C fill the card, 4 minutes</td></tr><tr><td>2</td><td>Person B, 4 minutes</td><td>A and C</td></tr><tr><td>3</td><td>Person C, 4 minutes</td><td>A and B</td></tr></tbody></table></div>
   <p class="wk-key">Feedback first on what worked.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="c3task" data-sec="3" data-ch="Your turn 2.3" data-screen-label="26 Your turn 2.3" data-dur="1500" data-notes="25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask. · Give the hint at about 8 min. · Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Fallback: If a trio runs late, cut the feedback to 2 minutes each. · Say: “Feedback is a gift with a structure: what worked, what to change, where I got lost.”">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="c3task" data-sec="3" data-ch="Your turn 2.3" data-screen-label="27 Your turn 2.3" data-dur="1500" data-notes="25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask. · Give the hint at about 8 min. · Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Fallback: If a trio runs late, cut the feedback to 2 minutes each. · Say: “Feedback is a gift with a structure: what worked, what to change, where I got lost.”">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 2.3 · Your turn · trios · 25 min</div>
@@ -3078,7 +3149,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c3rev" data-sec="3" data-ch="Use the cards. Fix the deck." data-screen-label="27 Use the cards. Fix the deck." data-dur="1200" data-notes="20 min. · Do: Rotate through the trios. Ask each person which card note they used. · Expect: Most fix the opening and cut text. · Fallback: If time is short, cut to 15 minutes.">
+<section class="cd-slide cd-slide--stage wk-statement" id="c3rev" data-sec="3" data-ch="Use the cards. Fix the deck." data-screen-label="28 Use the cards. Fix the deck." data-dur="1200" data-notes="20 min. · Do: Rotate through the trios. Ask each person which card note they used. · Expect: Most fix the opening and cut text. · Fallback: If time is short, cut to 15 minutes.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 3 · revise<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Use the cards. <em>Fix the deck.</em></h2>
@@ -3086,7 +3157,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="20" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">20:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c3rerun" data-sec="3" data-ch="Two volunteers. Opening again." data-screen-label="28 Two volunteers. Opening again." data-dur="600" data-notes="10 min. · Do: Ask for two volunteers. Clap after each. · Expect: Clearer hooks, slower pace. · If the room is silent: Ask the trio to nominate their strongest presenter.">
+<section class="cd-slide cd-slide--stage wk-statement" id="c3rerun" data-sec="3" data-ch="Two volunteers. Opening again." data-screen-label="29 Two volunteers. Opening again." data-dur="600" data-notes="10 min. · Do: Ask for two volunteers. Clap after each. · Expect: Clearer hooks, slower pace. · If the room is silent: Ask the trio to nominate their strongest presenter.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 3 · re-runs<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Two volunteers. <em>Opening again.</em></h2>
@@ -3094,14 +3165,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="10" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">10:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c3deb" data-sec="3" data-ch="What changed after feedback." data-screen-label="29 What changed after feedback." data-notes="10 min. · Do: Ask each trio for one change. · Expect: Cut text, new hook. · If the room is silent: Share what you saw while coaching.">
+<section class="cd-slide cd-slide--stage" id="c3deb" data-sec="3" data-ch="What changed after feedback." data-screen-label="30 What changed after feedback." data-notes="10 min. · Do: Ask each trio for one change. · Expect: Cut text, new hook. · If the room is silent: Share what you saw while coaching.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 3 · debrief</div><h2 class="cd-h2">What changed <em>after feedback.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Openings</b> got shorter and sharper.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Slides</b> lost words.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Asks</b> got a date.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Voices</b> slowed down.</span></li></ul>
   <p class="wk-key">Rehearse with real people before the real room.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--section wk-story-slide" id="c4story" data-sec="3" data-ch="Block 4 · Cold brief" data-screen-label="30 Block 4 · Cold brief" data-notes="11:15-11:45. · Do: Form teams of 4. Each team uses a tool they did not use for their own deck. · Expect: Some groan. Good. · If the room is silent: Assign the tools.">
+<section class="cd-slide cd-slide--section wk-story-slide" id="c4story" data-sec="3" data-ch="Block 4 · Cold brief" data-screen-label="31 Block 4 · Cold brief" data-notes="11:15-11:45. · Do: Form teams of 4. Each team uses a tool they did not use for their own deck. · Expect: Some groan. Good. · If the room is silent: Assign the tools.">
  <div class="cd-wrap">
   <div class="cd-sec-panel"><span class="cd-sec-num">04</span><span class="cd-sec-lbl">Block 4 · Cold brief</span></div>
   <div class="cd-sec-body">
@@ -3112,7 +3183,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--split cd-slide--exercise" id="c4task" data-sec="3" data-ch="Your turn 2.4" data-screen-label="31 Your turn 2.4" data-dur="1200" data-notes="20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000. · Give the hint at about 6 min. · Fast finishers: Spicy: Add one native chart built from the memo&#x27;s numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Fallback: If time is short, teams pitch the storyline only. · Say: “New material, same method. This is how you know you can do it alone.”">
+<section class="cd-slide cd-slide--split cd-slide--exercise" id="c4task" data-sec="3" data-ch="Your turn 2.4" data-screen-label="32 Your turn 2.4" data-dur="1200" data-notes="20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000. · Give the hint at about 6 min. · Fast finishers: Spicy: Add one native chart built from the memo&#x27;s numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Fallback: If time is short, teams pitch the storyline only. · Say: “New material, same method. This is how you know you can do it alone.”">
  <div class="cd-wrap">
   <div class="cd-rail">
     <div class="cd-eyebrow wk-task-eyebrow">Task 2.4 · Your turn · teams of 4 · 20 min</div>
@@ -3129,7 +3200,7 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c4pitch" data-sec="3" data-ch="Two teams. Two minutes each." data-screen-label="32 Two teams. Two minutes each." data-dur="300" data-notes="5 min. · Do: Pick the two teams that finished first. · Expect: Answer-first decks win the room. · Fallback: If time is short, skip the pitches and read one storyline.">
+<section class="cd-slide cd-slide--stage wk-statement" id="c4pitch" data-sec="3" data-ch="Two teams. Two minutes each." data-screen-label="33 Two teams. Two minutes each." data-dur="300" data-notes="5 min. · Do: Pick the two teams that finished first. · Expect: Answer-first decks win the room. · Fallback: If time is short, skip the pitches and read one storyline.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Block 4 · pitches<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Two teams. <em>Two minutes each.</em></h2>
@@ -3137,35 +3208,35 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="5" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">5:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c4deb" data-sec="3" data-ch="The method travels." data-screen-label="33 The method travels." data-notes="5 min. · Do: Ask which tool surprised them. · Expect: Mixed answers. · If the room is silent: Point out an invented number if a team had one.">
+<section class="cd-slide cd-slide--stage" id="c4deb" data-sec="3" data-ch="The method travels." data-screen-label="34 The method travels." data-notes="5 min. · Do: Ask which tool surprised them. · Expect: Mixed answers. · If the room is silent: Point out an invented number if a team had one.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Block 4 · debrief</div><h2 class="cd-h2">The method <em>travels.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Find the decision</b> in the memo first.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Storyline</b> before slides, even in 20 minutes.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Check</b> that no number is invented.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>A new tool</b> is fine when the method is yours.</span></li></ul>
   <p class="wk-key">Storyline, then slides, then check.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c5rule" data-sec="4" data-ch="Your deck. Your room." data-screen-label="34 Your deck. Your room." data-notes="12:05-13:35. · Do: Announce the order. The first three presenters stand by the screen. · Say: “This is what the two days were for.”">
+<section class="cd-slide cd-slide--stage wk-statement" id="c5rule" data-sec="4" data-ch="Your deck. Your room." data-screen-label="35 Your deck. Your room." data-notes="12:05-13:35. · Do: Announce the order. The first three presenters stand by the screen. · Say: “This is what the two days were for.”">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Final showcase · 12:05<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Your deck. <em>Your room.</em></h2>
   <p class="cd-lede wk-lead">Three minutes each. Open with your hook. Close with your ask and a date.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c5rules" data-sec="4" data-ch="Twenty talks. Ninety minutes." data-screen-label="35 Twenty talks. Ninety minutes." data-notes="Do: Name the timekeeper. Show the timer slide. · Expect: Nervous laughter. · If the room is silent: Go first as a model if nobody volunteers.">
+<section class="cd-slide cd-slide--stage" id="c5rules" data-sec="4" data-ch="Twenty talks. Ninety minutes." data-screen-label="36 Twenty talks. Ninety minutes." data-notes="Do: Name the timekeeper. Show the timer slide. · Expect: Nervous laughter. · If the room is silent: Go first as a model if nobody volunteers.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Final showcase · how it runs</div><h2 class="cd-h2">Twenty talks. <em>Ninety minutes.</em></h2></div></div>
   <div class="wk-tw"><table class="wk-table wk-table--tight"><thead><tr><th>Step</th><th>Time</th></tr></thead><tbody><tr><td>Talk</td><td>3 minutes on the screen timer. The timekeeper calls 1 minute left</td></tr><tr><td>Feedback</td><td>1 minute: one thing that worked, one question</td></tr><tr><td>Next presenter</td><td>Ready at the side</td></tr><tr><td>Votes</td><td>Raised hands at the end, three categories</td></tr></tbody></table></div>
   <p class="wk-key">Stop at 3:00. Respect the next speaker.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c5ready" data-sec="4" data-ch="Four checks in your seat." data-screen-label="36 Four checks in your seat." data-notes="Do: Give everyone 1 minute to run the four checks. · Expect: Calm faces. · If the room is silent: Run the checks with the first presenter.">
+<section class="cd-slide cd-slide--stage" id="c5ready" data-sec="4" data-ch="Four checks in your seat." data-screen-label="37 Four checks in your seat." data-notes="Do: Give everyone 1 minute to run the four checks. · Expect: Calm faces. · If the room is silent: Run the checks with the first presenter.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Final showcase · before you stand up</div><h2 class="cd-h2">Four checks <em>in your seat.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Your hook:</b> the first line, without notes.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Your ask:</b> the action, the amount, the date.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Your slides:</b> open and on slide 1.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Your breath:</b> slow down for the first sentence.</span></li></ul>
   <p class="wk-key">Then stand up and make them act.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c5talk" data-sec="4" data-ch="Three minutes. Make them act." data-screen-label="37 Three minutes. Make them act." data-dur="180" data-notes="3 min. · Do: Reset with R for each presenter. · Twenty talks: about 80 minutes plus a 10-minute buffer. · Fallback: If a deck will not open, the presenter talks from the storyline.">
+<section class="cd-slide cd-slide--stage wk-statement" id="c5talk" data-sec="4" data-ch="Three minutes. Make them act." data-screen-label="38 Three minutes. Make them act." data-dur="180" data-notes="3 min. · Do: Reset with R for each presenter. · Twenty talks: about 80 minutes plus a 10-minute buffer. · Fallback: If a deck will not open, the presenter talks from the storyline.">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Final showcase · the talk timer<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Three minutes. <em>Make them act.</em></h2>
@@ -3173,14 +3244,14 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   <div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="3" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">3:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c5vote" data-sec="4" data-ch="Three awards. Your votes decide." data-screen-label="38 Three awards. Your votes decide." data-notes="Do: Read out the shortlist for each award. People raise one hand per award. Count before the post-MAP. · Expect: Clear winners in at least two categories.">
+<section class="cd-slide cd-slide--stage" id="c5vote" data-sec="4" data-ch="Three awards. Your votes decide." data-screen-label="39 Three awards. Your votes decide." data-notes="Do: Read out the shortlist for each award. People raise one hand per award. Count before the post-MAP. · Expect: Clear winners in at least two categories.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Final showcase · the peer vote</div><h2 class="cd-h2">Three awards. <em>Your votes decide.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up wk-c3" style="--i:0"><span class="cd-k">Clearest story</span><b>The titles told the story</b><p>You could retell it from memory.</p><small>One vote</small></div><div class="cd-card cd-up wk-c3" style="--i:1"><span class="cd-k">Best visual</span><b>One chart, one message</b><p>You saw the point in seconds.</p><small>One vote</small></div><div class="cd-card cd-up wk-c3" style="--i:2"><span class="cd-k">Strongest close</span><b>The ask was clear</b><p>You knew what to do, and by when.</p><small>One vote</small></div></div>
   <p class="wk-key">Vote for the talk, not the friend.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-map-slide" id="c6map" data-sec="4" data-ch="MAP test · after" data-screen-label="39 MAP test · after" data-dur="600" data-notes="13:35-13:50. · Do: Phones only. No notes, no search, no AI. It is not graded. · Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it. · Check the response count in the portal before you move on. · Fallback: read out the short link (/post) if a phone cannot scan. · Say: “Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.”">
+<section class="cd-slide cd-slide--stage wk-map-slide" id="c6map" data-sec="4" data-ch="MAP test · after" data-screen-label="40 MAP test · after" data-dur="600" data-notes="13:35-13:50. · Do: Phones only. No notes, no search, no AI. It is not graded. · Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it. · Check the response count in the portal before you move on. · Fallback: read out the short link (/post) if a phone cannot scan. · Say: “Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.”">
  <div class="cd-wrap">
   <div class="wk-map-grid wk-map-grid--two">
    <div class="wk-map-text"><div class="cd-eyebrow">MAP test · after<span class=cd-rule></span></div><h2 class="cd-h2">Scan the QR code. <em>10 minutes.</em></h2><p class="cd-lede">14 questions, the same as on Day 1. Not graded. Phone only: no notes, no search, no AI. Then scan the second code for the final survey.</p><div class="wk-map-timer"><span class="cd-chip">Time</span><span class="wk-timer-pair"><button class="cd-timer" type="button" aria-pressed="false" data-wk-min="10" title="Click to start or pause"><span class="cd-dot"></span><span class="cd-t">10:00</span></button><button class="wk-reset wk-plus" type="button" aria-label="Add one minute">+1 min</button><button class="wk-reset" type="button" aria-label="Reset the timer">Reset</button></span></div></div>
@@ -3188,35 +3259,35 @@ html[data-client] .cd-mcq[data-revealed] button:not([data-correct])[aria-pressed
   </div>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c6flow" data-sec="4" data-ch="My AI deck workflow in 5 steps." data-screen-label="40 My AI deck workflow in 5 steps." data-notes="13:50-14:00. · Do: Read each step. Ask everyone to pick the one they will use first. · Expect: Storyline and Check. · If the room is silent: Pick yours aloud.">
+<section class="cd-slide cd-slide--stage" id="c6flow" data-sec="4" data-ch="My AI deck workflow in 5 steps." data-screen-label="41 My AI deck workflow in 5 steps." data-notes="13:50-14:00. · Do: Read each step. Ask everyone to pick the one they will use first. · Expect: Storyline and Check. · If the room is silent: Pick yours aloud.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Close · your workflow</div><h2 class="cd-h2">My AI deck workflow <em>in 5 steps.</em></h2></div></div>
   <ul class="wk-checks wk-checks--big"><li class="cd-up" style="--i:0"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Message:</b> Write the ask and the main message in one line.</span></li><li class="cd-up" style="--i:1"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Storyline:</b> Build 6 to 10 headline titles with Claude. Edit them yourself.</span></li><li class="cd-up" style="--i:2"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Draft:</b> Build the slides in the tool for the job.</span></li><li class="cd-up" style="--i:3"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Check:</b> Check every number and claim against the source.</span></li><li class="cd-up" style="--i:4"><svg class="cd-ic"><use href="#i-check"/></svg><span><b>Rehearse:</b> Test with hard questions and a partner, then present.</span></li></ul>
   <p class="wk-key">AI drafts the deck. You own the message.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage wk-statement" id="c6awards" data-sec="4" data-ch="Clearest story, best visual, strongest close." data-screen-label="41 Clearest story, best visual, strongest close." data-notes="Do: Announce the three winners. Applause for all twenty. · Say: “Every one of you stood up and made a case.”">
+<section class="cd-slide cd-slide--stage wk-statement" id="c6awards" data-sec="4" data-ch="Clearest story, best visual, strongest close." data-screen-label="42 Clearest story, best visual, strongest close." data-notes="Do: Announce the three winners. Applause for all twenty. · Say: “Every one of you stood up and made a case.”">
  <div class="cd-wrap">
   <div class="cd-eyebrow">Close · the awards<span class=cd-rule></span></div>
   <h2 class="cd-h1 wk-rule">Clearest story, best visual, <em>strongest close.</em></h2>
   <p class="cd-lede wk-lead">Three winners from your votes. Every person in this room presented.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="c6take" data-sec="4" data-ch="Three pages to keep." data-screen-label="42 Three pages to keep." data-notes="Do: Show each page on the site. · Expect: People photograph the QR code. · If the room is silent: Open the guide&#x27;s reading list.">
+<section class="cd-slide cd-slide--stage" id="c6take" data-sec="4" data-ch="Three pages to keep." data-screen-label="43 Three pages to keep." data-notes="Do: Show each page on the site. · Expect: People photograph the QR code. · If the room is silent: Open the guide&#x27;s reading list.">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Close · what you take home</div><h2 class="cd-h2">Three pages <em>to keep.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up wk-c3" style="--i:0"><span class="cd-k">Cheat sheet</span><b>The workflow and the rules</b><p>Five steps, seven rules, five prompts, three tools.</p><small>Bookmark it</small></div><div class="cd-card cd-up wk-c3" style="--i:1"><span class="cd-k">Safe-use card</span><b>Green, amber, red</b><p>What may go into which tool.</p><small>Keep it near your screen</small></div><div class="cd-card cd-up wk-c3" style="--i:2"><span class="cd-k">Take-home guide</span><b>First week, first month</b><p>And the books and TED talks.</p><small>Start this week</small></div></div>
   <p class="wk-key">All three are on the workshop site.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--stage" id="w2" data-sec="4" data-ch="Wrap-up" data-screen-label="43 Wrap-up" data-notes="Do: Thank the group. Point to the cheat sheet and the take-home guide. · If the room is silent: say what you will use yourself first. · Say: “Use the workflow on one real deck this week.”">
+<section class="cd-slide cd-slide--stage" id="w2" data-sec="4" data-ch="Wrap-up" data-screen-label="44 Wrap-up" data-notes="Do: Thank the group. Point to the cheat sheet and the take-home guide. · If the room is silent: say what you will use yourself first. · Say: “Use the workflow on one real deck this week.”">
  <div class="cd-wrap">
 <div class="cd-head"><div><div class="cd-eyebrow">Today · wrap-up</div><h2 class="cd-h2">From a deck <em>to a decision.</em></h2></div></div>
   <div class="cd-cards cd-cols-3 wk-cards"><div class="cd-card cd-up" style="--i:0"><span class="cd-k">Built</span><b>Your finished deck</b><p>Tested by a CFO, a trio and a room.</p></div><div class="cd-card cd-up" style="--i:1"><span class="cd-k">Practiced</span><b>Hook and ask</b><p>A strong start and a clear end.</p></div><div class="cd-card cd-up" style="--i:2"><span class="cd-k">The habit</span><b>You own the message</b><p>AI drafts, you decide.</p></div></div>
   <p class="wk-key">Next → This closes the Digital and Data Enablement Academy. Thank you.</p>
  </div>
 </section>
-<section class="cd-slide cd-slide--end wk-close" id="close2" data-sec="4" data-ch="Close" data-screen-label="44 Close" data-notes="last 5 min. · Do: Thank the group and Burgan. Point to the take-home guide. · Say: “Use the workflow on one real deck this week.”">
+<section class="cd-slide cd-slide--end wk-close" id="close2" data-sec="4" data-ch="Close" data-screen-label="45 Close" data-notes="last 5 min. · Do: Thank the group and Burgan. Point to the take-home guide. · Say: “Use the workflow on one real deck this week.”">
  <div class="cd-ghost-word" aria-hidden="true">END</div>
  <div class="cd-wrap">
   <span class="cd-hint">Day 2 · close</span>

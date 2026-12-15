@@ -7,6 +7,8 @@ import content as C
 import content_demos as CD
 from content_demos import DEMOS
 import data as D
+import visuals as V
+from visuals import picture, video
 
 HL = lambda t: f'<span class="hl">{t}</span>'
 
@@ -37,7 +39,7 @@ CLOSE = {
 }
 
 # ------------------------------------------------------------------ the kit's own topic demos: the Columbia slide and TED bingo
-EXTRA_CSS = """
+EXTRA_CSS = V.CSS + """
 .lw-col{display:grid;grid-template-columns:1.25fr .9fr;gap:28px;align-items:start;margin-top:6px}
 .lw-paper{background:#F4F1E8;color:#1A1A1A;border-radius:10px;padding:22px 26px;font-family:Georgia,serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .lw-paper h4{font-size:21px;margin:0 0 12px;color:#1A1A1A;font-weight:700;line-height:1.25}
@@ -94,13 +96,9 @@ def day1():
          ("Create", "Claude, Copilot and Gamma", "They write new text, slides and images from your request.", "Generative AI")],
         "The first two choose an answer. The third makes something new.",
         n=N(do="Ask who got a fraud text from their bank. That was AI.", expect="Most hands go up.", silent="Point at the last card: that is today's subject.", time="2 min")))
-    s.append(tslide("b1ailayers", "b1", "Block 1 · AI basics", f"Four words, {HL('one inside the other.')}", ["Term", "What it means", "Example"],
-        [["<b>AI</b>", "Machines doing tasks that need human thinking", "A chess program, a route planner"],
-         ["<b>Machine learning</b>", "AI that learns patterns from data, not fixed rules", "Card fraud detection, credit scoring"],
-         ["<b>Generative AI</b>", "Machine learning that creates new content", "Images, music, slides, text"],
-         ["<b>Large language model (LLM)</b>", "Generative AI trained on huge amounts of text", "The models inside Claude and Copilot"]],
-        "Each row sits inside the one above it.", cls="tight",
-        n=N(do="Draw four circles inside each other on the board, or point down the rows.", expect="People mix up AI and generative AI. That is the point of this slide.", time="2 min")))
+    s.append(picture("b1ailayers", "b1", "Block 1 · AI basics", f"Four words, {HL('one inside the other.')}", "",
+        "Each circle sits inside the one before it.", V.LAYERS_SVG, wide=True,
+        n=N(do="Point at each circle, from the outside in.", expect="People mix up AI and generative AI. That is the point of this slide.", time="2 min")))
     s.append(llmslide("b1llm", "b1", "Block 1 · AI basics · how an LLM writes", f"It writes by guessing {HL('the next word.')}",
         "At each step, every possible next word gets a score. The model picks one and repeats.", "It predicts <b>likely</b> words. It does not check if they are <b>true</b>.",
         n=N(do="Read the start of the sentence. Let the room choose each word.", more=["Pick grew, then 2%: fluent, and wrong for Salmiya.", "The percentages are illustrative."],
@@ -177,14 +175,18 @@ def day1():
         [("Fact", 0, "That is a document, not a slide. Send the detail as a handout."), ("Myth", 1, "Right. The slide supports the talk. The detail goes in a handout or the notes.")]))
     s.append(check("b3m4", "b3", "“People remember pictures better than words.” <b>Myth or fact?</b>",
         [("Fact", 1, "Right. It is called the picture superiority effect."), ("Myth", 0, "This one is well tested: pictures are remembered better.")]))
+    s.append(video("b3vid", "b3", "Block 2 · what happened", f"Columbia, {HL('February 2003.')}", "https://www.youtube-nocookie.com/embed/IgQ3ekcvyRA?rel=0",
+        "At launch, a piece of foam hit the left wing. Sixteen days later, Columbia broke up on its way home. Seven crew died. Watch what the engineers saw.",
+        "https://www.pbs.org/video/the-failure-that-led-to-the-columbia-tragedy-o3mjlb/", "Open the PBS clip (1:35)", "The engineers knew. The slide hid it.",
+        n=N(do="Play the first 2 minutes with sound. Then go to the next slide.", fallback="If the video is blocked, open the PBS link. If both fail, tell the story: foam hit the wing at launch, engineers asked for photos, the slide said it was probably fine.", say="Engineers saw a slide about this during the flight. Let us look at it.", time="3 min")))
     s.append(widget("b3col", "b3", "d14", "Demo 1.3 · slide autopsy", f"Find the line {HL('that mattered.')}", COL_HTML,
         "Bullets and a calm title can hide the one thing that matters.", time="10 min",
         n=N(more=["In February 2003 the Space Shuttle Columbia broke up on its way home. Foam had hit the wing at launch.", "Engineers saw this slide during the flight."])))
     s.append(rule("b3caib", "b3", "Block 2 · the lesson", f"The danger {HL('was hidden')} in a bullet.",
         "The Columbia accident board found that a manager reading the key slide would not see it described a life-threatening situation. The fact sat in a small bullet under a reassuring title.",
         n=N(do="Let the quote land. Ask: where could this happen in a bank?", expect="Risk reports, audit findings, credit committees.", silent="Name one: a risk buried in bullet 7 of a credit memo.")))
-    s.append(rule("b3an", "b3", "Block 2 · the picture", f"A crowded shop window {HL('sells nothing.')}",
-        "When everything is on show, the eye finds nothing. One product, well lit, sells.",
+    s.append(picture("b3an", "b3", "Block 2 · the picture", f"A crowded shop window {HL('sells nothing.')}",
+        "When everything is on show, the eye finds nothing. One product, well lit, sells.", "One point per slide, well lit.", V.SHOP,
         n=N(do="Ask: which shop windows do you remember?", expect="Simple ones with one item.", say="A slide is a shop window. Mayer's research says the same thing.")))
     s.append(cards3("b3mayer", "b3", "Block 2 · Mayer's rules", f"Three rules from {HL('multimedia research.')}",
         [("Coherence", "Cut what does not help", "Extra words, pictures and decoration lower what people learn.", "Cut the clutter"),
@@ -213,12 +215,12 @@ def day1():
         f"{D.ANALYST} has 30 findings and 10 minutes with {D.AREA_MGR_SHORT}. Last quarter he started with the method. <b>She stopped him on slide 4</b> and asked: “So what do you want from me?”",
         f"Lead with the answer. {HL('Then prove it.')}", "Build a storyline of headline titles before any slide.",
         n=N(do="Ask: who has been stopped on slide 4?", expect="Several hands.", silent="Tell your own story of being stopped.", time="10:10-11:15")))
-    s.append(rule("b4duarte", "b4", "Block 3 · clip · Nancy Duarte", f"Move between {HL('what is and what could be.')}",
-        "Great talks contrast today with a better future, again and again, then end with a call to act.",
-        n=N(do="Play about 3 minutes of Duarte's TED talk (timestamps in the facilitator kit).", fallback="If the clip fails, draw the shape on the board: a line that rises and falls.", say="Watch the shape, not the speaker.", time="5 min")))
-    s.append(rule("b4an", "b4", "Block 3 · the picture", f"A newspaper puts the news {HL('in the headline.')}",
-        "You read the headline and know the story. The detail comes after, for those who want it.",
-        n=N(do="Show a news site on the screen.", expect="The headline gives the result, not the method.", say="Your slide titles should read like headlines.")))
+    s.append(picture("b4duarte", "b4", "Block 3 · clip · Nancy Duarte", f"Move between {HL('what is and what could be.')}",
+        "Great talks contrast today with a better future, again and again, then end with a call to act.", "Watch the shape, not the speaker.", V.DUARTE,
+        n=N(do="Play about 3 minutes of Duarte's TED talk (timestamps in the facilitator kit).", fallback="If the clip fails, trace the line on this slide: it rises and falls, then ends high.", say="Watch the shape, not the speaker.", time="5 min")))
+    s.append(picture("b4an", "b4", "Block 3 · the picture", f"A newspaper puts the news {HL('in the headline.')}",
+        "You read the headline and know the story. The detail comes after, for those who want it.", "Your slide title is the headline.", V.NEWSPAPER,
+        n=N(do="Point at the headline, then the columns. Ask: which part did you read first?", expect="The headline gives the result, not the method.", say="Your slide titles should read like headlines.")))
     s.append(term("b4t1", "b4", "Block 3 · the idea", f"Start with {HL('the answer.')}", "The Pyramid Principle",
         "Barbara Minto's rule: put the <b>main answer first</b>, then the few points that support it, then the detail.",
         "Like the newspaper headline…", "…slide 1 is <b>the answer</b>. The evidence follows.", "Answer first. Then prove it.",
@@ -269,10 +271,8 @@ def day1():
     s.append(rule("b6rule", "b6", "Block 5 · Build sprint", f"One chart, {HL('one message.')}",
         "Highlight the point in one strong color. Gray the rest. Say the finding in the title. For change over time, use a line.",
         n=N(do="Show the Salmiya bar in red next to five gray bars.", say="Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.", time="12:50-13:25")))
-    s.append(cards3("b6charts", "b6", "Block 5 · three charts", f"Same data. {HL('One clear chart.')}",
-        [("red", "Pie chart", "Six similar slices", "Nobody sees the drop.", "Remove"), ("amber", "3D bars", "Every bar a color", "The eye has no place to land.", "Flatten"),
-         ("green", "Highlighted bars", "Salmiya in red, the rest gray", "The drop is seen in seconds.", "Use")],
-        "Highlight the point. Gray the rest.",
+    s.append(picture("b6charts", "b6", "Block 5 · three charts", f"Same data. {HL('One clear chart.')}", "",
+        "Highlight the point. Gray the rest.", V.CHARTS, wide=True,
         n=N(do="Ask which chart answers the question “which branch fell?”", expect="The highlighted bars.", silent="Cover the titles and ask again.")))
     s.append(player("b6pp", "b6", "d17"))
     s.append(listslide("b6list", "b6", "Block 5 · deck v1 checklist", f"Before you call it {HL('version 1.')}",
@@ -284,8 +284,8 @@ def day1():
         f"{D.ANALYST} wants a slide on a customer complaint. He copies the memo, <b>with two customer names and an account number</b>, into a free AI account. Then he stops.",
         f"The slide might be good. {HL('The decision is wrong.')}", "Sort any material into green, amber or red before you use AI.",
         n=N(do="Ask: why did he stop?", expect="Customer data, a free outside account.", more=["You have used three tools today. Now decide what each one may see."], silent="Ask what the bank's policy says about customer data.", time="13:25-13:50")))
-    s.append(rule("b2an", "b2", "Block 6 · the picture", f"The front counter and {HL('the back office.')}",
-        "Some things you show any visitor. Some stay behind the door. Some never leave the vault.",
+    s.append(picture("b2an", "b2", "Block 6 · the picture", f"The front counter and {HL('the back office.')}",
+        "Some things you show any visitor. Some stay behind the door. Some never leave the vault.", "AI tools are visitors.", V.COUNTER,
         n=N(do="Ask: what do you show a visitor at the counter? What never leaves the vault?", expect="Brochures at the counter; customer files in the back.", say="AI tools are visitors. Decide what they may see.")))
     s.append(term("b2t1", "b2", "Block 6 · the idea", f"Sort the data {HL('before you paste.')}", "Data classification",
         "Every piece of material has a level: <b>public, internal or confidential</b>. The level decides which tool may see it.",
@@ -323,11 +323,11 @@ def day2():
         f"{D.ANALYST} presents the same deck to the board, then to his own team. <b>The board asks about risk. The team asks who does what.</b> The deck answered neither.",
         f"One deck, {HL('two rooms.')}", "Shape a deck for its audience and test it with hard questions.",
         n=N(do="Ask: who presents the same deck to different groups?", expect="Most people.", silent="Ask what a board asks that a team does not.", time="08:15-09:00")))
-    s.append(rule("c1an", "c1", "Block 1 · the picture", f"A tailor, {HL('not a shop rack.')}",
-        "The same cloth, cut to fit each person. The same facts, cut to fit each room.",
+    s.append(picture("c1an", "c1", "Block 1 · the picture", f"A tailor, {HL('not a shop rack.')}",
+        "The same cloth, cut to fit each person. The same facts, cut to fit each room.", "Measure the room before you cut the deck.", V.TAILOR,
         n=N(do="Ask: what does a tailor ask before cutting?", expect="Measurements, the occasion.", say="Ask the same of your audience: who are they, and what must they decide?")))
-    s.append(rule("c1hasson", "c1", "Block 1 · clip · Uri Hasson", f"A clear story {HL('syncs brains.')}",
-        "When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not.",
+    s.append(picture("c1hasson", "c1", "Block 1 · clip · Uri Hasson", f"A clear story {HL('syncs brains.')}",
+        "When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not.", "If they cannot follow, they cannot agree.", V.SYNC,
         n=N(do="Play about 3 minutes of Hasson's TED talk.", fallback="Describe the scans: speaker and listener light up in the same pattern.", more=["Source: Stephens, Silbert and Hasson, PNAS 2010."], say="If they cannot follow, they cannot agree.", time="4 min")))
     s.append(cards3("c1map", "c1", "Block 1 · the audience map", f"Four rooms, {HL('four questions.')}",
         [("Board", "Is it safe and worth it?", "Risk, return, one decision.", "3 slides"), ("Senior management", "What do you need from me?", "The answer, the cost, the date.", "5 slides"),
@@ -354,6 +354,9 @@ def day2():
         "People remember the <b>first</b> and the <b>last</b> things best. The middle fades.",
         "Agenda first, a summary last…", "…a <b>hook</b> first, the <b>ask and a date</b> last.", "Spend your effort on the start and the end.",
         n=N(do="Ask: what was the last slide of your last deck?", expect="A summary or a contact slide.", silent="Show a typical last slide and ask what it asks for.")))
+    s.append(picture("c2curve", "c2", "Block 2 · the picture", f"The middle {HL('fades.')}",
+        "Memory is high at the start, drops in the middle and rises again at the end.", "Put your hook first and your ask last.", V.UCURVE,
+        n=N(do="Trace the curve with your hand. Ask: where does your usual summary slide sit?", expect="At the end, where the ask should be.", silent="Point at the right end of the curve: that is where the ask goes.")))
     s.append(player("c2pp", "c2", "d22"))
     s.append(tslide("c2hooks", "c2", "Block 2 · three kinds of hook", f"A number, a question, {HL('a story.')}", ["Kind", "Example"],
         [[a, b] for a, b in D.HOOKS], "Pick the one you can say with conviction.", cls="tight",

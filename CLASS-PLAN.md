@@ -100,7 +100,7 @@ Artifact: Your finished deck, presented in the final showcase
 
 ## Slides
 
-Day 1: 71 slides · Day 2: 44 slides.
+Day 1: 72 slides · Day 2: 45 slides.
 
 ## MAP test
 

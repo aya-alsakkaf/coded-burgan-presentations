@@ -137,26 +137,30 @@
 {
 "n": 7,
 "id": "c1an",
-"kind": "rule",
+"kind": "scene",
 "title": "A tailor, not a shop rack.",
 "topic": "c1",
 "kit": [
 "Block 1 · the picture",
 "A tailor, not a shop rack.",
-"The same cloth, cut to fit each person. The same facts, cut to fit each room."
+"The same cloth, cut to fit each person. The same facts, cut to fit each room.",
+"Measure the room before you cut the deck.",
+"ONE SIZE FOR EVERY ROOM CUT TO FIT THIS ROOM"
 ],
 "chrome": []
 },
 {
 "n": 8,
 "id": "c1hasson",
-"kind": "rule",
+"kind": "scene",
 "title": "A clear story syncs brains.",
 "topic": "c1",
 "kit": [
 "Block 1 · clip · Uri Hasson",
 "A clear story syncs brains.",
-"When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not."
+"When listeners follow a story, their brain activity starts to match the speaker's. When they are lost, it does not.",
+"If they cannot follow, they cannot agree.",
+"SPEAKER LISTENER SPEAKER'S BRAIN LISTENER'S BRAIN Same pattern = they understand"
 ],
 "chrome": []
 },
@@ -410,6 +414,21 @@
 },
 {
 "n": 17,
+"id": "c2curve",
+"kind": "scene",
+"title": "The middle fades.",
+"topic": "c2",
+"kit": [
+"Block 2 · the picture",
+"The middle fades.",
+"Memory is high at the start, drops in the middle and rises again at the end.",
+"Put your hook first and your ask last.",
+"MORE LESS YOUR TALK, FROM THE FIRST MINUTE TO THE LAST WHAT PEOPLE REMEMBER Start: your hook the middle fades End: your ask and a date"
+],
+"chrome": []
+},
+{
+"n": 18,
 "id": "c2pp",
 "kind": "player",
 "title": "Demo 2.2 · playback",
@@ -480,7 +499,7 @@
 ]
 },
 {
-"n": 18,
+"n": 19,
 "id": "c2hooks",
 "kind": "table",
 "title": "A number, a question, a story.",
@@ -501,7 +520,7 @@
 "chrome": []
 },
 {
-"n": 19,
+"n": 20,
 "id": "c2task",
 "kind": "task",
 "title": "Your turn 2.2",
@@ -550,7 +569,7 @@
 ]
 },
 {
-"n": 20,
+"n": 21,
 "id": "c2close",
 "kind": "rule",
 "title": "End with an action and a date.",
@@ -563,7 +582,7 @@
 "chrome": []
 },
 {
-"n": 21,
+"n": 22,
 "id": "c2voice",
 "kind": "cards",
 "title": "Three tools you always carry.",
@@ -588,7 +607,7 @@
 "chrome": []
 },
 {
-"n": 22,
+"n": 23,
 "id": "c2drill",
 "kind": "timer",
 "title": "Say your opening three ways.",
@@ -607,7 +626,7 @@
 ]
 },
 {
-"n": 23,
+"n": 24,
 "id": "c3rule",
 "kind": "rule",
 "title": "Feedback is a gift with a structure.",
@@ -620,7 +639,7 @@
 "chrome": []
 },
 {
-"n": 24,
+"n": 25,
 "id": "c3card",
 "kind": "table",
 "title": "Four things to listen for.",
@@ -643,7 +662,7 @@
 "chrome": []
 },
 {
-"n": 25,
+"n": 26,
 "id": "c3trio",
 "kind": "table",
 "title": "Three rounds. Everyone presents.",
@@ -668,7 +687,7 @@
 "chrome": []
 },
 {
-"n": 26,
+"n": 27,
 "id": "c3task",
 "kind": "task",
 "title": "Your turn 2.3",
@@ -710,7 +729,7 @@
 ]
 },
 {
-"n": 27,
+"n": 28,
 "id": "c3rev",
 "kind": "timer",
 "title": "Use the cards. Fix the deck.",
@@ -729,7 +748,7 @@
 ]
 },
 {
-"n": 28,
+"n": 29,
 "id": "c3rerun",
 "kind": "timer",
 "title": "Two volunteers. Opening again.",
@@ -748,7 +767,7 @@
 ]
 },
 {
-"n": 29,
+"n": 30,
 "id": "c3deb",
 "kind": "list",
 "title": "What changed after feedback.",
@@ -765,7 +784,7 @@
 "chrome": []
 },
 {
-"n": 30,
+"n": 31,
 "id": "c4story",
 "kind": "story",
 "title": "Block 4 · Cold brief",
@@ -784,7 +803,7 @@
 ]
 },
 {
-"n": 31,
+"n": 32,
 "id": "c4task",
 "kind": "task",
 "title": "Your turn 2.4",
@@ -832,7 +851,7 @@
 ]
 },
 {
-"n": 32,
+"n": 33,
 "id": "c4pitch",
 "kind": "timer",
 "title": "Two teams. Two minutes each.",
@@ -851,7 +870,7 @@
 ]
 },
 {
-"n": 33,
+"n": 34,
 "id": "c4deb",
 "kind": "list",
 "title": "The method travels.",
@@ -868,7 +887,7 @@
 "chrome": []
 },
 {
-"n": 34,
+"n": 35,
 "id": "c5rule",
 "kind": "rule",
 "title": "Your deck. Your room.",
@@ -881,7 +900,7 @@
 "chrome": []
 },
 {
-"n": 35,
+"n": 36,
 "id": "c5rules",
 "kind": "table",
 "title": "Twenty talks. Ninety minutes.",
@@ -904,7 +923,7 @@
 "chrome": []
 },
 {
-"n": 36,
+"n": 37,
 "id": "c5ready",
 "kind": "list",
 "title": "Four checks in your seat.",
@@ -921,7 +940,7 @@
 "chrome": []
 },
 {
-"n": 37,
+"n": 38,
 "id": "c5talk",
 "kind": "timer",
 "title": "Three minutes. Make them act.",
@@ -940,7 +959,7 @@
 ]
 },
 {
-"n": 38,
+"n": 39,
 "id": "c5vote",
 "kind": "cards",
 "title": "Three awards. Your votes decide.",
@@ -965,7 +984,7 @@
 "chrome": []
 },
 {
-"n": 39,
+"n": 40,
 "id": "c6map",
 "kind": "map",
 "title": "MAP test · after",
@@ -992,7 +1011,7 @@
 ]
 },
 {
-"n": 40,
+"n": 41,
 "id": "c6flow",
 "kind": "list",
 "title": "My AI deck workflow in 5 steps.",
@@ -1010,7 +1029,7 @@
 "chrome": []
 },
 {
-"n": 41,
+"n": 42,
 "id": "c6awards",
 "kind": "rule",
 "title": "Clearest story, best visual, strongest close.",
@@ -1023,7 +1042,7 @@
 "chrome": []
 },
 {
-"n": 42,
+"n": 43,
 "id": "c6take",
 "kind": "cards",
 "title": "Three pages to keep.",
@@ -1048,7 +1067,7 @@
 "chrome": []
 },
 {
-"n": 43,
+"n": 44,
 "id": "w2",
 "kind": "wrap",
 "title": "Wrap-up",
@@ -1073,7 +1092,7 @@
 ]
 },
 {
-"n": 44,
+"n": 45,
 "id": "close2",
 "kind": "close",
 "title": "Close",

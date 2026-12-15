@@ -183,7 +183,7 @@ MAP_KEY = " · ".join(f"{i} {'abcd'[q['a']]}" for i, q in enumerate(MAP, 1))
 assert MAP_KEY == "1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c", MAP_KEY
 
 # ------------------------------------------------------------------ the approved slide plan (the validator checks the decks against it)
-SLIDES = {1: 71, 2: 44}
+SLIDES = {1: 72, 2: 45}
 
 # ------------------------------------------------------------------ MAP tests and the final survey (CODED portal)
 PORTAL = "https://platform.joincoded.com/sv/"
@@ -217,9 +217,10 @@ HUB = {
     "day_tool_note": "Use PowerPoint, Claude at claude.ai and Gamma at gamma.app. Follow the bank's policy on which tool may see which data.",
 }
 SHEET = {"name": "Lab", "slug": "lab", "nav": "Lab", "what": "tasks",
-         "howto": ["<b>Find your task.</b> Every task and demo from today is here, in class order. Watch the trainer first on a demo.", "<b>Download the file</b> on the card. In claude.ai, start a new chat and attach it with the paperclip (+).",
+         "howto": ["<b>Find your task.</b> Every task from today is here, in class order. The trainer shows each demo on the screen first.", "<b>Download the file</b> on the card. In claude.ai, start a new chat and attach it with the paperclip (+).",
                    "Click <b>COPY</b>, paste the prompt, then change the details in [brackets] to fit your deck.", "<b>Check the answer</b> against the source before you put it on a slide: every number and every claim."],
          "note": "<b>Answers vary.</b> The tool may word things differently from the trainer's screen. That is normal, and it is why we check. Use only the fictional files here, or green material from your own work."}
+SHEET_TASKS_ONLY = True   # Aya, 2026-12-15: the lab page holds trainee tasks only; demos live on the staff pages (engine patch 3)
 DAY_TASKS = False   # Aya, 2026-12-09: no "Your turn" on the day pages; tasks live only on the lab page (engine patch in pages.py)
 TASK_FALLBACK_LINE = "Tool slow, or a free account at its limit? Continue from the backup."
 

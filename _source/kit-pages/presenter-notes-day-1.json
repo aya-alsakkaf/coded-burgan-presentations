@@ -125,16 +125,16 @@
 },
 {
 "say": null,
-"do": "Draw four circles inside each other on the board, or point down the rows.",
+"do": "Point at each circle, from the outside in.",
 "expect": "People mix up AI and generative AI. That is the point of this slide.",
 "silent": null,
 "fallback": null,
 "more": [],
 "time": "2 min",
 "t": "b1",
-"k": "table",
+"k": "scene",
 "h": "Four words, one inside the other.",
-"flat": "2 min. · Do: Draw four circles inside each other on the board, or point down the rows. · Expect: People mix up AI and generative AI. That is the point of this slide."
+"flat": "2 min. · Do: Point at each circle, from the outside in. · Expect: People mix up AI and generative AI. That is the point of this slide."
 },
 {
 "say": "It does not look facts up when it writes. It predicts. Keep this in mind for the whole day.",
@@ -406,6 +406,19 @@
 "flat": "1 min. · Do: Read the question. Ask for hands up on each option, then tap the most popular one. · Expect: Option A. · If the room is silent: ask one table to choose together, then tap their choice."
 },
 {
+"say": "Engineers saw a slide about this during the flight. Let us look at it.",
+"do": "Play the first 2 minutes with sound. Then go to the next slide.",
+"expect": null,
+"silent": null,
+"fallback": "If the video is blocked, open the PBS link. If both fail, tell the story: foam hit the wing at launch, engineers asked for photos, the slide said it was probably fine.",
+"more": [],
+"time": "3 min",
+"t": "b3",
+"k": "video",
+"h": "Columbia, February 2003.",
+"flat": "3 min. · Do: Play the first 2 minutes with sound. Then go to the next slide. · Fallback: If the video is blocked, open the PBS link. If both fail, tell the story: foam hit the wing at launch, engineers asked for photos, the slide said it was probably fine. · Say: “Engineers saw a slide about this during the flight. Let us look at it.”"
+},
+{
 "say": "This slide was shown to NASA engineers in 2003. Find the line that should have stopped the room.",
 "do": "Pairs read the recreated slide for 2 minutes. Find the line that matters most, then press Reveal.",
 "expect": "The last, smallest line: the foam was about 1,920 cubic inches against 3 in the tests, about 640 times larger. The title says the opposite of what it means.",
@@ -443,7 +456,7 @@
 "more": [],
 "time": null,
 "t": "b3",
-"k": "rule",
+"k": "scene",
 "h": "A crowded shop window sells nothing.",
 "flat": "Do: Ask: which shop windows do you remember? · Expect: Simple ones with one item. · Say: “A slide is a shop window. Mayer's research says the same thing.”"
 },
@@ -548,26 +561,26 @@
 "do": "Play about 3 minutes of Duarte's TED talk (timestamps in the facilitator kit).",
 "expect": null,
 "silent": null,
-"fallback": "If the clip fails, draw the shape on the board: a line that rises and falls.",
+"fallback": "If the clip fails, trace the line on this slide: it rises and falls, then ends high.",
 "more": [],
 "time": "5 min",
 "t": "b4",
-"k": "rule",
+"k": "scene",
 "h": "Move between what is and what could be.",
-"flat": "5 min. · Do: Play about 3 minutes of Duarte's TED talk (timestamps in the facilitator kit). · Fallback: If the clip fails, draw the shape on the board: a line that rises and falls. · Say: “Watch the shape, not the speaker.”"
+"flat": "5 min. · Do: Play about 3 minutes of Duarte's TED talk (timestamps in the facilitator kit). · Fallback: If the clip fails, trace the line on this slide: it rises and falls, then ends high. · Say: “Watch the shape, not the speaker.”"
 },
 {
 "say": "Your slide titles should read like headlines.",
-"do": "Show a news site on the screen.",
+"do": "Point at the headline, then the columns. Ask: which part did you read first?",
 "expect": "The headline gives the result, not the method.",
 "silent": null,
 "fallback": null,
 "more": [],
 "time": null,
 "t": "b4",
-"k": "rule",
+"k": "scene",
 "h": "A newspaper puts the news in the headline.",
-"flat": "Do: Show a news site on the screen. · Expect: The headline gives the result, not the method. · Say: “Your slide titles should read like headlines.”"
+"flat": "Do: Point at the headline, then the columns. Ask: which part did you read first? · Expect: The headline gives the result, not the method. · Say: “Your slide titles should read like headlines.”"
 },
 {
 "say": null,
@@ -800,7 +813,7 @@
 "more": [],
 "time": null,
 "t": "b6",
-"k": "cards",
+"k": "scene",
 "h": "Same data. One clear chart.",
 "flat": "Do: Ask which chart answers the question “which branch fell?” · Expect: The highlighted bars. · If the room is silent: Cover the titles and ask again."
 },
@@ -872,7 +885,7 @@
 "more": [],
 "time": null,
 "t": "b2",
-"k": "rule",
+"k": "scene",
 "h": "The front counter and the back office.",
 "flat": "Do: Ask: what do you show a visitor at the counter? What never leaves the vault? · Expect: Brochures at the counter; customer files in the back. · Say: “AI tools are visitors. Decide what they may see.”"
 },

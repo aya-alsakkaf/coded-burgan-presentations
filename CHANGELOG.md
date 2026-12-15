@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-15
+- The lab page now holds only the trainee tasks. Demos stay on the staff runbook and in the decks (engine patch 3, approved by Aya). Task 1.6 now carries its chart prompt on the card.
+- liwan-ai-first-draft.pptx redrawn to look like a real AI tool made it: dark gradient, cards, icons, big numbers, a styled pie. Same file name, same 4 planted mistakes.
+- Drawings with animation on 9 slides: the newspaper front page, the shop windows, the four AI circles, Duarte's shape, three charts of the same data, the counter, office and vault, the tailor, brain sync, and a new primacy and recency curve slide on Day 2.
+- New Day 1 slide before the Columbia slide: a short video of what happened (YouTube, with the PBS NOVA clip as a fallback link).
+
 ## 2026-12-14 (later)
 - AI basics at the start of Day 1 Block 1, before the opener demo and Task 1.1: what AI is, everyday examples, AI vs machine learning vs generative AI vs LLMs, the next-word slide (moved here), how an LLM learns, and what it means for a deck. Block 1 is now 08:20-09:05 and Block 2 09:05-09:55.
 - Removed every quick-check slide from both decks (Aya does not use them). The myth-or-fact round in Block 2 stays. The Day 2 callback is now a one-line recap plus the one-line ask.

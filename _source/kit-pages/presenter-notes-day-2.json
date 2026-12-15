@@ -89,7 +89,7 @@
 "more": [],
 "time": null,
 "t": "c1",
-"k": "rule",
+"k": "scene",
 "h": "A tailor, not a shop rack.",
 "flat": "Do: Ask: what does a tailor ask before cutting? · Expect: Measurements, the occasion. · Say: “Ask the same of your audience: who are they, and what must they decide?”"
 },
@@ -104,7 +104,7 @@
 ],
 "time": "4 min",
 "t": "c1",
-"k": "rule",
+"k": "scene",
 "h": "A clear story syncs brains.",
 "flat": "4 min. · Do: Play about 3 minutes of Hasson's TED talk. · Source: Stephens, Silbert and Hasson, PNAS 2010. · Fallback: Describe the scans: speaker and listener light up in the same pattern. · Say: “If they cannot follow, they cannot agree.”"
 },
@@ -219,6 +219,19 @@
 "k": "term",
 "h": "Start strong. End strong.",
 "flat": "Do: Ask: what was the last slide of your last deck? · Expect: A summary or a contact slide. · If the room is silent: Show a typical last slide and ask what it asks for."
+},
+{
+"say": null,
+"do": "Trace the curve with your hand. Ask: where does your usual summary slide sit?",
+"expect": "At the end, where the ask should be.",
+"silent": "Point at the right end of the curve: that is where the ask goes.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "c2",
+"k": "scene",
+"h": "The middle fades.",
+"flat": "Do: Trace the curve with your hand. Ask: where does your usual summary slide sit? · Expect: At the end, where the ask should be. · If the room is silent: Point at the right end of the curve: that is where the ask goes."
 },
 {
 "say": "Claude gives you options. You pick the one you can say with conviction.",

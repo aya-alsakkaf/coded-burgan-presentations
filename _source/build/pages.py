@@ -305,7 +305,7 @@ def daypage(d):
 
 # ------------------------------------------------------------------ the sheet of the day: prompts (AI tool) or tasks and templates (no AI tool)
 def sheet(d):
-    items = day_demos(d); secs = []
+    items = [x for x in day_demos(d) if x[1].get("hands_on") or not opt("SHEET_TASKS_ONLY", False)]; secs = []   # Aya, 2026-12-15: trainee tasks only
     for _k, v in items:
         if v["sec"] not in secs: secs.append(v["sec"])
     nav = '<a href="#start">Start here</a>' + "".join(f'<a href="#s{s}">{e(BLOCK[s][1])}</a>' for s in secs)
@@ -353,7 +353,8 @@ def sheet(d):
     foot = (f'<p class="smallnote sheet-foot">{e(wk.ORG)} · {e(C.TITLE)} · Day {d}. {e(C.SAMPLE_NOTE)} '
             f'<a href="{P("cheat-sheet")}.html">Cheat sheet</a> · <a href="{P("take-home-guide")}.html">Take-home guide</a> · <a href="{dayp(d)}.html">Back to Day {d}</a></p>')
     nm = wk.SHEET["name"]
-    lede = ("Every prompt from today, in teaching order. Click <b>COPY</b>, then paste it into the tool. Download the file on the card first." if wk.AI
+    lede = ("Every task from today, in class order: the steps, the file, the prompts to copy and the levels. Download the file on the card first." if opt("SHEET_TASKS_ONLY", False)
+            else "Every prompt from today, in teaching order. Click <b>COPY</b>, then paste it into the tool. Download the file on the card first." if wk.AI
             else "Every task from today, in teaching order: the steps, the file, what you hand in, and a template to copy.")
     meta = [("copy", "Prompts with COPY" if wk.AI else "Templates with COPY"), ("check", "Check before you trust" if wk.AI else "Steps and hints"), ("shield", "Fictional data only")]
     body = f'''<main>{topbar(f"p{d}")}

@@ -86,7 +86,7 @@ def static_checks():
     # sheets: COPY buttons equal the kit's prompts (AI tool) or templates (no AI tool)
     for d in DAYS:
         h = rd(f"{S}/{wk.sheetp(d)}.html")
-        want = sum((len(v["prompts"]) + len(v["stretch_prompts"]) if wk.AI else 0) + len(v["templates"]) for _k, v in wk.day_demos(d))
+        want = sum((len(v["prompts"]) + len(v["stretch_prompts"]) if wk.AI else 0) + len(v["templates"]) for _k, v in wk.day_demos(d) if v.get("hands_on") or not wk.opt("SHEET_TASKS_ONLY", False))
         got = len(re.findall(r'class="sh-copy"[^>]*data-copy=', h))
         if got != want: bad(f"day {d} {wk.SHEET['name'].lower()}: {got} COPY buttons, the kit has {want}")
     # noindex everywhere, staff private

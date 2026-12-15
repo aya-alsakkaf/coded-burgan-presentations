@@ -89,15 +89,114 @@ doc(FILE_REPORT, f"{D.BANK}: Branch Performance Report, Q3 2026 (July to Septemb
 ])
 
 # ------------------------------------------------------------------ 2 · the AI's 90-second first draft with 4 planted mistakes (Demo 1.2)
+# Aya, 2026-12-15: it must look like a real AI tool made it (Gamma style: dark gradient, glow shapes, cards, icons, big type).
+# The 4 planted mistakes stay: the invented 92%, "All six branches grew", topic titles, a pie chart with no point.
+from pptx.util import Emu
+from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
+from pptx.enum.chart import XL_LABEL_POSITION
+G_BG1, G_BG2 = RGBColor(0x1B, 0x10, 0x3F), RGBColor(0x0B, 0x2A, 0x5C)
+G_CARD, G_LINE = RGBColor(0x26, 0x22, 0x5A), RGBColor(0x4A, 0x43, 0x8F)
+G_PINK, G_VIO, G_CYAN, G_WHITE, G_MUTE = RGBColor(0xFF, 0x6F, 0xB5), RGBColor(0x9B, 0x7B, 0xFF), RGBColor(0x4F, 0xD8, 0xF0), RGBColor(0xFF, 0xFF, 0xFF), RGBColor(0xC9, 0xC3, 0xF0)
+G_FONT = "Segoe UI"
+def g_text(sl, x, y, w, h, text, size, color=G_WHITE, bold=False, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, font=G_FONT):
+    tb = sl.shapes.add_textbox(Inches(x), Inches(y), Inches(w), Inches(h)); tf = tb.text_frame; tf.word_wrap = True; tf.vertical_anchor = anchor
+    for side in ("margin_left", "margin_right", "margin_top", "margin_bottom"): setattr(tf, side, Inches(0.02))
+    lines = text if isinstance(text, list) else [text]
+    for i, ln in enumerate(lines):
+        para = tf.paragraphs[0] if i == 0 else tf.add_paragraph(); para.alignment = align
+        r = para.add_run(); r.text = ln; r.font.size = PPt(size); r.font.bold = bold; r.font.color.rgb = color; r.font.name = font
+    return tb
+def g_shape(sl, kind, x, y, w, h, fill=None, line=None, grad=None, angle=0, rot=0):
+    sh = sl.shapes.add_shape(kind, Inches(x), Inches(y), Inches(w), Inches(h))
+    if grad:
+        sh.fill.gradient(); sh.fill.gradient_angle = angle
+        st = sh.fill.gradient_stops; st[0].color.rgb = grad[0]; st[0].position = 0; st[1].color.rgb = grad[1]; st[1].position = 1.0
+    elif fill is not None: sh.fill.solid(); sh.fill.fore_color.rgb = fill
+    else: sh.fill.background()
+    if line is not None: sh.line.color.rgb = line; sh.line.width = PPt(1)
+    else: sh.line.fill.background()
+    sh.shadow.inherit = False; sh.rotation = rot
+    if kind == MSO_SHAPE.ROUNDED_RECTANGLE: sh.adjustments[0] = 0.12
+    return sh
+def g_icon(sl, x, y, glyph, grad=(G_PINK, G_VIO), d=0.62):
+    g_shape(sl, MSO_SHAPE.OVAL, x, y, d, d, grad=grad, angle=45)
+    g_text(sl, x, y, d, d, glyph, int(d * 30), bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+def g_slide(p, title, kicker, n):
+    sl = p.slides.add_slide(p.slide_layouts[6])
+    g_shape(sl, MSO_SHAPE.RECTANGLE, 0, 0, 13.333, 7.5, grad=(G_BG1, G_BG2), angle=35)
+    g_shape(sl, MSO_SHAPE.OVAL, 9.9, -1.6, 5.2, 5.2, grad=(RGBColor(0x5B, 0x2C, 0x9E), G_BG2), angle=60)
+    g_shape(sl, MSO_SHAPE.OVAL, -1.4, 5.6, 3.4, 3.4, grad=(RGBColor(0x1E, 0x5A, 0x9C), G_BG1), angle=0)
+    if title:
+        g_text(sl, 0.7, 0.45, 9, 0.35, kicker.upper(), 12, G_CYAN, bold=True)
+        g_text(sl, 0.7, 0.8, 11.5, 1.0, title, 40, bold=True)
+        g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, 0.72, 1.82, 1.1, 0.07, grad=(G_PINK, G_VIO))
+    g_text(sl, 0.7, 7.02, 10.5, 0.3, "AI first draft. Check it before you use it. " + D.FICTION, 9, G_MUTE)
+    g_text(sl, 12.1, 7.02, 0.6, 0.3, str(n), 9, G_MUTE, align=PP_ALIGN.RIGHT)
+    return sl
+def g_card(sl, x, y, w, h, glyph, big, small, grad=(G_PINK, G_VIO), big_size=34):
+    g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, x, y, w, h, fill=G_CARD, line=G_LINE)
+    g_icon(sl, x + 0.3, y + 0.3, glyph, grad)
+    g_text(sl, x + 0.3, y + 1.05, w - 0.6, 0.75, big, big_size, bold=True)
+    g_text(sl, x + 0.3, y + 1.05 + big_size / 50, w - 0.6, h - 1.3 - big_size / 50, small, 15, G_MUTE)
+
 p = deck()
-s = p.slides.add_slide(p.slide_layouts[0]); s.shapes.title.text = D.AI_DRAFT_TITLES[0]; s.placeholders[1].text = f"{D.BANK} · Retail Banking · AI first draft"; footer(s, "AI first draft. Check it before you use it. " + D.FICTION)
-footer(title_body(p, "Overview", ["All six branches grew in Q3", f"Total deposits reached {kw(D.TOTAL_Q3)} million", "Customer satisfaction rose to 92%", f"{sum(D.NEW_ACC_Q3.values()):,} new accounts opened in the quarter"]))
-footer(title_body(p, "Deposits", [f"{b}: {kw(D.DEP_Q3[b])} million" for b in D.BRANCHES]))
-s = p.slides.add_slide(p.slide_layouts[5]); s.shapes.title.text = "New Accounts"
+# 1 · cover
+sl = g_slide(p, None, None, 1)
+g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, 0.9, 1.55, 2.6, 0.45, grad=(G_PINK, G_VIO), angle=0)
+g_text(sl, 0.9, 1.55, 2.6, 0.45, "✦  Generated with AI", 14, bold=True, align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
+g_text(sl, 0.9, 2.35, 9.5, 2.4, D.AI_DRAFT_TITLES[0], 66, bold=True)
+g_text(sl, 0.9, 4.75, 9, 0.5, f"{D.BANK} · Retail Banking · AI first draft", 22, G_MUTE)
+for i, (c1, c2) in enumerate(((G_PINK, G_VIO), (G_VIO, G_CYAN), (G_CYAN, G_PINK))):
+    g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, 10.2 + i * 0.25, 2.3 + i * 0.9, 2.1, 1.3, grad=(c1, c2), angle=30 + i * 40, rot=-8 + i * 8)
+# 2 · Overview: four stat cards (two are planted mistakes)
+sl = g_slide(p, "Overview", "Q3 at a glance", 2)
+tot_acc = sum(D.NEW_ACC_Q3.values())
+cards = [("↗", "6 / 6", "All six branches grew in Q3", (G_PINK, G_VIO)),
+         ("◆", f"{kw(D.TOTAL_Q3)} m", f"Total deposits reached {kw(D.TOTAL_Q3)} million", (G_VIO, G_CYAN)),
+         ("★", "92%", "Customer satisfaction rose to 92%", (G_CYAN, G_VIO)),
+         ("+", f"{tot_acc:,}", f"{tot_acc:,} new accounts opened in the quarter", (G_PINK, G_CYAN))]
+for i, (gl, big, small, gr) in enumerate(cards):
+    g_card(sl, 0.7 + i * 3.05, 2.5, 2.85, 3.2, gl, big, small, gr, big_size=36 if len(big) < 8 else 22)
+# 3 · Deposits: six branch tiles
+sl = g_slide(p, "Deposits", "By branch", 3)
+for i, b in enumerate(D.BRANCHES):
+    x, y = 0.7 + (i % 3) * 4.05, 2.3 + (i // 3) * 2.2
+    g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, x, y, 3.85, 1.95, fill=G_CARD, line=G_LINE)
+    g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, x, y, 0.12, 1.95, grad=((G_PINK, G_VIO, G_CYAN)[i % 3], G_VIO), angle=90)
+    g_text(sl, x + 0.4, y + 0.25, 3.3, 0.4, "🏦  " + b.upper(), 13, G_CYAN, bold=True)
+    g_text(sl, x + 0.4, y + 0.7, 3.3, 0.7, f"{kw(D.DEP_Q3[b])} m", 30, bold=True)
+    g_text(sl, x + 0.4, y + 1.4, 3.3, 0.4, f"{b}: {kw(D.DEP_Q3[b])} million", 12, G_MUTE)
+# 4 · New Accounts: a styled pie with no point
+sl = g_slide(p, "New Accounts", "Mix by branch", 4)
+g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, 0.7, 2.2, 11.9, 4.6, fill=G_CARD, line=G_LINE)
 cd = CategoryChartData(); cd.categories = D.BRANCHES; cd.add_series("New accounts Q3", [D.NEW_ACC_Q3[b] for b in D.BRANCHES])
-ch = s.shapes.add_chart(XL_CHART_TYPE.PIE, Inches(3), Inches(1.6), Inches(7), Inches(5), cd).chart; ch.has_legend = True; ch.legend.position = XL_LEGEND_POSITION.RIGHT; footer(s)
-footer(title_body(p, "Customer Experience", [f"Average wait time was {sum(D.WAIT_Q3.values()) / 6:.1f} minutes", "Customer satisfaction rose to 92%", "Jahra still has one teller post open"]))
-footer(title_body(p, "Next Steps", ["Continue the current strategy", "Monitor performance", "Update the KPI file"]))
+ch = sl.shapes.add_chart(XL_CHART_TYPE.PIE, Inches(1.2), Inches(2.4), Inches(6.2), Inches(4.2), cd).chart
+ch.has_title = False; ch.has_legend = True; ch.legend.position = XL_LEGEND_POSITION.RIGHT; ch.legend.include_in_layout = False
+ch.legend.font.size = PPt(14); ch.legend.font.color.rgb = G_WHITE; ch.legend.font.name = G_FONT
+pal = [G_PINK, G_VIO, G_CYAN, RGBColor(0x7A, 0x9C, 0xFF), RGBColor(0xC5, 0x8B, 0xFF), RGBColor(0x5E, 0xE0, 0xC0)]
+plot = ch.plots[0]; plot.has_data_labels = True
+dl = plot.data_labels; dl.show_percentage = True; dl.show_value = False; dl.number_format = "0%"; dl.number_format_is_linked = False
+dl.font.size = PPt(13); dl.font.bold = True; dl.font.color.rgb = G_WHITE; dl.position = XL_LABEL_POSITION.INSIDE_END
+for i, pt in enumerate(plot.series[0].points):
+    pt.format.fill.solid(); pt.format.fill.fore_color.rgb = pal[i]; pt.format.line.color.rgb = G_CARD; pt.format.line.width = PPt(2)
+g_icon(sl, 8.4, 2.75, "◔", (G_VIO, G_CYAN))
+g_text(sl, 8.4, 3.55, 3.9, 0.8, f"{tot_acc:,}", 44, bold=True)
+g_text(sl, 8.4, 4.4, 3.9, 1.2, "New accounts in Q3, shared across six branches.", 16, G_MUTE)
+# 5 · Customer Experience: two stats and a note
+sl = g_slide(p, "Customer Experience", "Service", 5)
+avg = f"{sum(D.WAIT_Q3.values()) / 6:.1f}"
+g_card(sl, 0.7, 2.35, 3.9, 3.3, "⏱", f"{avg} min", f"Average wait time was {avg} minutes", (G_CYAN, G_VIO), 40)
+g_card(sl, 4.8, 2.35, 3.9, 3.3, "♥", "92%", "Customer satisfaction rose to 92%", (G_PINK, G_VIO), 40)
+g_card(sl, 8.9, 2.35, 3.7, 3.3, "i", "Staffing", "Jahra still has one teller post open", (G_VIO, G_CYAN), 30)
+# 6 · Next Steps: three numbered cards
+sl = g_slide(p, "Next Steps", "Looking ahead", 6)
+for i, t in enumerate(["Continue the current strategy", "Monitor performance", "Update the KPI file"]):
+    x = 0.7 + i * 4.05
+    g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, x, 2.35, 3.85, 3.6, fill=G_CARD, line=G_LINE)
+    g_text(sl, x + 0.35, 2.55, 2, 1.2, f"0{i + 1}", 54, (G_PINK, G_VIO, G_CYAN)[i], bold=True)
+    g_shape(sl, MSO_SHAPE.ROUNDED_RECTANGLE, x + 0.38, 3.85, 0.8, 0.06, grad=((G_PINK, G_VIO, G_CYAN)[i], G_VIO))
+    g_text(sl, x + 0.35, 4.1, 3.2, 1.5, t, 24, bold=True)
 save(p, FILE_DRAFT)
 
 # ------------------------------------------------------------------ 3 · the memo to anonymize (Task 1.7)
