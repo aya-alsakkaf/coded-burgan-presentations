@@ -119,9 +119,9 @@ demo("d14", day=1, skill="1.3", sec=3, title="Slide autopsy: the Columbia slide"
  fallback="Read the slide aloud and ask the room to vote on the most important line.",
  hint="Look at the size of the text, not only the words.")
 
-demo("t14", day=1, skill="1.3", sec=3, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, with Copilot if you like", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="teams of 4",
+demo("t14", day=1, skill="1.3", sec=3, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, with Copilot if you like", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="on your own",
  setup=[f"Download {FILE_BAD}: a wall of bullets, a cluttered chart and a topic title.", "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
-        "Rebuild the slides in PowerPoint.", "Leave your best slide full screen on one laptop for the gallery vote."],
+        "Rebuild the slides in PowerPoint.", "Leave your best slide full screen on your laptop for the gallery vote."],
  prompts=[("Optional: ask Copilot for headline ideas", "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]")],
  expected="Three rebuilt slides with headlines like: " + "; ".join(f"“{h}”" for _a, _b, _c, h in D.BAD_SLIDES) + ".",
  say="Use the evidence, not taste: one message, a headline that says it, less text.",
@@ -130,8 +130,8 @@ demo("t14", day=1, skill="1.3", sec=3, title="Makeover battle: rebuild 3 bad sli
  answer=[("h", "Model headlines"), tbl(["Bad slide", "Problem", "A strong headline"], [(b, a, h) for a, b, _c, h in D.BAD_SLIDES]),
          ("ul", ["Slide 1: keep 2 of the 7 bullets, with the headline as the title.", "Slide 2: one bar per branch, Salmiya in a strong color, the rest gray, no legend.", "Slide 3: the headline states the finding, the 3 numbers become one small chart or 3 big numbers."]),
          ("note", "Accept any headline that is a full sentence and states one finding from the slide's own data.")],
- deliverable="3 rebuilt slides per team, and the best one full screen for the gallery vote.",
- fallback="A team with a laptop problem works on one shared laptop.",
+ deliverable="3 rebuilt slides, and your best one full screen for the gallery vote.",
+ fallback="Anyone with a laptop problem works next to a neighbor.",
  hint="Ask of every line: does it support the headline? If not, cut it.")
 
 demo("d15", day=1, skill="1.4", sec=4, title="Claude finds the storyline in a report", tool="Claude", files=[FILE_REPORT], kind="player",
@@ -175,18 +175,18 @@ demo("d16", day=1, skill="1.5", sec=5, title="The same brief in three tools", to
          "reco": ["<b>PowerPoint with Copilot:</b> template and data stay in the bank.", "<b>Gamma:</b> visual speed, then check the export.", "<b>Claude:</b> the thinking, the titles, the hard questions."],
          "control": "Choose the tool for the job. Check every fact against the brief."})
 
-demo("t16", day=1, skill="1.5", sec=5, title="Tool face-off: three teams, one brief", tool="Your team's tool", files=[FILE_BRIEF], kind="task", hands_on=True, minutes=20, solo="three teams of about 7",
- setup=[f"Download {FILE_BRIEF}. Your team gets one tool: PowerPoint with Copilot, Gamma or Claude.", "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
-        "Prepare a 3-minute demo: show the deck, then say honestly what the tool did well and badly.", "After the demos, score every tool on the scorecard."],
+demo("t16", day=1, skill="1.5", sec=5, title="Tool face-off: one brief, all three tools", tool="PowerPoint with Copilot, then Gamma, then Claude", files=[FILE_BRIEF], kind="task", hands_on=True, minutes=20, solo="on your own",
+ setup=[f"Download {FILE_BRIEF}. Everyone uses all three tools, in this order: PowerPoint with Copilot, then Gamma, then Claude.", "Paste the same brief prompt in each tool. About 6 minutes per tool: build the 5-slide draft, then stop.",
+        "For each tool, write one thing it did well and one thing you had to fix.", "Score every tool on the scorecard. Three volunteers show one draft each to the room."],
  prompts=[("Brief prompt", joined(BRIEF_P))],
- expected="Three 5-slide drafts and a room scorecard. Typical result: PowerPoint with Copilot wins template and data safety, Gamma wins speed and look, Claude wins storyline and titles.",
+ expected="Three 5-slide drafts per person, one from each tool, and a scorecard. Typical result: PowerPoint with Copilot wins template and data safety, Gamma wins speed and look, Claude wins storyline and titles.",
  say="Be honest in your demo. The weaknesses are the useful part.",
  point="No tool wins everything. You choose by the job and the data.",
  backup=[tbl(TOOL_TABLE[0], TOOL_TABLE[1:])],
  answer=[("h", "Scorecard: what a fair result looks like"), tbl(TOOL_TABLE[0], TOOL_TABLE[1:]),
-         ("note", "Any ranking is fine if the team can point to evidence in its own draft. Check that every number on the slides is in the brief: KWD 180,000, 1,200 accounts, under 4 minutes, 3 staff, about 30 months.")],
- deliverable="A 5-slide draft per team and the filled scorecard.",
- fallback="If a tool is blocked, that team works from the trainer's saved result and critiques it.",
+         ("note", "Any ranking is fine if the person can point to evidence in their own drafts. Check that every number on the slides is in the brief: KWD 180,000, 1,200 accounts, under 4 minutes, 3 staff, about 30 months.")],
+ deliverable="Three 5-slide drafts (one per tool) and your filled scorecard.",
+ fallback="If a tool is blocked on a laptop, that person works from the trainer's saved result for that tool and critiques it.",
  hint="Check every number against the brief. Tools invent numbers and images.")
 
 demo("d17", day=1, skill="1.6", sec=6, title="One chart, one message", tool="Claude", files=[FILE_KPI], kind="player",
@@ -323,8 +323,8 @@ demo("t23", day=2, skill="2.3", sec=10, title="Practice trios with feedback card
  fallback="If a trio runs late, cut the feedback to 2 minutes each.",
  hint="Ask: what one message do you remember, and where did you get lost?")
 
-demo("t24", day=2, skill="2.4", sec=11, title="Cold brief: a new memo, 20 minutes", tool="A tool you did not use for your deck", files=[FILE_WALLET], kind="task", hands_on=True, minutes=20, solo="teams of 4",
- setup=[f"Download {FILE_WALLET}. Read it fresh, as if it arrived on your desk today.", "Find the decision first: what does the memo ask for, how much, and by when?", "Build a 5-slide deck in a tool you did not use for your own deck: storyline first, then slides.", "Two teams pitch in 2 minutes."],
+demo("t24", day=2, skill="2.4", sec=11, title="Cold brief: a new memo, 20 minutes", tool="A tool you did not use for your deck", files=[FILE_WALLET], kind="task", hands_on=True, minutes=20, solo="on your own",
+ setup=[f"Download {FILE_WALLET}. Read it fresh, as if it arrived on your desk today.", "Find the decision first: what does the memo ask for, how much, and by when?", "Build a 5-slide deck in a tool you did not use for your own deck: storyline first, then slides.", "Two volunteers pitch in 2 minutes."],
  prompts=[("Storyline first", f"Read the attached memo about {D.WALLET['name']}. Write a 5-slide storyline for the Executive Committee: each title a full sentence with one finding, answer first, last slide the decision. Use only facts from the memo.")],
  expected=f"5 slides that open with the ask or the main finding ({D.WALLET['survey'].split(', ')[1]}) and end with the decision: approve the pilot and {kwd(D.WALLET['budget'], 0)}.",
  say="New material, same method. This is how you know you can do it alone.",
@@ -335,9 +335,9 @@ demo("t24", day=2, skill="2.4", sec=11, title="Cold brief: a new memo, 20 minute
  answer=[("h", "Model storyline"), ("ol", [f"Approve the {D.WALLET['name']} pilot and the {kwd(D.WALLET['budget'], 0)} budget today",
           "64% of customers under 35 would use a wallet each week", "Two competitors launched wallets in 2026", f"{D.WALLET['users_y1']:,} users in year 1, break-even in {D.WALLET['break_even']}",
           "Fraud controls and approval come first, then the launch on 1 March 2027"]),
-         ("note", "Check that no team invents a market size, a fee or a launch city: none is in the memo.")],
- deliverable="A 5-slide deck per team.",
- fallback="If time is short, teams pitch the storyline only.",
+         ("note", "Check that nobody invents a market size, a fee or a launch city: none is in the memo.")],
+ deliverable="A 5-slide deck.",
+ fallback="If time is short, volunteers pitch the storyline only.",
  hint="Find the decision in the memo first. Build backwards from it.")
 
 SHOWCASE = {

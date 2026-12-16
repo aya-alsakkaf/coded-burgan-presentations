@@ -144,13 +144,13 @@
 "fallback": "Anyone without deck v1 uses liwan-deck-v1-sample.pptx.",
 "more": [
 "Give the hint at about 6 min.",
-"Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Round 2: A new goal on the same skill: Exercise 2.1 · Round 2 at the end of this page."
+"Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Round 2: Hot seat: the branch team asks: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
 "time": "20 min work, then share",
 "t": "c1",
 "k": "task",
 "h": "Your turn 2.1: Hot seat: answer the CFO (20 min, in pairs)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person fixes 3 slides and has 5 short answers ready. · Give the hint at about 6 min. · Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Round 2: A new goal on the same skill: Exercise 2.1 · Round 2 at the end of this page. · Fallback: Anyone without deck v1 uses liwan-deck-v1-sample.pptx. · Say: “Short answers win. If you need a long answer, the slide is missing something.”"
+"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person fixes 3 slides and has 5 short answers ready. · Give the hint at about 6 min. · Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Round 2: Hot seat: the branch team asks: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone without deck v1 uses liwan-deck-v1-sample.pptx. · Say: “Short answers win. If you need a long answer, the slide is missing something.”"
 },
 {
 "say": null,
@@ -269,13 +269,13 @@
 "fallback": "Anyone without their own deck uses the Liwan storyline.",
 "more": [
 "Give the hint at about 5 min.",
-"Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Round 2: A new goal on the same skill: Exercise 2.2 · Round 2 at the end of this page."
+"Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Round 2: A hook and a close for the wallet: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
 "time": "15 min work, then share",
 "t": "c2",
 "k": "task",
 "h": "Your turn 2.2: Rewrite your opening and your close (15 min, on your own)",
-"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 5 min. · Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Round 2: A new goal on the same skill: Exercise 2.2 · Round 2 at the end of this page. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”"
+"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 5 min. · Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Round 2: A hook and a close for the wallet: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”"
 },
 {
 "say": null,
@@ -363,13 +363,13 @@
 "fallback": "If a trio runs late, cut the feedback to 2 minutes each.",
 "more": [
 "Give the hint at about 8 min.",
-"Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Round 2: A new goal on the same skill: Exercise 2.3 · Round 2 at the end of this page."
+"Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Round 2: Trio round with an interruption: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
 "time": "25 min work, then share",
 "t": "c3",
 "k": "task",
 "h": "Your turn 2.3: Practice trios with feedback cards (25 min, trios)",
-"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask. · Give the hint at about 8 min. · Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Round 2: A new goal on the same skill: Exercise 2.3 · Round 2 at the end of this page. · Fallback: If a trio runs late, cut the feedback to 2 minutes each. · Say: “Feedback is a gift with a structure: what worked, what to change, where I got lost.”"
+"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person presents once and receives two filled cards. Most common fixes: a clearer opening, fewer words per slide, a sharper ask. · Give the hint at about 8 min. · Fast finishers: Spicy: Present again in 2 minutes, not 4. Keep the hook and the ask. · Boss: Present again with no slides for the first minute. · Round 2: Trio round with an interruption: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: If a trio runs late, cut the feedback to 2 minutes each. · Say: “Feedback is a gift with a structure: what worked, what to change, where I got lost.”"
 },
 {
 "say": null,
@@ -412,7 +412,7 @@
 },
 {
 "say": null,
-"do": "Form teams of 4. Each team uses a tool they did not use for their own deck.",
+"do": "Everyone works alone, in a tool they did not use for their own deck.",
 "expect": "Some groan. Good.",
 "silent": "Assign the tools.",
 "fallback": null,
@@ -421,27 +421,27 @@
 "t": "c4",
 "k": "story",
 "h": "Block 4 · Cold brief",
-"flat": "11:15-11:45. · Do: Form teams of 4. Each team uses a tool they did not use for their own deck. · Expect: Some groan. Good. · If the room is silent: Assign the tools."
+"flat": "11:15-11:45. · Do: Everyone works alone, in a tool they did not use for their own deck. · Expect: Some groan. Good. · If the room is silent: Assign the tools."
 },
 {
 "say": "New material, same method. This is how you know you can do it alone.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
 "expect": "5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000.",
 "silent": null,
-"fallback": "If time is short, teams pitch the storyline only.",
+"fallback": "If time is short, volunteers pitch the storyline only.",
 "more": [
 "Give the hint at about 6 min.",
-"Fast finishers: Spicy: Add one native chart built from the memo's numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Round 2: A new goal on the same skill: Exercise 2.4 · Round 2 at the end of this page."
+"Fast finishers: Spicy: Add one native chart built from the memo's numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Round 2: Cold brief 2: the board version: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
 "time": "20 min work, then share",
 "t": "c4",
 "k": "task",
-"h": "Your turn 2.4: Cold brief: a new memo, 20 minutes (20 min, teams of 4)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000. · Give the hint at about 6 min. · Fast finishers: Spicy: Add one native chart built from the memo's numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Round 2: A new goal on the same skill: Exercise 2.4 · Round 2 at the end of this page. · Fallback: If time is short, teams pitch the storyline only. · Say: “New material, same method. This is how you know you can do it alone.”"
+"h": "Your turn 2.4: Cold brief: a new memo, 20 minutes (20 min, on your own)",
+"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 5 slides that open with the ask or the main finding (64% under 35 said they would use a wallet each week) and end with the decision: approve the pilot and KWD 350,000. · Give the hint at about 6 min. · Fast finishers: Spicy: Add one native chart built from the memo's numbers. · Boss: Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. · Round 2: Cold brief 2: the board version: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: If time is short, volunteers pitch the storyline only. · Say: “New material, same method. This is how you know you can do it alone.”"
 },
 {
 "say": null,
-"do": "Pick the two teams that finished first.",
+"do": "Pick the two people who finished first.",
 "expect": "Answer-first decks win the room.",
 "silent": null,
 "fallback": "If time is short, skip the pitches and read one storyline.",
@@ -449,21 +449,21 @@
 "time": "5 min",
 "t": "c4",
 "k": "timer",
-"h": "Two teams. Two minutes each.",
-"flat": "5 min. · Do: Pick the two teams that finished first. · Expect: Answer-first decks win the room. · Fallback: If time is short, skip the pitches and read one storyline."
+"h": "Two volunteers. Two minutes each.",
+"flat": "5 min. · Do: Pick the two people who finished first. · Expect: Answer-first decks win the room. · Fallback: If time is short, skip the pitches and read one storyline."
 },
 {
 "say": null,
 "do": "Ask which tool surprised them.",
 "expect": "Mixed answers.",
-"silent": "Point out an invented number if a team had one.",
+"silent": "Point out an invented number if anyone had one.",
 "fallback": null,
 "more": [],
 "time": "5 min",
 "t": "c4",
 "k": "list",
 "h": "The method travels.",
-"flat": "5 min. · Do: Ask which tool surprised them. · Expect: Mixed answers. · If the room is silent: Point out an invented number if a team had one."
+"flat": "5 min. · Do: Ask which tool surprised them. · Expect: Mixed answers. · If the room is silent: Point out an invented number if anyone had one."
 },
 {
 "say": "This is what the two days were for.",

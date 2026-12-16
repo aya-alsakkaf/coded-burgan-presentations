@@ -208,8 +208,8 @@ def day1():
         n=N(do="Ask: which slide from yesterday's meetings do you still see in your head?", expect="One with a picture or a big number.", silent="Show a slide with one big number.")))
     s.append(task("b3task", "b3", "t14"))
     s.append(timer_slide("b3vote", "b3", "Block 2 · gallery vote", f"Walk the room. {HL('Vote with your hands.')}",
-        "Every team's best slide is full screen on a laptop. Walk past each one. Then vote for the slide you understood fastest.", 5,
-        n=N(do="After the walk, name each team. People raise a hand for the two slides they understood fastest. Read the winning headline aloud.", expect="The winner has the shortest headline and one picture.", say="The winner is the slide you understood fastest.")))
+        "Everyone's best slide is full screen on their laptop. Walk past each one. Then vote for the slide you understood fastest.", 5,
+        n=N(do="After the walk, people raise a hand for the two slides they understood fastest. Read the winning headline aloud.", expect="The winner has the shortest headline and one picture.", say="The winner is the slide you understood fastest.")))
     # Block 3 · Story before slides
     s.append(story("b4story", "b4", "Block 3 · Story before slides", "Monday, 09:40",
         f"{D.ANALYST} has 30 findings and 10 minutes with {D.AREA_MGR_SHORT}. Last quarter he started with the method. <b>She stopped him on slide 4</b> and asked: “So what do you want from me?”",
@@ -245,15 +245,15 @@ def day1():
     s.append(story("b5story", "b5", "Block 4 · Tool face-off", "Monday, 11:40",
         f"The Retail committee wants a 5-slide deck on <b>{D.DIGI['name']}</b>, a small digital branch. Three colleagues build it in three tools. <b>Who wins?</b>",
         f"No tool wins everything. {HL('Choose by the job.')}", "Choose between PowerPoint with Copilot, Gamma and Claude, and explain why.",
-        n=N(do="Form three teams of about 7. Name a driver in each.", expect="People ask which tool is best.", silent="Assign the teams by table.", time="11:40-12:50")))
+        n=N(do="Everyone uses all three tools on their own laptop: about 6 minutes each, PowerPoint first, then Gamma, then Claude.", expect="People ask which tool is best.", silent="Start the timer and say: PowerPoint first.", time="11:40-12:50")))
     s.append(tslide("b5three", "b5", "Block 4 · three tools", f"Three tools, {HL('three strengths.')}", CD.TOOL_TABLE[0], [[f"<b>{r[0]}</b>"] + r[1:] for r in CD.TOOL_TABLE[1:]],
         "Check every fact in every tool.", cls="tight",
-        n=N(do="Read the Best at row only. Teams discover the weaknesses themselves.", more=["Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan.", "Claude team: sign in to claude.ai now with the accounts you were given."], silent="Ask who has used each tool.")))
+        n=N(do="Read the Best at row only. Teams discover the weaknesses themselves.", more=["Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan.", "Everyone signs in to claude.ai now with the accounts they were given, ready for the third round."], silent="Ask who has used each tool.")))
     s.append(player("b5pp", "b5", "d16"))
     s.append(task("b5task", "b5", "t16"))
-    s.append(timer_slide("b5demos", "b5", "Block 4 · team demos", f"Three minutes each. {HL('Be honest.')}",
+    s.append(timer_slide("b5demos", "b5", "Block 4 · show and tell", f"Three minutes each. {HL('Be honest.')}",
         "Show your deck. Then say one thing the tool did well and one thing you had to fix.", 10,
-        n=N(do="Run the timer per team. Stop at 3 minutes.", expect="Copilot fits the template, Gamma looks best, Claude reads best.", say="The weaknesses are the useful part.")))
+        n=N(do="Three volunteers, one per tool. Run the timer for each. Stop at 3 minutes.", expect="Copilot fits the template, Gamma looks best, Claude reads best.", say="The weaknesses are the useful part.")))
     s.append(tslide("b5score", "b5", "Block 4 · the scorecard", f"Score every tool {HL('on five things.')}", ["Criterion", "The question"],
         [["<b>Speed</b>", "How fast to a usable draft?"], ["<b>Quality</b>", "Are the titles findings, and are the facts right?"], ["<b>Brand control</b>", "Can it use the bank's template?"],
          ["<b>Editing</b>", "How easy to change one slide?"], ["<b>Data safety</b>", "Where does the material go?"]],
@@ -397,14 +397,14 @@ def day2():
     s.append(story("c4story", "c4", "Block 4 · Cold brief", "Tuesday, 11:15",
         f"A memo lands on your desk: <b>{D.WALLET['name']}</b>, a digital wallet. The Executive Committee meets in 20 minutes. <b>Nobody has seen the memo.</b>",
         f"New material. {HL('Same method.')}", "Use the workflow on material you have never seen.",
-        n=N(do="Form teams of 4. Each team uses a tool they did not use for their own deck.", expect="Some groan. Good.", silent="Assign the tools.", time="11:15-11:45")))
+        n=N(do="Everyone works alone, in a tool they did not use for their own deck.", expect="Some groan. Good.", silent="Assign the tools.", time="11:15-11:45")))
     s.append(task("c4task", "c4", "t24"))
-    s.append(timer_slide("c4pitch", "c4", "Block 4 · pitches", f"Two teams. {HL('Two minutes each.')}",
+    s.append(timer_slide("c4pitch", "c4", "Block 4 · pitches", f"Two volunteers. {HL('Two minutes each.')}",
         "Pitch your five slides. The room asks one hard question.", 5,
-        n=N(do="Pick the two teams that finished first.", expect="Answer-first decks win the room.", fallback="If time is short, skip the pitches and read one storyline.")))
+        n=N(do="Pick the two people who finished first.", expect="Answer-first decks win the room.", fallback="If time is short, skip the pitches and read one storyline.")))
     s.append(listslide("c4deb", "c4", "Block 4 · debrief", f"The method {HL('travels.')}",
         ["<b>Find the decision</b> in the memo first.", "<b>Storyline</b> before slides, even in 20 minutes.", "<b>Check</b> that no number is invented.", "<b>A new tool</b> is fine when the method is yours."],
-        "Storyline, then slides, then check.", n=N(do="Ask which tool surprised them.", expect="Mixed answers.", silent="Point out an invented number if a team had one.", time="5 min")))
+        "Storyline, then slides, then check.", n=N(do="Ask which tool surprised them.", expect="Mixed answers.", silent="Point out an invented number if anyone had one.", time="5 min")))
     # Final showcase
     s.append(rule("c5rule", "c5", "Final showcase · 12:05", f"Your deck. {HL('Your room.')}",
         "Three minutes each. Open with your hook. Close with your ask and a date.",

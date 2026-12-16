@@ -245,8 +245,8 @@ FACILITATOR = [
     "Gamma: participants create a free account in the first 10 minutes. Free exports carry a Made by Gamma badge.",
     "Ask participants to bring one deck they present often, with all sensitive data removed. Anyone without one uses Liwan Bank."])]),
  ("room", "Room and teams", "pre-flight", [("ol", [
-    "Five tables of four, facing the screen. Teams of 4 for Tasks 1.3 and 2.4.",
-    "Task 1.5: three tool teams of about 7 (PowerPoint with Copilot, Gamma, Claude). Write the teams on the board.",
+    "Five tables of four, facing the screen. No teams: everyone works on their own laptop and uses every tool (Aya, 16 Dec).",
+    "Task 1.5: everyone runs the same brief in all three tools, about 6 minutes each: PowerPoint with Copilot, then Gamma, then Claude.",
     "Day 2 trios for Task 2.3: mix tables so people hear new colleagues.",
     "Nothing to print. Every file, card and vote is on the laptops and the site. Votes are by raised hands."])]),
  ("showcase", "Final showcase plan", "Day 2 · 12:05 to 13:35", [("ul", [
@@ -263,7 +263,7 @@ FACILITATOR = [
     ("p", "Check the start times on ted.com during the pre-flight. If a clip does not play, tell the idea in your own words and move on.")]),
  ("failplan", "If something fails", "Plan A, B, C", [("table", [["What fails", "Plan B", "Plan C"],
     ["Gamma or claude.ai is blocked on bank laptops", "Use the trainer laptop and pairs.", "Work from the backup results and critique them."],
-    ["No Copilot license", "Aya demos Copilot; the PowerPoint team uses Designer, and Gamma or Claude for text.", "Show the saved Copilot result."],
+    ["No Copilot license", "Aya demos Copilot; people use Designer in PowerPoint, and Gamma or Claude for text.", "Show the saved Copilot result."],
     ["A free account hits its limit", "Pair with a neighbor.", "Continue from the backup result."],
     ["No internet", "Phone hotspot.", "Download every sample file and backup to the trainer laptop the day before. The decks work offline."]])]),
 ]
@@ -317,20 +317,26 @@ EXTRAS = {
       "hint": "If it does not fit in 60 seconds, your main message is not clear yet.", "after": "Say it to a neighbor without notes.",
       "answer": [("ul", ["A good 60-second version has one hook, one number and one ask with a date.", "No agenda and no thank-you slide."])]},
      {"n": 8, "title": "Wallet memo, round 2: pitch it to the CFO", "tool": "Any tool", "minutes": 15, "files": [FILE_WALLET],
-      "steps": [f"Open {FILE_WALLET} again.", f"Rebuild slide 1 of your team's deck for {D.CFO.split()[0]}, the CFO: what does he need first?",
+      "steps": [f"Open {FILE_WALLET} again.", f"Rebuild slide 1 of your deck for {D.CFO.split()[0]}, the CFO: what does he need first?",
                 "Write the 3 questions he will ask, and answer each from the memo. Write NOT IN MEMO where the memo has no answer."],
-      "hint": "A CFO looks for the money first: the cost, the return and when it pays back.", "after": "Compare your 3 questions with another team.",
+      "hint": "A CFO looks for the money first: the cost, the return and when it pays back.", "after": "Compare your 3 questions with a neighbor.",
       "answer": [("ul", [f"Slide 1: approve the pilot and {D.kwd(D.WALLET['budget'], 0)} for year 1, with break-even in {D.WALLET['break_even']}.",
                          "Likely questions: how the break-even was worked out (NOT IN MEMO), what the cashback costs (NOT IN MEMO), and what happens if the regulator says no.",
                          f"Good answers quote the memo: {D.WALLET['users_y1']:,} users in year 1, the pilot with {D.WALLET['pilot']}."])]}],
 }
-# Round 2 for every lab task (Aya, 2026-12-16): same skill, new goal and audience. Listed first in each day's extras.
+# Round 2 for every lab task (Aya, 2026-12-16): same skill, new goal and audience. Aya: show each Round 2 right after its own task,
+# so it rides on the task card as a "Round 2" box under the levels (stretch_prompts, kit-only). Its answer goes on the task's answer key.
+# The PowerPoint set (P1 to P5, no "task") stays in the Day 1 extras.
 import rounds as _R
 from content_demos import DEMOS as _DM
 for _d, _rs in _R.ROUNDS.items():
-    EXTRAS[_d] = [dict((k, v) for k, v in r.items() if k != "task") for r in _rs] + EXTRAS[_d]
-    for r in _rs:
-        _DM[r["task"]]["levels"] = list(_DM[r["task"]]["levels"]) + [("Round 2", f"A new goal on the same skill: Exercise {r['n']} at the end of this page.")]
+    EXTRAS[_d] = [dict((k, v) for k, v in r.items() if k != "task") for r in _rs if "task" not in r] + EXTRAS[_d]
+    for r in [r for r in _rs if "task" in r]:
+        _v = _DM[r["task"]]
+        _v["levels"] = list(_v["levels"]) + [("Round 2", f"{r['title']}: a new goal on the same skill. The steps are in the Round 2 box below.")]
+        _body = "\n".join(f"{i}. {x}" for i, x in enumerate(r["steps"], 1)) + f"\nWhat to look for: {r['hint']}\nAfter: {r['after']}" + (f"\nFiles: {', '.join(r['files'])}" if r["files"] else "")
+        _v["stretch_prompts"] = list(_v.get("stretch_prompts") or []) + [(f"Round 2 · {r['title']} · {r['minutes']} min", _body)]
+        _v["answer"] = _v["answer"] + [("h", f"Round 2 · {r['title']}")] + r["answer"]
 assert all(len(v["levels"]) == 3 for v in _DM.values() if v.get("hands_on")), "every task has Spicy, Boss and Round 2"
 
 # ------------------------------------------------------------------ portal surveys (bilingual; the only Arabic in the workshop)

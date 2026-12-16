@@ -810,7 +810,7 @@
 "topic": "c4",
 "kit": [
 "Task 2.4",
-"teams of 4",
+"on your own",
 "A tool you did not use for your deck",
 "Find the decision in the memo first. Build backwards from it.",
 "Spicy and Boss and Round 2 levels are on your lab page.",
@@ -818,7 +818,7 @@
 "Download liwan-wallet-launch-memo.docx. Read it fresh, as if it arrived on your desk today.",
 "Find the decision first: what does the memo ask for, how much, and by when?",
 "Build a 5-slide deck in a tool you did not use for your own deck: storyline first, then slides.",
-"Two teams pitch in 2 minutes.",
+"Two volunteers pitch in 2 minutes.",
 "Storyline first",
 "Read the attached memo about Liwan Pay. Write a 5-slide storyline for the Executive Committee: each title a full sentence with one finding, answer first, last slide the decision. Use only facts from the memo.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
@@ -854,11 +854,11 @@
 "n": 33,
 "id": "c4pitch",
 "kind": "timer",
-"title": "Two teams. Two minutes each.",
+"title": "Two volunteers. Two minutes each.",
 "topic": "c4",
 "kit": [
 "Block 4 · pitches",
-"Two teams. Two minutes each.",
+"Two volunteers. Two minutes each.",
 "Pitch your five slides. The room asks one hard question."
 ],
 "chrome": [

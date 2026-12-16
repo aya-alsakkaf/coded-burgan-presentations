@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2026-12-16
+- Each Round 2 now sits right after its own task on the lab page. Five new PowerPoint with Copilot exercises (P1 to P5): from a document, from a prompt, fixing a deck, Designer, and Copilot slide tools.
+- No teams: everyone works alone and uses all three tools. Task 1.5 is now one brief in all three tools, about 6 minutes each.
 - Round 2 for every lab task (10 in all): the same skill with a new goal, audience and scenario, for example the branch staff instead of the area manager, a customer screen instead of a staff slide, the board instead of the committee. They sit at the top of each lab page's extra exercises, each task card points to its Round 2, and the answers are on the staff answer keys.
 - Tool order is now PowerPoint with Copilot, then Gamma, then Claude, on every page, deck, table and lab card. Participants open only PowerPoint and Gamma at 08:00. Task 1.3 and Task 1.4 use Copilot (Claude if the account is ready). The Claude team signs in at Block 4.
 - AI circles slide: new speaker note. Everything inside the big circle is AI; LLMs like ChatGPT and Claude are the most specific kind, in the middle.

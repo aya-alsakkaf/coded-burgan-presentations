@@ -864,7 +864,7 @@
 "topic": "b3",
 "kit": [
 "Task 1.3",
-"teams of 4",
+"on your own",
 "PowerPoint, with Copilot if you like",
 "Ask of every line: does it support the headline? If not, cut it.",
 "Spicy and Boss and Round 2 levels are on your lab page.",
@@ -872,7 +872,7 @@
 "Download liwan-bad-slides.pptx: a wall of bullets, a cluttered chart and a topic title.",
 "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
 "Rebuild the slides in PowerPoint.",
-"Leave your best slide full screen on one laptop for the gallery vote.",
+"Leave your best slide full screen on your laptop for the gallery vote.",
 "Optional: ask Copilot for headline ideas",
 "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]",
 "Tool slow, or a free account at its limit? Continue from the backup.",
@@ -914,7 +914,7 @@
 "kit": [
 "Block 2 · gallery vote",
 "Walk the room. Vote with your hands.",
-"Every team's best slide is full screen on a laptop. Walk past each one. Then vote for the slide you understood fastest."
+"Everyone's best slide is full screen on their laptop. Walk past each one. Then vote for the slide you understood fastest."
 ],
 "chrome": [
 "+1 min",
@@ -1343,19 +1343,19 @@
 "topic": "b5",
 "kit": [
 "Task 1.5",
-"three teams of about 7",
-"Your team's tool",
+"on your own",
+"PowerPoint with Copilot, then Gamma, then Claude",
 "Check every number against the brief. Tools invent numbers and images.",
 "Spicy and Boss and Round 2 levels are on your lab page.",
 "liwan-digital-branch-brief.docx",
-"Download liwan-digital-branch-brief.docx. Your team gets one tool: PowerPoint with Copilot, Gamma or Claude.",
-"Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
-"Prepare a 3-minute demo: show the deck, then say honestly what the tool did well and badly.",
-"After the demos, score every tool on the scorecard.",
+"Download liwan-digital-branch-brief.docx. Everyone uses all three tools, in this order: PowerPoint with Copilot, then Gamma, then Claude.",
+"Paste the same brief prompt in each tool. About 6 minutes per tool: build the 5-slide draft, then stop.",
+"For each tool, write one thing it did well and one thing you had to fix.",
+"Score every tool on the scorecard. Three volunteers show one draft each to the room.",
 "Brief prompt",
 "Build a 5-slide deck on Liwan Express: the problem, the idea, the numbers, the risks and the decision we need. It goes to the Retail Banking committee at Liwan Bank: five senior managers with 5 minutes, who must approve or reject the pilot. Use only the attached brief. Do not add numbers or images that are not in it. One message per slide, written as a full-sentence title. Little text and one chart for the numbers. Use the bank's template if you can.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
-"Your turn: tool face-off: three teams, one brief.",
+"Your turn: tool face-off: one brief, all three tools.",
 "Block 4 · Tool face-off"
 ],
 "chrome": [
@@ -1391,7 +1391,7 @@
 "title": "Three minutes each. Be honest.",
 "topic": "b5",
 "kit": [
-"Block 4 · team demos",
+"Block 4 · show and tell",
 "Three minutes each. Be honest.",
 "Show your deck. Then say one thing the tool did well and one thing you had to fix."
 ],

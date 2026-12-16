@@ -30,9 +30,9 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 | Task | Title | Tool | Minutes | Grouping | Spicy | Boss |
 |---|---|---|---|---|---|---|
 | 1.1 | Plan a deck without AI in 12 minutes | A blank PowerPoint deck, no AI | 12 | on your own | Write the one sentence Noura must remember after the meeting. | Find the one number that changes the story, and build slide 1 around it. |
-| 1.3 | Makeover battle: rebuild 3 bad slides | PowerPoint, with Copilot if you like | 17 | teams of 4 | Turn the cluttered 17-bar chart into one clean chart with one highlighted point. | Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better. |
+| 1.3 | Makeover battle: rebuild 3 bad slides | PowerPoint, with Copilot if you like | 17 | on your own | Turn the cluttered 17-bar chart into one clean chart with one highlighted point. | Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better. |
 | 1.4 | Build your storyline before any slide | Copilot, or Claude if your account is ready | 25 | on your own | Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. | Make a 3-slide version for the CEO, who has only 2 minutes. |
-| 1.5 | Tool face-off: three teams, one brief | Your team's tool | 20 | three teams of about 7 | Fix the 2 weakest slides yourself. Note what the tool got wrong. | Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. |
+| 1.5 | Tool face-off: one brief, all three tools | PowerPoint with Copilot, then Gamma, then Claude | 20 | on your own | Fix the 2 weakest slides yourself. Note what the tool got wrong. | Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. |
 | 1.6 | Build deck v1 | Your chosen tool | 27 | on your own | Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. | Add a 3-slide appendix that answers the 3 hardest questions Noura could ask. |
 | 1.7 | Make a memo safe before AI sees it | Word, no AI | 8 | on your own | Label each of the 7 items green, amber or red, and write why in a few words. | Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. |
 
@@ -40,12 +40,11 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 
 | # | Title | Tool | Minutes |
 |---|---|---|---|
-| 1.1 · Round 2 | Same report, a different room: the branch staff | A blank PowerPoint deck, no AI | 10 |
-| 1.3 · Round 2 | From a staff slide to a customer screen | PowerPoint, with Copilot if you like | 12 |
-| 1.4 · Round 2 | A storyline for a yes or no decision | Copilot, or Claude if your account is ready | 15 |
-| 1.5 · Round 2 | Swap tools: one slide, a new judge | A tool your team did not use | 12 |
-| 1.6 · Round 2 | One slide the CEO can read alone | Your chosen tool | 15 |
-| 1.7 · Round 2 | Clean a message before you ask AI | Word or Notepad, no AI | 8 |
+| P1 | PowerPoint: from a document to a deck | PowerPoint with Copilot | 12 |
+| P2 | PowerPoint: from a prompt to a deck | PowerPoint with Copilot | 12 |
+| P3 | PowerPoint: fix a deck with Copilot's help | PowerPoint with Copilot | 12 |
+| P4 | PowerPoint: Designer for a cleaner slide | PowerPoint Designer | 10 |
+| P5 | PowerPoint: Copilot slide tools (visualize and review) | PowerPoint with Copilot | 12 |
 | 1 | Fix the AI first draft | PowerPoint | 10 |
 | 2 | Headline drill: 8 titles in 8 minutes | PowerPoint or Word | 8 |
 | 3 | Brief it three ways | Copilot or Claude | 12 |
@@ -86,16 +85,12 @@ Artifact: Your finished deck, presented in the final showcase
 | 2.1 | Hot seat: answer the CFO | Claude + a partner | 20 | in pairs | Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. | Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. |
 | 2.2 | Rewrite your opening and your close | Claude | 15 | on your own | Write the first 20 words you will say. Then cut them to 12. | Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. |
 | 2.3 | Practice trios with feedback cards | Your deck and the feedback card | 25 | trios | Present again in 2 minutes, not 4. Keep the hook and the ask. | Present again with no slides for the first minute. |
-| 2.4 | Cold brief: a new memo, 20 minutes | A tool you did not use for your deck | 20 | teams of 4 | Add one native chart built from the memo's numbers. | Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. |
+| 2.4 | Cold brief: a new memo, 20 minutes | A tool you did not use for your deck | 20 | on your own | Add one native chart built from the memo's numbers. | Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. |
 
 **Extra exercises** (lab page, for fast finishers)
 
 | # | Title | Tool | Minutes |
 |---|---|---|---|
-| 2.1 · Round 2 | Hot seat: the branch team asks | Claude + a partner | 15 |
-| 2.2 · Round 2 | A hook and a close for the wallet | Claude | 12 |
-| 2.3 · Round 2 | Trio round with an interruption | Your deck and a timer | 15 |
-| 2.4 · Round 2 | Cold brief 2: the board version | Any tool | 15 |
 | 5 | Audience switch: the branch staff version | Claude or your deck tool | 12 |
 | 6 | Objection drill | Claude | 12 |
 | 7 | The 60-second version | Your deck and a timer | 8 |
