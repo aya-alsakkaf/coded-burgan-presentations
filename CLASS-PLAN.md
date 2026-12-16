@@ -58,34 +58,39 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 - Apply **research-based slide rules**: one message, a headline title, less text.
 - Build a **storyline of headline titles** before any slide, then deck v1 in the right tool.
 
-## Day 2 · Thursday 17 Dec · Persuade, practice, showcase
+## Day 2 · Thursday 17 Dec · Meet the tools, build, present
 
-A deck is only as good as what the room does next.
+AI drafts the deck. You own the message.
 
-Artifact: Your finished deck, presented in the final showcase
+Artifact: Your deck, presented in the final showcase
 
 | Time | Min | Block | What happens |
 |---|---|---|---|
-| 08:00-08:15 | 15 | Callback · The one-line ask | One line from Day 1, then pairs |
-| 08:15-09:00 | 45 | Block 1 · Know your audience | The audience map and a skeptical CFO · Task 2.1 |
-| 09:00-09:50 | 50 | Block 2 · Openings, closes and delivery | TED bingo, hooks and your voice · Task 2.2 |
-| 09:50-10:05 | 15 | Break |  |
-| 10:05-11:15 | 70 | Block 3 · Practice rounds and coaching | Trios with feedback cards · Task 2.3 |
-| 11:15-11:45 | 30 | Block 4 · Cold brief speed round | An unseen memo in 20 minutes · Task 2.4 |
-| 11:45-12:05 | 20 | Dhuhr break |  |
-| 12:05-13:35 | 90 | Final showcase | Everyone presents: 3 minutes, then 1 minute of feedback |
-| 13:35-13:45 | 10 | Post-MAP test | Scan the QR code |
-| 13:45-13:50 | 5 | Final survey | The second QR code |
+| 08:00-08:15 | 15 | Welcome and login check | Create your Gamma account and sign in to Claude. Blocked? Sit with a neighbor |
+| 08:15-09:00 | 45 | Block 1 · Meet Gamma and Claude | An AI deck in 90 seconds, a vague ask and a briefed ask · Task 2.1 |
+| 09:00-09:45 | 45 | Block 2 · Story before slides | Answer first, the newspaper headline · Task 2.2 |
+| 09:45-10:00 | 15 | Break |  |
+| 10:00-10:35 | 35 | Block 3 · Build deck v1 | One chart, one message · Task 2.3 |
+| 10:35-11:00 | 25 | Block 4 · Know your audience | The audience map and a skeptical CFO · Task 2.4 |
+| 11:00-11:20 | 20 | Block 5 · Openings and closes | A hook first, an ask and a date last · Task 2.5 |
+| 11:20-11:40 | 20 | Block 6 · Safe AI use in a bank | Green, amber, red · Task 2.6 |
+| 11:40-12:00 | 20 | Dhuhr break | Load your deck on the presenting laptop |
+| 12:00-12:10 | 10 | Pair rehearsal | 2 minutes each, one piece of feedback |
+| 12:10-13:25 | 75 | Final showcase | Everyone presents: 2.5 minutes, then 1 minute of feedback |
+| 13:25-13:40 | 15 | Post-MAP test | Scan the QR code |
+| 13:40-13:50 | 10 | Final survey | The second QR code |
 | 13:50-14:00 | 10 | Close | Awards and your 5-step AI deck workflow |
 
 **Hands-on tasks** (Basic is the steps; Spicy and Boss are on the lab page)
 
 | Task | Title | Tool | Minutes | Grouping | Spicy | Boss |
 |---|---|---|---|---|---|---|
-| 2.1 | Hot seat: answer the CFO | Claude + a partner | 20 | in pairs | Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. | Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. |
-| 2.2 | Rewrite your opening and your close | Claude | 15 | on your own | Write the first 20 words you will say. Then cut them to 12. | Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. |
-| 2.3 | Practice trios with feedback cards | Your deck and the feedback card | 25 | trios | Present again in 2 minutes, not 4. Keep the hook and the ask. | Present again with no slides for the first minute. |
-| 2.4 | Cold brief: a new memo, 20 minutes | A tool you did not use for your deck | 20 | on your own | Add one native chart built from the memo's numbers. | Find the weakest number in the memo. Write the question the Executive Committee will ask about it, and your answer. |
+| 2.1 | Meet Gamma and Claude: one brief, two tools | Gamma, then Claude | 20 | on your own | Fix the 2 weakest slides yourself. Note what the tool got wrong. | Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. |
+| 2.2 | Build your storyline before any slide | Claude | 20 | on your own | Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. | Make a 3-slide version for the CEO, who has only 2 minutes. |
+| 2.3 | Build deck v1 | The tool you pick: PowerPoint with Copilot, Gamma or Claude | 25 | on your own | Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. | Add a 3-slide appendix that answers the 3 hardest questions Noura could ask. |
+| 2.4 | Hot seat: answer the CFO | Claude + a partner | 15 | in pairs | Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. | Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. |
+| 2.5 | Rewrite your opening and your close | Claude | 10 | on your own | Write the first 20 words you will say. Then cut them to 12. | Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. |
+| 2.6 | Make a memo safe before AI sees it | Word, no AI | 8 | on your own | Label each of the 7 items green, amber or red, and write why in a few words. | Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. |
 
 **Extra exercises** (lab page, for fast finishers)
 
@@ -94,20 +99,21 @@ Artifact: Your finished deck, presented in the final showcase
 | 5 | Audience switch: the branch staff version | Claude or your deck tool | 12 |
 | 6 | Objection drill | Claude | 12 |
 | 7 | The 60-second version | Your deck and a timer | 8 |
-| 8 | Wallet memo, round 2: pitch it to the CFO | Any tool | 15 |
+| 8 | Cold brief: a new memo, 20 minutes | Any tool | 20 |
+| 9 | Wallet memo, round 2: pitch it to the CFO | Any tool | 15 |
 
 **Outcomes**
 
-- Shape one deck for **different audiences**: the detail and the ask change.
-- Use Claude as a **skeptical CFO** to test the deck before the room does.
-- Open with a **hook** and close with **one clear ask and a date**.
-- Give and use **specific feedback**, then present your finished deck.
+- Use **Gamma and Claude** on one brief, and say which tool fits which job.
+- Build a **storyline of headline titles**, then deck v1 with **one clear chart**.
+- Test the deck with a **skeptical CFO**, then open with a **hook** and close with **an ask and a date**.
+- Sort bank data into **green, amber or red** before any AI sees it, then present your deck.
 
 ## Slides
 
-Day 1: 72 slides · Day 2: 45 slides.
+Day 1: 72 slides · Day 2: 54 slides.
 
 ## MAP test
 
-14 knowledge questions (Day 1: 8, Day 2: 6) and 7 confidence ratings. PRE at Day 1 · Wed 16 Dec · 08:10, POST at Day 2 · Thu 17 Dec · 13:35. The answer key lives in the portal description and the staff pages only.
+14 knowledge questions (Day 1: 8, Day 2: 6) and 7 confidence ratings. PRE at Day 1 · Wed 16 Dec · 08:10, POST at Day 2 · Thu 17 Dec · 13:25. The answer key lives in the portal description and the staff pages only.
 

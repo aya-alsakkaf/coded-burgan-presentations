@@ -71,26 +71,28 @@ DAYS = {
                  "Sort bank data into <b>green, amber or red</b>, and remove sensitive data first.",
                  "Apply <b>research-based slide rules</b>: one message, a headline title, less text.",
                  "Build a <b>storyline of headline titles</b> before any slide, then deck v1 in the right tool."]},
-2: {"title": "Persuade, practice, showcase", "claim": "A deck is only as good as what the room does next.",
-    "sub": "Shape the deck for its audience, test it with hard questions, open with a hook, close with an ask, and present it.",
-    "brief": "Day 2 turns deck v1 into a talk. You map your audience, let Claude play a skeptical CFO, and rewrite your opening and your close. Then you practice in trios with feedback cards, build a deck from a new memo, and present in the final showcase.",
-    "artifact": "Your finished deck, presented in the final showcase",
-    "blocks": [("08:00-08:15", "Callback · The one-line ask", "One line from Day 1, then pairs"),
-               ("08:15-09:00", "Block 1 · Know your audience", "The audience map and a skeptical CFO · Task 2.1"),
-               ("09:00-09:50", "Block 2 · Openings, closes and delivery", "TED bingo, hooks and your voice · Task 2.2"),
-               ("09:50-10:05", "Break", ""),
-               ("10:05-11:15", "Block 3 · Practice rounds and coaching", "Trios with feedback cards · Task 2.3"),
-               ("11:15-11:45", "Block 4 · Cold brief speed round", "An unseen memo in 20 minutes · Task 2.4"),
-               ("11:45-12:05", "Dhuhr break", ""),
-               ("12:05-13:35", "Final showcase", "Everyone presents: 3 minutes, then 1 minute of feedback"),
-               ("13:35-13:45", "Post-MAP test", "Scan the QR code"),
-               ("13:45-13:50", "Final survey", "The second QR code"),
+2: {"title": "Meet the tools, build, present", "claim": "AI drafts the deck. You own the message.",
+    "sub": "Meet Gamma and Claude, build a storyline and deck v1, test it with a skeptical CFO, sharpen the opening and the close, and present it.",
+    "brief": "Day 2 starts with the two tools you have not used yet: Gamma and Claude. You run one brief in both and score them against PowerPoint with Copilot from Day 1. Then you build a storyline of headline titles in Claude, turn it into deck v1, let Claude play a skeptical CFO, and rewrite your opening and your close. You sort bank data into green, amber and red, rehearse with a partner, and present in the final showcase.",
+    "artifact": "Your deck, presented in the final showcase",
+    "blocks": [("08:00-08:15", "Welcome and login check", "Create your Gamma account and sign in to Claude. Blocked? Sit with a neighbor"),
+               ("08:15-09:00", "Block 1 · Meet Gamma and Claude", "An AI deck in 90 seconds, a vague ask and a briefed ask · Task 2.1"),
+               ("09:00-09:45", "Block 2 · Story before slides", "Answer first, the newspaper headline · Task 2.2"),
+               ("09:45-10:00", "Break", ""),
+               ("10:00-10:35", "Block 3 · Build deck v1", "One chart, one message · Task 2.3"),
+               ("10:35-11:00", "Block 4 · Know your audience", "The audience map and a skeptical CFO · Task 2.4"),
+               ("11:00-11:20", "Block 5 · Openings and closes", "A hook first, an ask and a date last · Task 2.5"),
+               ("11:20-11:40", "Block 6 · Safe AI use in a bank", "Green, amber, red · Task 2.6"),
+               ("11:40-12:00", "Dhuhr break", "Load your deck on the presenting laptop"),
+               ("12:00-12:10", "Pair rehearsal", "2 minutes each, one piece of feedback"),
+               ("12:10-13:25", "Final showcase", "Everyone presents: 2.5 minutes, then 1 minute of feedback"),
+               ("13:25-13:40", "Post-MAP test", "Scan the QR code"),
+               ("13:40-13:50", "Final survey", "The second QR code"),
                ("13:50-14:00", "Close", "Awards and your 5-step AI deck workflow")],
-    "outcomes": ["Shape one deck for <b>different audiences</b>: the detail and the ask change.",
-                 "Use Claude as a <b>skeptical CFO</b> to test the deck before the room does.",
-                 "Open with a <b>hook</b> and close with <b>one clear ask and a date</b>.",
-                 "Give and use <b>specific feedback</b>, then present your finished deck."]},
-}
+    "outcomes": ["Use <b>Gamma and Claude</b> on one brief, and say which tool fits which job.",
+                 "Build a <b>storyline of headline titles</b>, then deck v1 with <b>one clear chart</b>.",
+                 "Test the deck with a <b>skeptical CFO</b>, then open with a <b>hook</b> and close with <b>an ask and a date</b>.",
+                 "Sort bank data into <b>green, amber or red</b> before any AI sees it, then present your deck."]},}
 
 # ------------------------------------------------------------------ next-word widget: a Liwan sentence that can be fluent and wrong
 LLM_TREE = {
@@ -119,7 +121,7 @@ WORKFLOW = [("1 · Message", "Write the ask and the main message in one line.", 
             ("2 · Storyline", "Build 6 to 10 headline titles with Copilot or Claude. Edit them yourself.", "Titles alone tell the story."),
             ("3 · Draft", "Build the slides in the tool for the job.", "PowerPoint with Copilot, Gamma or Claude."),
             ("4 · Check", "Check every number and claim against the source.", "Delete what is not in the source."),
-            ("5 · Rehearse", "Test with hard questions and a partner, then present.", "Claude as the CFO, then a trio.")]
+            ("5 · Rehearse", "Test with hard questions and a partner, then present.", "Claude as the CFO, then a partner.")]
 RISKS = [("Wrong facts", "AI predicts words. A polished deck can carry an invented number.", "Check every number and claim against the source."),
          ("Data leaving the bank", "A free or personal account is not a bank-approved tool.", "Sort first: green, amber or red. Follow the bank's policy."),
          ("Over-trust", "A good-looking deck looks like checked work.", "You own the message. Read the titles alone before you present.")]
@@ -183,16 +185,16 @@ MAP_KEY = " · ".join(f"{i} {'abcd'[q['a']]}" for i, q in enumerate(MAP, 1))
 assert MAP_KEY == "1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c", MAP_KEY
 
 # ------------------------------------------------------------------ the approved slide plan (the validator checks the decks against it)
-SLIDES = {1: 72, 2: 45}
+SLIDES = {1: 72, 2: 54}
 
 # ------------------------------------------------------------------ MAP tests and the final survey (CODED portal)
 PORTAL = "https://platform.joincoded.com/sv/"
 FORMS = {
     "pre":    {"name": "Pre-MAP test", "when": "Day 1 · Wed 16 Dec · 08:10", "slug": "coded-burgan-ai-powered-presentations-map-test-pre-day-1",
                "url": PORTAL + "coded-burgan-ai-powered-presentations-map-test-pre-day-1", "id": "1dc19bae-f60d-43fe-a602-3ff28189f7ef"},
-    "post":   {"name": "Post-MAP test", "when": "Day 2 · Thu 17 Dec · 13:35", "slug": "coded-burgan-ai-powered-presentations-map-test-post-day-2",
+    "post":   {"name": "Post-MAP test", "when": "Day 2 · Thu 17 Dec · 13:25", "slug": "coded-burgan-ai-powered-presentations-map-test-post-day-2",
                "url": PORTAL + "coded-burgan-ai-powered-presentations-map-test-post-day-2", "id": "610ef719-3bd5-4e90-b1e0-5a79422c7152"},
-    "survey": {"name": "Final satisfaction survey", "when": "Day 2 · Thu 17 Dec · 13:45", "slug": "coded-burgan-ai-powered-presentations-final-survey",
+    "survey": {"name": "Final satisfaction survey", "when": "Day 2 · Thu 17 Dec · 13:40", "slug": "coded-burgan-ai-powered-presentations-final-survey",
                "url": PORTAL + "coded-burgan-ai-powered-presentations-final-survey", "id": "e67c9356-5455-465b-9d61-0219f3529132"},
 }
 MAP_MIN = 10
@@ -200,8 +202,8 @@ MAP_MIN = 10
 # ------------------------------------------------------------------ the workshop home (hub)
 DAYS[1].update({"cat": "From raw material to a draft", "icon": "doc", "tag": "storyline · deck v1",
                 "bullets": ["What AI gets wrong in a 90-second deck, and safe use of bank data", "What research says makes a good slide", "Story before slides, a three-tool face-off and deck v1"]})
-DAYS[2].update({"cat": "Persuade and present", "icon": "eye", "tag": "audience · showcase",
-                "bullets": ["Know your audience and test the deck with a skeptical CFO", "Hooks, closing asks and delivery", "Practice trios, a cold brief and the final showcase"]})
+DAYS[2].update({"cat": "Build and present", "icon": "eye", "tag": "deck v1 · showcase",
+                "bullets": ["Meet Gamma and Claude: one brief, two tools", "Storyline, deck v1 and a skeptical CFO", "Hooks, safe AI use and the final showcase"]})
 HUB = {
     "headline": ["AI-Powered", "Presentations"],
     "sub": "A two-day, hands-on workshop for Burgan Bank professionals. Find the message in raw material and apply what research says makes a good slide. Build decks with PowerPoint with Copilot, Gamma and Claude, check what AI gets wrong, and present with confidence.",
@@ -247,19 +249,17 @@ FACILITATOR = [
  ("room", "Room and teams", "pre-flight", [("ol", [
     "Five tables of four, facing the screen. No teams: everyone works on their own laptop and uses every tool (Aya, 16 Dec).",
     "Task 1.5: everyone runs the same brief in all three tools, about 6 minutes each: PowerPoint with Copilot, then Gamma, then Claude.",
-    "Day 2 trios for Task 2.3: mix tables so people hear new colleagues.",
+    "Day 2 opens with a login check: everyone creates a Gamma account and signs in to Claude. Anyone blocked sits with a neighbor and shares a screen.",
     "Nothing to print. Every file, card and vote is on the laptops and the site. Votes are by raised hands."])]),
- ("showcase", "Final showcase plan", "Day 2 · 12:05 to 13:35", [("ul", [
-    "20 people × (3 minutes talk + 1 minute feedback) = 80 minutes, with a 10-minute buffer.",
-    "Set the order at the break. Load every deck on the presenting laptop, or use one shared folder.",
-    "The timer slide runs on the screen. A timekeeper calls 1 minute left. Stop at 3:00.",
+ ("showcase", "Final showcase plan", "Day 2 · 12:10 to 13:25", [("ul", [
+    "20 people × (2.5 minutes talk + 1 minute feedback) = 70 minutes, with a 5-minute buffer.",
+    "Set the order at the Dhuhr break. Load every deck on the presenting laptop, or use one shared folder.",
+    "The timer slide runs on the screen. A timekeeper calls 30 seconds left. Stop at 2:30.",
     "Peer vote by raised hands in three categories: clearest story, best visual, strongest close.",
-    "If time is short, cut Task 2.4 (Block 4) first, never the showcase."])]),
+    "If time is short, cut the Round 2 exercises first, then shorten Task 2.4 (Block 4), never the showcase."])]),
  ("clips", "TED clips", "play from ted.com", [("table", [["Clip", "Where", "Play"],
     ["Nancy Duarte, The secret structure of great talks", "Day 1 · Block 3", "About 3 minutes: the part where she draws the shape, what is and what could be"],
-    ["Uri Hasson, This is your brain on communication", "Day 2 · Block 1", "About 3 minutes: the brain scans of a speaker and listeners"],
-    ["Will Stephen, How to sound smart in your TEDx talk", "Day 2 · Block 2", "The first 2 minutes"],
-    ["Julian Treasure, How to speak so that people want to listen", "Day 2 · Block 2", "About 2 minutes: the vocal toolbox (register, pace, pitch, silence)"]]),
+    ["Julian Treasure, How to speak so that people want to listen", "Day 2 · Pair rehearsal", "Optional, about 2 minutes: the vocal toolbox (register, pace, pitch, silence)"]]),
     ("p", "Check the start times on ted.com during the pre-flight. If a clip does not play, tell the idea in your own words and move on.")]),
  ("failplan", "If something fails", "Plan A, B, C", [("table", [["What fails", "Plan B", "Plan C"],
     ["Gamma or claude.ai is blocked on bank laptops", "Use the trainer laptop and pairs.", "Work from the backup results and critique them."],
@@ -268,11 +268,11 @@ FACILITATOR = [
     ["No internet", "Phone hotspot.", "Download every sample file and backup to the trainer laptop the day before. The decks work offline."]])]),
 ]
 
-# The two browser labs were folded into the lab page (Demo 1.2 and Task 2.4 cards), so every task lives in one place.
+# The two browser labs were folded into the lab page (the Gamma mistake hunt and the wallet memo cards), so every task lives in one place.
 LABS = {}
 
 # Extra exercises for fast finishers, on the lab page after the last block (Aya, 2026-12-14; engine patch in pages.py and staff.py).
-# Numbered across the workshop: Day 1 has 1 to 4, Day 2 has 5 to 8. Answers go only to the staff answer keys.
+# Numbered across the workshop: Day 1 has 1 to 4, Day 2 has 5 to 9 (8 is the cold brief, cut from the Day 2 plan and kept for fast finishers). Answers go only to the staff answer keys.
 _HEAD_DRILL = [("Q3 Deposits", f"Total deposits grew to {D.kwd(D.TOTAL_Q3)} million, but Salmiya fell {D.SALMIYA_PCT}%"),
                ("Salmiya Branch", D.KEY_HEADLINE),
                ("New Accounts", f"Sharq opened the most new accounts: {D.NEW_ACC_Q3['Sharq']} in Q3"),
@@ -281,6 +281,7 @@ _HEAD_DRILL = [("Q3 Deposits", f"Total deposits grew to {D.kwd(D.TOTAL_Q3)} mill
                ("Jahra Update", "Jahra still has one teller post open"),
                ("Win-back Campaign", f"A {D.kwd(D.WINBACK_COST, 0)} campaign can win back {D.kwd(D.WINBACK_TARGET)} million"),
                ("Next Steps", "Approve the Salmiya win-back campaign to start on 4 January")]
+from content_demos import COLD_BRIEF as _CB   # Task 2.4 of the first Day 2 plan, now an extra exercise
 EXTRAS = {
  1: [{"n": 1, "title": "Fix the AI first draft", "tool": "PowerPoint", "minutes": 10, "files": [FILE_DRAFT, FILE_REPORT],
       "steps": [f"Download {FILE_DRAFT} and {FILE_REPORT}. Open both.", "Find 4 mistakes in the draft: check every title and number against the report.", "Fix each slide in PowerPoint. Write one line in the notes: what was wrong."],
@@ -316,7 +317,12 @@ EXTRAS = {
       "steps": ["Start a 60-second timer on your phone or laptop.", "Say your whole deck: the hook, one number, the ask and the date.", "Do it again. Cut one sentence each time until it fits."],
       "hint": "If it does not fit in 60 seconds, your main message is not clear yet.", "after": "Say it to a neighbor without notes.",
       "answer": [("ul", ["A good 60-second version has one hook, one number and one ask with a date.", "No agenda and no thank-you slide."])]},
-     {"n": 8, "title": "Wallet memo, round 2: pitch it to the CFO", "tool": "Any tool", "minutes": 15, "files": [FILE_WALLET],
+     {"n": 8, "title": "Cold brief: a new memo, 20 minutes", "tool": "Any tool", "minutes": 20, "files": [FILE_WALLET],
+      "steps": [f"Download {FILE_WALLET}. Read it fresh, as if it arrived on your desk today.", "Find the decision first: what does the memo ask for, how much, and by when?",
+                "Build a 5-slide deck in a tool you did not use for your own deck: storyline first, then slides."],
+      "hint": "Find the decision in the memo first. Build backwards from it.", "after": "Read your 5 titles to a neighbor. Would the Executive Committee know what to decide?",
+      "answer": _CB["answer"][1:3]},
+     {"n": 9, "title": "Wallet memo, round 2: pitch it to the CFO", "tool": "Any tool", "minutes": 15, "files": [FILE_WALLET],
       "steps": [f"Open {FILE_WALLET} again.", f"Rebuild slide 1 of your deck for {D.CFO.split()[0]}, the CFO: what does he need first?",
                 "Write the 3 questions he will ask, and answer each from the memo. Write NOT IN MEMO where the memo has no answer."],
       "hint": "A CFO looks for the money first: the cost, the return and when it pays back.", "after": "Compare your 3 questions with a neighbor.",

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 (evening)
+- Day 2 rebuilt after Day 1 ran late. It opens with a login check (Gamma account, Claude sign-in), then Meet Gamma and Claude (the 90-second Gamma deck and mistake hunt, the vague and briefed ask in Claude, Task 2.1: one brief in Gamma and Claude, 10 minutes each, scored against PowerPoint), Story before slides (Task 2.2, storyline in Claude), Build deck v1 (Task 2.3), Know your audience (Task 2.4, CFO hot seat, 15 minutes), Openings and closes (Task 2.5, 10 minutes), Safe AI use (Task 2.6), a 10-minute pair rehearsal and the showcase at 2.5 minutes each plus 1 minute of feedback.
+- Cut from Day 2: TED bingo, the practice trios, the cold brief (kept as Day 2 extra exercise 8) and the Hasson clip. Round 2 and the extra exercises stay on the lab pages. Day 1 pages stay as delivered.
+
 ## 2026-12-16
 - Each Round 2 now sits right after its own task on the lab page. Five new PowerPoint with Copilot exercises (P1 to P5): from a document, from a prompt, fixing a deck, Designer, and Copilot slide tools.
 - No teams: everyone works alone and uses all three tools. Task 1.5 is now one brief in all three tools, about 6 minutes each.

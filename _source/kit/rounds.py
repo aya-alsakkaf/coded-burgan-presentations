@@ -90,6 +90,24 @@ ROUNDS = {
                       "Same skill as Task 2.4 (new material, fast), with a new audience and a new source."])]},
  ],
 }
+# Day 2 rebuild (Aya, 2026-12-16): the Day 2 copies of Tasks 1.5, 1.4, 1.6 and 1.7 get the same Round 2, renumbered.
+# The kept Day 2 tasks move to 2.4 and 2.5. The trios and the cold brief are cut, so their Round 2 goes too.
+import copy as _copy
+from content_demos import renum, DAY2_NUM, DAY2_OLD
+_by = {r["task"]: r for r in ROUNDS[1]}
+_old2 = {r["task"]: r for r in ROUNDS[2]}
+def _d2(src, new):
+    r = renum(_copy.deepcopy(_by[src]), dict(DAY2_NUM, **{src_n: dst for src_n, dst in (("1.5 · Round 2", "2.1 · Round 2"), ("1.4 · Round 2", "2.2 · Round 2"),
+                                                                                        ("1.6 · Round 2", "2.3 · Round 2"), ("1.7 · Round 2", "2.6 · Round 2"))}))
+    r["task"] = new
+    return r
+ROUNDS[2] = [_d2("t16", "u16"), _d2("t15", "u15"), _d2("t17", "u17"),
+             dict(renum(_old2["t21"], dict(DAY2_OLD, **{"2.1 · Round 2": "2.4 · Round 2"})), task="t21"),
+             dict(renum(_old2["t22"], dict(DAY2_OLD, **{"2.2 · Round 2": "2.5 · Round 2"})), task="t22"),
+             _d2("t13", "u13")]
+ROUNDS[2][1]["tool"] = "Claude"
+ROUNDS[2][0]["steps"] = [x.replace("Pick the tool that scored best", "Pick the tool that scored best (Gamma, Claude or PowerPoint with Copilot)") for x in ROUNDS[2][0]["steps"]]
+
 LEVEL_ROUND = {r["task"]: r["n"] for d in ROUNDS.values() for r in d}
 
 # PowerPoint with Copilot set (Aya, 2026-12-16): the five kinds of PowerPoint exercise she wants, as extras on Day 1 (Exercise P1 to P5).

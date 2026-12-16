@@ -20,8 +20,8 @@ ALL_FILES = [FILE_REPORT, FILE_DRAFT, FILE_MEMO, FILE_BAD, FILE_BRIEF, FILE_KPI,
 BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · The 15-minute deck"), 3: (1, "Block 2 · The science of slides"),
          4: (1, "Block 3 · Story before slides"), 5: (1, "Block 4 · Tool face-off"),
          6: (1, "Block 5 · Build sprint"), 7: (1, "Block 6 · Safe AI use in a bank"),
-         8: (2, "Block 1 · Know your audience"), 9: (2, "Block 2 · Openings, closes and delivery"),
-         10: (2, "Block 3 · Practice rounds and coaching"), 11: (2, "Block 4 · Cold brief speed round")}
+         12: (2, "Block 1 · Meet Gamma and Claude"), 13: (2, "Block 2 · Story before slides"), 14: (2, "Block 3 · Build deck v1"),
+         8: (2, "Block 4 · Know your audience"), 9: (2, "Block 5 · Openings and closes"), 15: (2, "Block 6 · Safe AI use in a bank")}
 
 DEMOS = {}
 def demo(did, **kw):
@@ -392,5 +392,59 @@ for _k, _lv in LEVELS.items():
     DEMOS[_k]["levels"] = _lv
     DEMOS[_k]["answer"] = DEMOS[_k]["answer"] + [("h", "Spicy and Boss levels"), ("ul", LEVEL_KEYS[_k])]
 assert all(v.get("levels") for v in DEMOS.values() if v.get("hands_on")), "every task has levels"
+
+# ===================================================================== DAY 2 REBUILD (Aya, 2026-12-16, "Yes, rebuild Day 2")
+# Day 1 ran late: Block 3 (story) was skipped and Gamma and Claude were never introduced. Day 2 now opens with Gamma and Claude,
+# then the storyline, deck v1, the CFO, hooks and safety, then a pair rehearsal and the showcase. The Day 1 cards stay as delivered;
+# Day 2 gets its own copies (ids e* for demos, u* for tasks), numbered 2.1 to 2.6 in the order they run.
+import copy as _copy, re as _re
+DAY2_NUM = {"Task 1.5": "Task 2.1", "Task 1.4": "Task 2.2", "Task 1.6": "Task 2.3", "Task 1.7": "Task 2.6",
+            "Demo 1.2": "Demo 2.1", "Demo 1.0": "Demo 2.1", "Demo 1.5": "Demo 2.1", "Demo 1.4": "Demo 2.2", "Demo 1.6": "Demo 2.3", "Demo 1.7": "Demo 2.6"}
+DAY2_OLD = {"Task 2.1": "Task 2.4", "Task 2.2": "Task 2.5", "Demo 2.1": "Demo 2.4", "Demo 2.2": "Demo 2.5"}
+def renum(x, table):
+    """Swap card numbers in every string of a nested structure, in one pass (no chained swaps)."""
+    rx = _re.compile("|".join(_re.escape(k) for k in sorted(table, key=len, reverse=True)))
+    if isinstance(x, str): return rx.sub(lambda m: table[m.group(0)], x)
+    if isinstance(x, list): return [renum(v, table) for v in x]
+    if isinstance(x, tuple): return tuple(renum(v, table) for v in x)
+    if isinstance(x, dict): return {k: renum(v, table) for k, v in x.items()}
+    return x
+def day2_copy(src, new, skill, sec, **kw):
+    v = renum(_copy.deepcopy(DEMOS[src]), DAY2_NUM)
+    v.update(day=2, skill=skill, sec=sec, **kw)
+    v["card"] = ("Task " if v.get("hands_on") else "Demo ") + skill
+    DEMOS[new] = v
+# Block 1 · Meet Gamma and Claude
+day2_copy("d12", "e12", "2.1", 12)
+day2_copy("d0", "e0", "2.1", 12)
+day2_copy("t16", "u16", "2.1", 12, title="Meet Gamma and Claude: one brief, two tools", tool="Gamma, then Claude", minutes=20,
+ setup=[f"Download {FILE_BRIEF}. Use Gamma first, then Claude.", "Paste the same brief prompt in each tool. 10 minutes per tool: build the 5-slide draft, then stop.",
+        "For each tool, write one thing it did well and one thing you had to fix.", "Score both tools on the scorecard. Then score PowerPoint with Copilot from what you saw yesterday. Which tool would you pick for which job?"],
+ expected="Two 5-slide drafts per person, one from Gamma and one from Claude, and a scorecard that also rates yesterday's PowerPoint with Copilot. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety.",
+ deliverable="Two 5-slide drafts (Gamma and Claude) and your filled scorecard, with PowerPoint with Copilot scored from yesterday.",
+ fallback="If Gamma or Claude will not open on a laptop, that person shares a neighbor's screen for that tool and fills their own scorecard.")
+# Block 2 · Story before slides
+day2_copy("d15", "e15", "2.2", 13)
+day2_copy("t15", "u15", "2.2", 13, tool="Claude", minutes=20,
+ setup=["Download the branch report, or use your own material with sensitive data removed.", "In claude.ai, start a new chat, attach the file and paste the storyline prompt. If you use your own material, change the reader and the decision.",
+        "Edit the titles yourself until they tell the story with no slides.", "Swap with a partner: they read only your titles and retell your story."])
+# Block 3 · Build deck v1
+day2_copy("d17", "e17", "2.3", 14)
+day2_copy("t17", "u17", "2.3", 14, tool="The tool you pick: PowerPoint with Copilot, Gamma or Claude", minutes=25)
+# Block 6 · Safe AI use
+day2_copy("d13", "e13", "2.6", 15)
+day2_copy("t13", "u13", "2.6", 15)
+# The Day 2 cards that stay, renumbered and shortened
+for _k in ("d21", "t21", "d22", "t22"):
+    DEMOS[_k] = renum(DEMOS[_k], DAY2_OLD)
+DEMOS["d21"].update(skill="2.4", card="Demo 2.4"); DEMOS["t21"].update(skill="2.4", card="Task 2.4", minutes=15)
+DEMOS["t21"]["setup"] = [x.replace("Swap roles after 8 minutes.", "Swap roles after 6 minutes.") for x in DEMOS["t21"]["setup"]]
+DEMOS["d22"].update(skill="2.5", card="Demo 2.5"); DEMOS["t22"].update(skill="2.5", card="Task 2.5", minutes=10)
+# Cut from Day 2: TED bingo, the trios and the cold brief (the wallet memo stays as a Day 2 extra exercise)
+COLD_BRIEF = DEMOS.pop("t24")
+for _k in ("d22b", "t23"): DEMOS.pop(_k)
+# Day 2 runs in this order on the lab page and the runbook
+for _k in ("e12", "e0", "u16", "e15", "u15", "e17", "u17", "d21", "t21", "d22", "t22", "e13", "u13"):
+    DEMOS[_k] = DEMOS.pop(_k)
 
 AI_DEMOS = [k for k, v in DEMOS.items() if v.get("kind") in ("player", "showcase")]
