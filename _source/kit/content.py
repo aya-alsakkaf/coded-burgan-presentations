@@ -5,7 +5,7 @@ import data as D
 from content_demos import SAFE, SORT, SORT_LABELS, TOOL_TABLE, FILE_DRAFT, FILE_REPORT, FILE_KPI, FILE_DECK, FILE_WALLET
 
 TITLE = "AI-Powered Presentations for Professionals"
-SUBTITLE = "Build clear, persuasive decks with PowerPoint, Claude and Gamma, backed by what research says works"
+SUBTITLE = "Build clear, persuasive decks with PowerPoint, Gamma and Claude, backed by what research says works"
 CODE = "burgan-presentations"
 BRAND = "CODED × Burgan Bank"
 TOOL_MODE = "ai"
@@ -16,8 +16,8 @@ DATES = "Wed 16 and Thu 17 December 2026"
 DAYDATE = {1: "Wednesday 16 Dec", 2: "Thursday 17 Dec"}
 HOURS = "08:00-14:00"
 VENUE = "CODED Academy Campus, Morning Legacy"
-TOOL = "PowerPoint, Claude and Gamma"
-TOOLS = "PowerPoint with Copilot, Claude (claude.ai) and Gamma (gamma.app)"
+TOOL = "PowerPoint, Gamma and Claude"
+TOOLS = "PowerPoint with Copilot, Gamma (gamma.app) and Claude (claude.ai)"
 NDAYS = 2
 AUDIENCE = "20 Burgan Bank staff who present inside or outside the bank"
 SAMPLE_NOTE = "All sample files are fictional, made for training. Liwan Bank is not a real bank."
@@ -55,14 +55,14 @@ DAYS = {
     "sub": "Find the message, check what AI gets wrong, apply what research says about slides, and build deck v1 in the right tool.",
     "brief": "Day 1 starts with the basics: what AI, generative AI and large language models are, and how an LLM writes. Then comes a deck the area manager needs by 10:00. You see what AI builds in 90 seconds and what it gets wrong. You learn what research says makes a good slide, build a storyline before any slide, compare three tools on one brief and build deck v1. You end by sorting bank data into green, amber and red, now that you know the tools.",
     "artifact": "Deck v1: 8 to 10 slides with headline titles and one data slide",
-    "blocks": [("08:00-08:10", "Welcome and tool check", "Sign in to PowerPoint, Claude and Gamma"),
+    "blocks": [("08:00-08:10", "Welcome and tool check", "Open PowerPoint and Gamma. Claude comes later in the day"),
                ("08:10-08:20", "Pre-MAP test", "10 minutes. Scan the QR code. It also checks your laptop"),
                ("08:20-09:05", "Block 1 · AI basics and the 15-minute deck", "What AI, generative AI and LLMs are · A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds"),
                ("09:05-09:55", "Block 2 · What science says makes a good slide", "Myth or fact, the Columbia slide, Mayer's rules · Task 1.3"),
                ("09:55-10:10", "Break", ""),
                ("10:10-11:15", "Block 3 · Story before slides", "Answer first and SCQA · Task 1.4"),
                ("11:15-11:40", "Lunch and Dhuhr break", ""),
-               ("11:40-12:50", "Block 4 · Tool face-off", "PowerPoint with Copilot, Claude and Gamma · Task 1.5"),
+               ("11:40-12:50", "Block 4 · Tool face-off", "PowerPoint with Copilot, Gamma and Claude · Task 1.5"),
                ("12:50-13:25", "Block 5 · Build sprint", "One chart, one message · Task 1.6"),
                ("13:25-13:50", "Block 6 · Safe AI use in a bank", "Green, amber, red, now that you know the tools · Task 1.7"),
                ("13:50-14:00", "Wrap and the hook for Day 2", "Gallery vote on the strongest slide")],
@@ -116,8 +116,8 @@ EVIDENCE = [("One message per slide", "Say one thing. Put the rest in the notes 
             ("One chart, one message", "Highlight the point. Gray the rest.", "Knaflic: Storytelling with Data"),
             ("Answer first", "Start with the main message, then the evidence, then the ask.", "Minto: the Pyramid Principle")]
 WORKFLOW = [("1 · Message", "Write the ask and the main message in one line.", "After my deck, the area manager must approve the win-back campaign."),
-            ("2 · Storyline", "Build 6 to 10 headline titles with Claude. Edit them yourself.", "Titles alone tell the story."),
-            ("3 · Draft", "Build the slides in the tool for the job.", "PowerPoint with Copilot, Claude or Gamma."),
+            ("2 · Storyline", "Build 6 to 10 headline titles with Copilot or Claude. Edit them yourself.", "Titles alone tell the story."),
+            ("3 · Draft", "Build the slides in the tool for the job.", "PowerPoint with Copilot, Gamma or Claude."),
             ("4 · Check", "Check every number and claim against the source.", "Delete what is not in the source."),
             ("5 · Rehearse", "Test with hard questions and a partner, then present.", "Claude as the CFO, then a trio.")]
 RISKS = [("Wrong facts", "AI predicts words. A polished deck can carry an invented number.", "Check every number and claim against the source."),
@@ -136,8 +136,8 @@ CHEAT = [("Part 1 · The 5-step AI deck workflow", "From raw material to a talk"
            ("Three hooks", "For your opening", "Write 3 opening lines under 20 words for this main message: a number, a question, a short story.", "Pick one. Say it in your words."),
            ("Slide critique", "Before you present", "Check this deck: one message per slide, headline titles, little text, one chart with one point, answer first. List what breaks a rule.", "Fix the slides yourself.")],
           "Copy the shape, not the words."),
-         ("Part 4 · Choose the tool", "PowerPoint with Copilot, Claude, Gamma", "No tool wins everything.",
-          [(r[0], r[1], r[2], r[3]) for r in [[h] + [TOOL_TABLE[i][j] for i in (1, 2, 3)] for j, h in ((1, "PowerPoint with Copilot"), (2, "Claude"), (3, "Gamma"))]],
+         ("Part 4 · Choose the tool", "PowerPoint with Copilot, Gamma, Claude", "No tool wins everything.",
+          [(r[0], r[1], r[2], r[3]) for r in [[h] + [TOOL_TABLE[i][j] for i in (1, 2, 3)] for j, h in ((1, "PowerPoint with Copilot"), (2, "Gamma"), (3, "Claude"))]],
           "Choose by the job and the data.")]
 CHEAT_LEDE = "The 5-step AI deck workflow, the evidence checklist, five prompts that work and how to choose the tool. On one page."
 CHEAT_META = [("list", "5 steps"), ("check", "7 rules"), ("pin", "3 tools")]
@@ -204,8 +204,8 @@ DAYS[2].update({"cat": "Persuade and present", "icon": "eye", "tag": "audience �
                 "bullets": ["Know your audience and test the deck with a skeptical CFO", "Hooks, closing asks and delivery", "Practice trios, a cold brief and the final showcase"]})
 HUB = {
     "headline": ["AI-Powered", "Presentations"],
-    "sub": "A two-day, hands-on workshop for Burgan Bank professionals. Find the message in raw material and apply what research says makes a good slide. Build decks with PowerPoint with Copilot, Claude and Gamma, check what AI gets wrong, and present with confidence.",
-    "meta": "PowerPoint · Claude · Gamma",
+    "sub": "A two-day, hands-on workshop for Burgan Bank professionals. Find the message in raw material and apply what research says makes a good slide. Build decks with PowerPoint with Copilot, Gamma and Claude, check what AI gets wrong, and present with confidence.",
+    "meta": "PowerPoint · Gamma · Claude",
     "program_title": "Two days, from a raw report to a deck you present to the room.",
     "program_lead": "One fictional Kuwaiti bank, Liwan Bank, carries both days: its branch report, its KPI file and its memos. Every file is made up, so you can practice safely. You can also bring your own material for a bank-approved tool, with all sensitive data removed.",
     "habit_eyebrow": "How the days run", "habit_title": "AI drafts the deck. You own the message.",
@@ -214,7 +214,7 @@ HUB = {
     "takeaway_text": "The cheat sheet: the 5-step AI deck workflow, the evidence checklist, five prompts that work and how to choose the tool. The take-home guide says what to do in your first week and month, with the books and TED talks behind the workshop. Every task and prompt from each day is on that day's lab page, with its files and a COPY button.",
     "map_text": "14 questions. The same on Day 1 and Day 2. Not graded. It measures what this workshop changes. Phone only, no AI. Scan the QR code on the screen, or open the link on your phone. On Day 2, the final survey comes right after.",
     "about": "AI-Powered Presentations for Professionals is a CODED workshop for Burgan Bank, the closing workshop of the Digital and Data Enablement Academy.",
-    "day_tool_note": "Use PowerPoint, Claude at claude.ai and Gamma at gamma.app. Follow the bank's policy on which tool may see which data.",
+    "day_tool_note": "Use PowerPoint, Gamma at gamma.app and Claude at claude.ai. Follow the bank's policy on which tool may see which data.",
 }
 SHEET = {"name": "Lab", "slug": "lab", "nav": "Lab", "what": "tasks",
          "howto": ["<b>Find your task.</b> Every task from today is here, in class order. The trainer shows each demo on the screen first.", "<b>Download the file</b> on the card. In claude.ai, start a new chat and attach it with the paperclip (+).",
@@ -232,7 +232,7 @@ CARD = {"lede": "<b>Before you paste anything into an AI tool, sort it.</b> The 
                    "When you are not sure, treat it as red and ask first."]}
 
 LESSON_INTRO = "CODED × Burgan Bank client workshop. 20 bank staff who present inside or outside the bank, mixed level, no design or AI background. Story: Liwan Bank (fictional)."
-RUNBOOK_PREFLIGHT = ["Sign in to claude.ai, gamma.app and PowerPoint on the presenting laptop. Check whether the Copilot button shows in PowerPoint.",
+RUNBOOK_PREFLIGHT = ["Sign in to PowerPoint, gamma.app and claude.ai on the presenting laptop. Check whether the Copilot button shows in PowerPoint.",
                      "Run the brief prompt in all three tools the day before, and keep the three results open in three tabs (Demo 1.5).",
                      "Open this runbook, the backup results and the answer key on your own screen.",
                      "Copy today's sample files to the presenting laptop and to a USB stick.",
@@ -241,12 +241,12 @@ RUNBOOK_PREFLIGHT = ["Sign in to claude.ai, gamma.app and PowerPoint on the pres
 FACILITATOR = [
  ("open", "Before Day 1", "confirm by Sunday 13 December", [("ul", [
     "Confirm with Burgan IT: may participants use claude.ai and gamma.app on bank laptops? Is Copilot licensed in PowerPoint? Are Office add-ins allowed?",
-    "Claude accounts: CODED may provide them. Send the sign-in details before Day 1, never on a slide.",
+    "Claude accounts: CODED may provide them. Participants use PowerPoint with Copilot first, then Gamma, then Claude, so accounts can be ready by Block 4 (11:40). Send sign-in details privately, never on a slide.",
     "Gamma: participants create a free account in the first 10 minutes. Free exports carry a Made by Gamma badge.",
     "Ask participants to bring one deck they present often, with all sensitive data removed. Anyone without one uses Liwan Bank."])]),
  ("room", "Room and teams", "pre-flight", [("ol", [
     "Five tables of four, facing the screen. Teams of 4 for Tasks 1.3 and 2.4.",
-    "Task 1.5: three tool teams of about 7 (PowerPoint with Copilot, Claude, Gamma). Write the teams on the board.",
+    "Task 1.5: three tool teams of about 7 (PowerPoint with Copilot, Gamma, Claude). Write the teams on the board.",
     "Day 2 trios for Task 2.3: mix tables so people hear new colleagues.",
     "Nothing to print. Every file, card and vote is on the laptops and the site. Votes are by raised hands."])]),
  ("showcase", "Final showcase plan", "Day 2 · 12:05 to 13:35", [("ul", [
@@ -263,7 +263,7 @@ FACILITATOR = [
     ("p", "Check the start times on ted.com during the pre-flight. If a clip does not play, tell the idea in your own words and move on.")]),
  ("failplan", "If something fails", "Plan A, B, C", [("table", [["What fails", "Plan B", "Plan C"],
     ["Gamma or claude.ai is blocked on bank laptops", "Use the trainer laptop and pairs.", "Work from the backup results and critique them."],
-    ["No Copilot license", "Aya demos Copilot; the PowerPoint team uses Designer and Claude.", "Show the saved Copilot result."],
+    ["No Copilot license", "Aya demos Copilot; the PowerPoint team uses Designer, and Gamma or Claude for text.", "Show the saved Copilot result."],
     ["A free account hits its limit", "Pair with a neighbor.", "Continue from the backup result."],
     ["No internet", "Phone hotspot.", "Download every sample file and backup to the trainer laptop the day before. The decks work offline."]])]),
 ]
@@ -291,8 +291,8 @@ EXTRAS = {
                 "The 8 titles: " + ", ".join(t for t, _h in _HEAD_DRILL) + ".", "Read your 8 headlines alone, top to bottom. Do they tell a story?"],
       "hint": "Every headline needs a verb and, if you can, a number.", "after": "Pick your best 3 and read them to a neighbor.",
       "answer": [("table", [["Topic title", "A model headline"]] + [[t, h] for t, h in _HEAD_DRILL])]},
-     {"n": 3, "title": "Brief it three ways", "tool": "Claude", "minutes": 12, "files": [FILE_REPORT],
-      "steps": [f"Open 3 new chats in claude.ai. Attach {FILE_REPORT} in each.", "Chat 1: ask for “a storyline for my Q3 update”, nothing more.",
+     {"n": 3, "title": "Brief it three ways", "tool": "Copilot or Claude", "minutes": 12, "files": [FILE_REPORT],
+      "steps": [f"Open 3 new chats in Copilot Chat, or in claude.ai if your account is ready. Attach {FILE_REPORT} in each.", "Chat 1: ask for “a storyline for my Q3 update”, nothing more.",
                 "Chat 2: add the goal and the context: who reads it and what they must decide.", "Chat 3: add the source rule (NOT IN SOURCE) and what good looks like. Compare the three answers."],
       "hint": "Look at slide 1 in each answer. Which one leads with the main message?", "after": "Write one line: what made the biggest difference?",
       "answer": [("ul", ["Chat 1: topic titles, and often an invented or missing number.", "Chat 2: better order for the reader, but numbers still need checking.",

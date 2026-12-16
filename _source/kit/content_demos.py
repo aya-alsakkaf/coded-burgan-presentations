@@ -71,10 +71,10 @@ SORT = [("Turn the Liwan sample report into a storyline", "green"), ("Paste a cu
 SORT_LABELS = {"green": "Green · go ahead", "amber": "Amber · approved tool, no names", "red": "Red · never in an outside tool"}
 
 STORY_RESULT = [[str(i + 1), t] for i, t in enumerate(D.STORYLINE)]
-TOOL_TABLE = [["", "PowerPoint with Copilot", "Claude", "Gamma"],
-              ["Best at", "Works in the bank's template and Microsoft 365", "Storyline, critique, hard questions, editable slides", "A polished visual draft in minutes"],
-              ["Weak at", "Generic first drafts; needs a license", "Plain design without a template; prompt quality matters", "Brand control; PowerPoint export loses some styling"],
-              ["Data", "Stays inside the bank's Microsoft 365", "Outside account: green data only unless approved", "Third-party web tool: green data only"]]
+TOOL_TABLE = [["", "PowerPoint with Copilot", "Gamma", "Claude"],   # Aya, 2026-12-16: PowerPoint first, then Gamma, then Claude
+              ["Best at", "Works in the bank's template and Microsoft 365", "A polished visual draft in minutes", "Storyline, critique, hard questions, editable slides"],
+              ["Weak at", "Generic first drafts; needs a license", "Brand control; PowerPoint export loses some styling", "Plain design without a template; prompt quality matters"],
+              ["Data", "Stays inside the bank's Microsoft 365", "Third-party web tool: green data only", "Outside account: green data only unless approved"]]
 
 # ===================================================================== DAY 1
 demo("d0", day=1, skill="1.0", sec=1, title="A vague ask and a briefed ask", tool="Claude", files=[FILE_REPORT], kind="showcase",
@@ -119,10 +119,10 @@ demo("d14", day=1, skill="1.3", sec=3, title="Slide autopsy: the Columbia slide"
  fallback="Read the slide aloud and ask the room to vote on the most important line.",
  hint="Look at the size of the text, not only the words.")
 
-demo("t14", day=1, skill="1.3", sec=3, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, with Claude if you like", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="teams of 4",
+demo("t14", day=1, skill="1.3", sec=3, title="Makeover battle: rebuild 3 bad slides", tool="PowerPoint, with Copilot if you like", files=[FILE_BAD], kind="task", hands_on=True, minutes=17, solo="teams of 4",
  setup=[f"Download {FILE_BAD}: a wall of bullets, a cluttered chart and a topic title.", "For each slide: write a full-sentence headline, cut what does not support it, show one picture or chart.",
         "Rebuild the slides in PowerPoint.", "Leave your best slide full screen on one laptop for the gallery vote."],
- prompts=[("Optional: ask Claude for headline ideas", "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]")],
+ prompts=[("Optional: ask Copilot for headline ideas", "Here is the text of a slide. Suggest 3 full-sentence headlines, under 12 words each, that state the main finding. Then list which lines I can cut. Slide text: [paste the slide text]")],
  expected="Three rebuilt slides with headlines like: " + "; ".join(f"“{h}”" for _a, _b, _c, h in D.BAD_SLIDES) + ".",
  say="Use the evidence, not taste: one message, a headline that says it, less text.",
  point="One message per slide, stated in the title.",
@@ -147,8 +147,8 @@ demo("d15", day=1, skill="1.4", sec=4, title="Claude finds the storyline in a re
          "reco": ["<b>Answer first:</b> slide 1 is the main message.", "<b>Every title is a finding</b>, not a topic.", "<b>Check:</b> every number is in the report. Delete what is not."],
          "control": "Read the titles alone. Check every number against the report."})
 
-demo("t15", day=1, skill="1.4", sec=4, title="Build your storyline before any slide", tool="Claude", files=[FILE_REPORT, FILE_STORY], kind="task", hands_on=True, minutes=25, solo="on your own",
- setup=["Download the branch report, or use your own material in a bank-approved tool.", "In claude.ai, open a new chat, attach the file, paste the storyline prompt. Change the reader and decision.",
+demo("t15", day=1, skill="1.4", sec=4, title="Build your storyline before any slide", tool="Copilot, or Claude if your account is ready", files=[FILE_REPORT, FILE_STORY], kind="task", hands_on=True, minutes=25, solo="on your own",
+ setup=["Download the branch report, or use your own material in a bank-approved tool.", "Open Copilot Chat (in PowerPoint, Word or the Microsoft 365 app), attach the file and paste the storyline prompt. Change the reader and decision. If your Claude account is ready, you can use claude.ai instead.",
         "Edit the titles yourself until they tell the story with no slides.", "Swap with a partner: they read only your titles and retell your story."],
  prompts=[("Storyline prompt", joined(STORY_P)),
           ("Test the gaps", "Read my storyline as the area manager. What would you ask after slide 3? Which title is not supported by the report?")],
@@ -162,24 +162,24 @@ demo("t15", day=1, skill="1.4", sec=4, title="Build your storyline before any sl
  fallback=f"Anyone stuck starts from {FILE_STORY} and adapts it.",
  hint="Write the ask first, then the main message, then only the evidence that leads there.")
 
-demo("d16", day=1, skill="1.5", sec=5, title="The same brief in three tools", tool="PowerPoint with Copilot · Claude · Gamma", files=[FILE_BRIEF], kind="player",
+demo("d16", day=1, skill="1.5", sec=5, title="The same brief in three tools", tool="PowerPoint with Copilot · Gamma · Claude", files=[FILE_BRIEF], kind="player",
  setup=[f"[T] Before class, run the brief prompt in all three tools with {FILE_BRIEF}. Keep the three results open in three tabs.", "[T] Show each result for 1 minute."],
  prompts=[("Brief prompt (all three tools)", joined(BRIEF_P))],
- expected="PowerPoint with Copilot: on template, generic titles. Claude: the strongest storyline and titles, plain design. Gamma: the most polished look, some invented images, export loses some styling.",
+ expected="PowerPoint with Copilot: on template, generic titles. Gamma: the most polished look, some invented images, export loses some styling. Claude: the strongest storyline and titles, plain design.",
  say="Same brief, three tools. Look for what each one does best, and what you would have to fix.",
  point="Pick the tool for the job: thinking, template, or visual speed.",
  backup=[tbl(TOOL_TABLE[0], TOOL_TABLE[1:])],
  fallback="Show the backup table and the three saved results.",
  hint="Score each draft on speed, quality, brand control, editing and data safety.",
- player={"parts": BRIEF_P, "table": TOOL_TABLE, "best": 2,
-         "reco": ["<b>PowerPoint with Copilot:</b> template and data stay in the bank.", "<b>Claude:</b> the thinking, the titles, the hard questions.", "<b>Gamma:</b> visual speed, then check the export."],
+ player={"parts": BRIEF_P, "table": TOOL_TABLE, "best": 3,
+         "reco": ["<b>PowerPoint with Copilot:</b> template and data stay in the bank.", "<b>Gamma:</b> visual speed, then check the export.", "<b>Claude:</b> the thinking, the titles, the hard questions."],
          "control": "Choose the tool for the job. Check every fact against the brief."})
 
 demo("t16", day=1, skill="1.5", sec=5, title="Tool face-off: three teams, one brief", tool="Your team's tool", files=[FILE_BRIEF], kind="task", hands_on=True, minutes=20, solo="three teams of about 7",
- setup=[f"Download {FILE_BRIEF}. Your team gets one tool: PowerPoint with Copilot, Claude or Gamma.", "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
+ setup=[f"Download {FILE_BRIEF}. Your team gets one tool: PowerPoint with Copilot, Gamma or Claude.", "Build the 5-slide deck in 20 minutes. One person drives, the others check facts and design.",
         "Prepare a 3-minute demo: show the deck, then say honestly what the tool did well and badly.", "After the demos, score every tool on the scorecard."],
  prompts=[("Brief prompt", joined(BRIEF_P))],
- expected="Three 5-slide drafts and a room scorecard. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety.",
+ expected="Three 5-slide drafts and a room scorecard. Typical result: PowerPoint with Copilot wins template and data safety, Gamma wins speed and look, Claude wins storyline and titles.",
  say="Be honest in your demo. The weaknesses are the useful part.",
  point="No tool wins everything. You choose by the job and the data.",
  backup=[tbl(TOOL_TABLE[0], TOOL_TABLE[1:])],
@@ -359,7 +359,7 @@ LEVELS = {
          ("Boss", "Find the one number that changes the story, and build slide 1 around it.")],
  "t14": [("Spicy", "Turn the cluttered 17-bar chart into one clean chart with one highlighted point."),
          ("Boss", "Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better.")],
- "t15": [("Spicy", "Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines."),
+ "t15": [("Spicy", "Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines."),
          ("Boss", "Make a 3-slide version for the CEO, who has only 2 minutes.")],
  "t16": [("Spicy", "Fix the 2 weakest slides yourself. Note what the tool got wrong."),
          ("Boss", "Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do.")],

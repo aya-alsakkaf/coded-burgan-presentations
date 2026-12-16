@@ -13,14 +13,14 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 
 | Time | Min | Block | What happens |
 |---|---|---|---|
-| 08:00-08:10 | 10 | Welcome and tool check | Sign in to PowerPoint, Claude and Gamma |
+| 08:00-08:10 | 10 | Welcome and tool check | Open PowerPoint and Gamma. Claude comes later in the day |
 | 08:10-08:20 | 10 | Pre-MAP test | 10 minutes. Scan the QR code. It also checks your laptop |
 | 08:20-09:05 | 45 | Block 1 · AI basics and the 15-minute deck | What AI, generative AI and LLMs are · A vague ask and a briefed ask · Task 1.1 · an AI deck in 90 seconds |
 | 09:05-09:55 | 50 | Block 2 · What science says makes a good slide | Myth or fact, the Columbia slide, Mayer's rules · Task 1.3 |
 | 09:55-10:10 | 15 | Break |  |
 | 10:10-11:15 | 65 | Block 3 · Story before slides | Answer first and SCQA · Task 1.4 |
 | 11:15-11:40 | 25 | Lunch and Dhuhr break |  |
-| 11:40-12:50 | 70 | Block 4 · Tool face-off | PowerPoint with Copilot, Claude and Gamma · Task 1.5 |
+| 11:40-12:50 | 70 | Block 4 · Tool face-off | PowerPoint with Copilot, Gamma and Claude · Task 1.5 |
 | 12:50-13:25 | 35 | Block 5 · Build sprint | One chart, one message · Task 1.6 |
 | 13:25-13:50 | 25 | Block 6 · Safe AI use in a bank | Green, amber, red, now that you know the tools · Task 1.7 |
 | 13:50-14:00 | 10 | Wrap and the hook for Day 2 | Gallery vote on the strongest slide |
@@ -30,8 +30,8 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 | Task | Title | Tool | Minutes | Grouping | Spicy | Boss |
 |---|---|---|---|---|---|---|
 | 1.1 | Plan a deck without AI in 12 minutes | A blank PowerPoint deck, no AI | 12 | on your own | Write the one sentence Noura must remember after the meeting. | Find the one number that changes the story, and build slide 1 around it. |
-| 1.3 | Makeover battle: rebuild 3 bad slides | PowerPoint, with Claude if you like | 17 | teams of 4 | Turn the cluttered 17-bar chart into one clean chart with one highlighted point. | Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better. |
-| 1.4 | Build your storyline before any slide | Claude | 25 | on your own | Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. | Make a 3-slide version for the CEO, who has only 2 minutes. |
+| 1.3 | Makeover battle: rebuild 3 bad slides | PowerPoint, with Copilot if you like | 17 | teams of 4 | Turn the cluttered 17-bar chart into one clean chart with one highlighted point. | Rebuild the same 3 slides in a second tool. Write 2 lines: which tool was faster, and which result was better. |
+| 1.4 | Build your storyline before any slide | Copilot, or Claude if your account is ready | 25 | on your own | Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. | Make a 3-slide version for the CEO, who has only 2 minutes. |
 | 1.5 | Tool face-off: three teams, one brief | Your team's tool | 20 | three teams of about 7 | Fix the 2 weakest slides yourself. Note what the tool got wrong. | Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. |
 | 1.6 | Build deck v1 | Your chosen tool | 27 | on your own | Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. | Add a 3-slide appendix that answers the 3 hardest questions Noura could ask. |
 | 1.7 | Make a memo safe before AI sees it | Word, no AI | 8 | on your own | Label each of the 7 items green, amber or red, and write why in a few words. | Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. |
@@ -42,7 +42,7 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 |---|---|---|---|
 | 1 | Fix the AI first draft | PowerPoint | 10 |
 | 2 | Headline drill: 8 titles in 8 minutes | PowerPoint or Word | 8 |
-| 3 | Brief it three ways | Claude | 12 |
+| 3 | Brief it three ways | Copilot or Claude | 12 |
 | 4 | Chart makeover from the KPI file | Excel or PowerPoint | 12 |
 
 **Outcomes**

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16
+- Tool order is now PowerPoint with Copilot, then Gamma, then Claude, on every page, deck, table and lab card. Participants open only PowerPoint and Gamma at 08:00. Task 1.3 and Task 1.4 use Copilot (Claude if the account is ready). The Claude team signs in at Block 4.
+- AI circles slide: new speaker note. Everything inside the big circle is AI; LLMs like ChatGPT and Claude are the most specific kind, in the middle.
+
 ## 2026-12-15
 - The lab page now holds only the trainee tasks. Demos stay on the staff runbook and in the decks (engine patch 3, approved by Aya). Task 1.6 now carries its chart prompt on the card.
 - liwan-ai-first-draft.pptx redrawn to look like a real AI tool made it: dark gradient, cards, icons, big numbers, a styled pie. Same file name, same 4 planted mistakes.

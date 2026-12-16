@@ -22,7 +22,7 @@ FLOW = {
 }
 COVER_NOTES = {
  1: N(do="Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series.",
-      more=["Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets.", "Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now."],
+      more=["Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets.", "Tool check: every laptop opens PowerPoint and gamma.app. Anyone new to Gamma creates a free account now. Claude comes later (accounts may still be in setup)."],
       say="By 2 pm today you will have a first deck you are proud of.", silent="ask who presented something at work this month."),
  2: N(do="Welcome back. Check that every laptop has deck v1 open.", more=["Today ends with the showcase: everyone presents for 3 minutes.", "The callback comes after the day plan: a one-line recap, then the one-line ask."],
       say="Yesterday you built a deck. Today you make a room act on it.", silent="ask one person to read their slide 1 title aloud."),
@@ -75,8 +75,8 @@ BINGO_HTML = '<div class="lw-bingo">' + "".join(f'<button type="button">{t}</but
 # ------------------------------------------------------------------ Day 1 · From raw material to a first draft
 def day1():
     opener = [
-        listslide("b0tools", "open", "Welcome · tool check", f"Three tools open {HL('before we start.')}",
-             ["<b>PowerPoint:</b> open a blank deck. Look for the Copilot button.", "<b>Claude:</b> open claude.ai and sign in.", "<b>Gamma:</b> open gamma.app and create a free account.", "<b>The site:</b> open today's lab page. Use only the Liwan files until Block 6."],
+        listslide("b0tools", "open", "Welcome · tool check", f"Two tools open {HL('before we start.')}",
+             ["<b>PowerPoint:</b> open a blank deck. Look for the Copilot button.", "<b>Gamma:</b> open gamma.app and create a free account.", "<b>Claude:</b> later today. We tell you when to sign in.", "<b>The site:</b> open today's lab page. Use only the Liwan files until Block 6."],
              "Raise your hand if one does not open.", n=N(do="Walk the room while people sign in. Note who has no Copilot button.", expect="Some laptops block one tool.", fallback="People with a blocked tool pair with a neighbor.", time="08:00-08:08")),
         rule("b0worst", "open", "Welcome · 08:00", f"The worst slide you ever {HL('sat through.')}",
              "Think of one. What made it so bad?", n=N(do="Ask five people to call out one word each. Write the words on the board.", expect="Too much text, tiny charts, read aloud, no point.", silent="Give your own worst slide in one sentence.", time="2 min"))
@@ -93,12 +93,12 @@ def day1():
     s.append(cards3("b1aiex", "b1", "Block 1 · AI basics", f"You already use AI {HL('every day.')}",
         [("Recognize", "Face unlock and cheque scanning", "It matches a new image to patterns it learned.", "Classic AI"),
          ("Predict", "Card fraud alerts", "It flags a payment that does not fit your usual pattern.", "Machine learning"),
-         ("Create", "Claude, Copilot and Gamma", "They write new text, slides and images from your request.", "Generative AI")],
+         ("Create", "Copilot, Gamma and Claude", "They write new text, slides and images from your request.", "Generative AI")],
         "The first two choose an answer. The third makes something new.",
         n=N(do="Ask who got a fraud text from their bank. That was AI.", expect="Most hands go up.", silent="Point at the last card: that is today's subject.", time="2 min")))
     s.append(picture("b1ailayers", "b1", "Block 1 · AI basics", f"Four words, {HL('one inside the other.')}", "",
         "Each circle sits inside the one before it.", V.LAYERS_SVG, wide=True,
-        n=N(do="Point at each circle, from the outside in.", expect="People mix up AI and generative AI. That is the point of this slide.", time="2 min")))
+        n=N(do="Point at each circle, from the outside in.", say="Everything inside the big circle is AI. Large language models like ChatGPT and Claude are the most specific kind, right in the middle.", expect="People mix up AI and generative AI. That is the point of this slide.", time="2 min")))
     s.append(llmslide("b1llm", "b1", "Block 1 · AI basics · how an LLM writes", f"It writes by guessing {HL('the next word.')}",
         "At each step, every possible next word gets a score. The model picks one and repeats.", "It predicts <b>likely</b> words. It does not check if they are <b>true</b>.",
         n=N(do="Read the start of the sentence. Let the room choose each word.", more=["Pick grew, then 2%: fluent, and wrong for Salmiya.", "The percentages are illustrative."],
@@ -244,24 +244,24 @@ def day1():
     # Block 4 · Tool face-off
     s.append(story("b5story", "b5", "Block 4 · Tool face-off", "Monday, 11:40",
         f"The Retail committee wants a 5-slide deck on <b>{D.DIGI['name']}</b>, a small digital branch. Three colleagues build it in three tools. <b>Who wins?</b>",
-        f"No tool wins everything. {HL('Choose by the job.')}", "Choose between PowerPoint with Copilot, Claude and Gamma, and explain why.",
+        f"No tool wins everything. {HL('Choose by the job.')}", "Choose between PowerPoint with Copilot, Gamma and Claude, and explain why.",
         n=N(do="Form three teams of about 7. Name a driver in each.", expect="People ask which tool is best.", silent="Assign the teams by table.", time="11:40-12:50")))
     s.append(tslide("b5three", "b5", "Block 4 · three tools", f"Three tools, {HL('three strengths.')}", CD.TOOL_TABLE[0], [[f"<b>{r[0]}</b>"] + r[1:] for r in CD.TOOL_TABLE[1:]],
         "Check every fact in every tool.", cls="tight",
-        n=N(do="Read the Best at row only. Teams discover the weaknesses themselves.", more=["Copilot needs a license; Claude for PowerPoint needs a paid plan; Gamma's free plan adds a badge to exports."], silent="Ask who has used each tool.")))
+        n=N(do="Read the Best at row only. Teams discover the weaknesses themselves.", more=["Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan.", "Claude team: sign in to claude.ai now with the accounts you were given."], silent="Ask who has used each tool.")))
     s.append(player("b5pp", "b5", "d16"))
     s.append(task("b5task", "b5", "t16"))
     s.append(timer_slide("b5demos", "b5", "Block 4 · team demos", f"Three minutes each. {HL('Be honest.')}",
         "Show your deck. Then say one thing the tool did well and one thing you had to fix.", 10,
-        n=N(do="Run the timer per team. Stop at 3 minutes.", expect="Gamma looks best, Claude reads best, Copilot fits the template.", say="The weaknesses are the useful part.")))
+        n=N(do="Run the timer per team. Stop at 3 minutes.", expect="Copilot fits the template, Gamma looks best, Claude reads best.", say="The weaknesses are the useful part.")))
     s.append(tslide("b5score", "b5", "Block 4 · the scorecard", f"Score every tool {HL('on five things.')}", ["Criterion", "The question"],
         [["<b>Speed</b>", "How fast to a usable draft?"], ["<b>Quality</b>", "Are the titles findings, and are the facts right?"], ["<b>Brand control</b>", "Can it use the bank's template?"],
          ["<b>Editing</b>", "How easy to change one slide?"], ["<b>Data safety</b>", "Where does the material go?"]],
         "Vote 1 to 5 on each. Data safety can veto.", cls="tight",
         n=N(do="Vote by hands for each tool and criterion. Write the totals on the board.", expect="No tool wins all five.", silent="Start the vote with data safety.", time="10 min")))
     s.append(listslide("b5facts", "b5", "Block 4 · know before you choose", f"Four facts {HL('that decide the tool.')}",
-        ["<b>Copilot in PowerPoint</b> needs a Microsoft 365 Copilot license. It can start from the bank's template and a Word file.", "<b>Claude for PowerPoint</b> is an add-in for paid Claude plans only.",
-         "<b>Gamma's free plan</b> adds a Made by Gamma badge to exports.", "<b>Gamma's PowerPoint export</b> has a blank slide master: some styling falls back."],
+        ["<b>Copilot in PowerPoint</b> needs a Microsoft 365 Copilot license. It can start from the bank's template and a Word file.", "<b>Gamma's free plan</b> adds a Made by Gamma badge to exports.",
+         "<b>Gamma's PowerPoint export</b> has a blank slide master: some styling falls back.", "<b>Claude for PowerPoint</b> is an add-in for paid Claude plans only."],
         "Check the license and the policy before you choose.",
         n=N(do="Read each fact. Ask which one changes their choice at the bank.", expect="The license and the policy.", more=["Sources: Microsoft Support, Claude docs, Gamma Help Center (links on the cheat sheet)."], silent="Ask: who has a Copilot license today?")))
     s.append(timer_slide("b5own", "b5", "Block 4 · your own draft", f"Pick your tool. {HL('Start your deck.')}",

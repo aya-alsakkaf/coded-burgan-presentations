@@ -7,13 +7,13 @@
 "fallback": null,
 "more": [
 "Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets.",
-"Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now."
+"Tool check: every laptop opens PowerPoint and gamma.app. Anyone new to Gamma creates a free account now. Claude comes later (accounts may still be in setup)."
 ],
 "time": "08:00 · cover",
 "t": "open",
 "k": "cover",
 "h": "Cover: welcome",
-"flat": "08:00 · cover. · Do: Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series. · Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets. · Tool check: every laptop opens PowerPoint, claude.ai and gamma.app. Anyone new to Gamma creates a free account now. · If the room is silent: ask who presented something at work this month. · Say: “By 2 pm today you will have a first deck you are proud of.”"
+"flat": "08:00 · cover. · Do: Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series. · Housekeeping: break at 09:55, lunch and Dhuhr at 11:15. Prayer room and toilets. · Tool check: every laptop opens PowerPoint and gamma.app. Anyone new to Gamma creates a free account now. Claude comes later (accounts may still be in setup). · If the room is silent: ask who presented something at work this month. · Say: “By 2 pm today you will have a first deck you are proud of.”"
 },
 {
 "say": "Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.",
@@ -42,7 +42,7 @@
 "time": "08:00-08:08",
 "t": "open",
 "k": "list",
-"h": "Three tools open before we start.",
+"h": "Two tools open before we start.",
 "flat": "08:00-08:08. · Do: Walk the room while people sign in. Note who has no Copilot button. · Expect: Some laptops block one tool. · Fallback: People with a blocked tool pair with a neighbor."
 },
 {
@@ -124,7 +124,7 @@
 "flat": "2 min. · Do: Ask who got a fraud text from their bank. That was AI. · Expect: Most hands go up. · If the room is silent: Point at the last card: that is today's subject."
 },
 {
-"say": null,
+"say": "Everything inside the big circle is AI. Large language models like ChatGPT and Claude are the most specific kind, right in the middle.",
 "do": "Point at each circle, from the outside in.",
 "expect": "People mix up AI and generative AI. That is the point of this slide.",
 "silent": null,
@@ -134,7 +134,7 @@
 "t": "b1",
 "k": "scene",
 "h": "Four words, one inside the other.",
-"flat": "2 min. · Do: Point at each circle, from the outside in. · Expect: People mix up AI and generative AI. That is the point of this slide."
+"flat": "2 min. · Do: Point at each circle, from the outside in. · Expect: People mix up AI and generative AI. That is the point of this slide. · Say: “Everything inside the big circle is AI. Large language models like ChatGPT and Claude are the most specific kind, right in the middle.”"
 },
 {
 "say": "It does not look facts up when it writes. It predicts. Keep this in mind for the whole day.",
@@ -644,13 +644,13 @@
 "fallback": "Anyone stuck starts from liwan-storyline-sample.docx and adapts it.",
 "more": [
 "Give the hint at about 8 min.",
-"Fast finishers: Spicy: Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes."
+"Fast finishers: Spicy: Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes."
 ],
 "time": "25 min work, then share",
 "t": "b4",
 "k": "task",
 "h": "Your turn 1.4: Build your storyline before any slide (25 min, on your own)",
-"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone. · Give the hint at about 8 min. · Fast finishers: Spicy: Start a new chat. Ask Claude to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes. · Fallback: Anyone stuck starts from liwan-storyline-sample.docx and adapts it. · Say: “If your partner cannot retell it from the titles, the deck will not work either.”"
+"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone. · Give the hint at about 8 min. · Fast finishers: Spicy: Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes. · Fallback: Anyone stuck starts from liwan-storyline-sample.docx and adapts it. · Say: “If your partner cannot retell it from the titles, the deck will not work either.”"
 },
 {
 "say": null,
@@ -698,18 +698,19 @@
 "silent": "Ask who has used each tool.",
 "fallback": null,
 "more": [
-"Copilot needs a license; Claude for PowerPoint needs a paid plan; Gamma's free plan adds a badge to exports."
+"Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan.",
+"Claude team: sign in to claude.ai now with the accounts you were given."
 ],
 "time": null,
 "t": "b5",
 "k": "table",
 "h": "Three tools, three strengths.",
-"flat": "Do: Read the Best at row only. Teams discover the weaknesses themselves. · Copilot needs a license; Claude for PowerPoint needs a paid plan; Gamma's free plan adds a badge to exports. · If the room is silent: Ask who has used each tool."
+"flat": "Do: Read the Best at row only. Teams discover the weaknesses themselves. · Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan. · Claude team: sign in to claude.ai now with the accounts you were given. · If the room is silent: Ask who has used each tool."
 },
 {
 "say": "Same brief, three tools. Look for what each one does best, and what you would have to fix.",
 "do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
-"expect": "PowerPoint with Copilot: on template, generic titles. Claude: the strongest storyline and titles, plain design. Gamma: the most polished look, some invented images, export loses some styling.",
+"expect": "PowerPoint with Copilot: on template, generic titles. Gamma: the most polished look, some invented images, export loses some styling. Claude: the strongest storyline and titles, plain design.",
 "silent": null,
 "fallback": "Show the backup table and the three saved results.",
 "more": [
@@ -719,12 +720,12 @@
 "t": "b5",
 "k": "player",
 "h": "Prompt playback, Demo 1.5: The same brief in three tools",
-"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: PowerPoint with Copilot: on template, generic titles. Claude: the strongest storyline and titles, plain design. Gamma: the most polished look, some invented images, export loses some styling. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup table and the three saved results. · Say: “Same brief, three tools. Look for what each one does best, and what you would have to fix.”"
+"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: PowerPoint with Copilot: on template, generic titles. Gamma: the most polished look, some invented images, export loses some styling. Claude: the strongest storyline and titles, plain design. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup table and the three saved results. · Say: “Same brief, three tools. Look for what each one does best, and what you would have to fix.”"
 },
 {
 "say": "Be honest in your demo. The weaknesses are the useful part.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "Three 5-slide drafts and a room scorecard. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety.",
+"expect": "Three 5-slide drafts and a room scorecard. Typical result: PowerPoint with Copilot wins template and data safety, Gamma wins speed and look, Claude wins storyline and titles.",
 "silent": null,
 "fallback": "If a tool is blocked, that team works from the trainer's saved result and critiques it.",
 "more": [
@@ -735,12 +736,12 @@
 "t": "b5",
 "k": "task",
 "h": "Your turn 1.5: Tool face-off: three teams, one brief (20 min, three teams of about 7)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Three 5-slide drafts and a room scorecard. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety. · Give the hint at about 6 min. · Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. · Fallback: If a tool is blocked, that team works from the trainer's saved result and critiques it. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
+"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Three 5-slide drafts and a room scorecard. Typical result: PowerPoint with Copilot wins template and data safety, Gamma wins speed and look, Claude wins storyline and titles. · Give the hint at about 6 min. · Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. · Fallback: If a tool is blocked, that team works from the trainer's saved result and critiques it. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
 },
 {
 "say": "The weaknesses are the useful part.",
 "do": "Run the timer per team. Stop at 3 minutes.",
-"expect": "Gamma looks best, Claude reads best, Copilot fits the template.",
+"expect": "Copilot fits the template, Gamma looks best, Claude reads best.",
 "silent": null,
 "fallback": null,
 "more": [],
@@ -748,7 +749,7 @@
 "t": "b5",
 "k": "timer",
 "h": "Three minutes each. Be honest.",
-"flat": "10 min. · Do: Run the timer per team. Stop at 3 minutes. · Expect: Gamma looks best, Claude reads best, Copilot fits the template. · Say: “The weaknesses are the useful part.”"
+"flat": "10 min. · Do: Run the timer per team. Stop at 3 minutes. · Expect: Copilot fits the template, Gamma looks best, Claude reads best. · Say: “The weaknesses are the useful part.”"
 },
 {
 "say": null,
