@@ -324,6 +324,14 @@ EXTRAS = {
                          "Likely questions: how the break-even was worked out (NOT IN MEMO), what the cashback costs (NOT IN MEMO), and what happens if the regulator says no.",
                          f"Good answers quote the memo: {D.WALLET['users_y1']:,} users in year 1, the pilot with {D.WALLET['pilot']}."])]}],
 }
+# Round 2 for every lab task (Aya, 2026-12-16): same skill, new goal and audience. Listed first in each day's extras.
+import rounds as _R
+from content_demos import DEMOS as _DM
+for _d, _rs in _R.ROUNDS.items():
+    EXTRAS[_d] = [dict((k, v) for k, v in r.items() if k != "task") for r in _rs] + EXTRAS[_d]
+    for r in _rs:
+        _DM[r["task"]]["levels"] = list(_DM[r["task"]]["levels"]) + [("Round 2", f"A new goal on the same skill: Exercise {r['n']} at the end of this page.")]
+assert all(len(v["levels"]) == 3 for v in _DM.values() if v.get("hands_on")), "every task has Spicy, Boss and Round 2"
 
 # ------------------------------------------------------------------ portal surveys (bilingual; the only Arabic in the workshop)
 CLIENT_AR = "بنك برقان"

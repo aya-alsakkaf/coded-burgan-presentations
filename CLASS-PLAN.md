@@ -40,6 +40,12 @@ Artifact: Deck v1: 8 to 10 slides with headline titles and one data slide
 
 | # | Title | Tool | Minutes |
 |---|---|---|---|
+| 1.1 · Round 2 | Same report, a different room: the branch staff | A blank PowerPoint deck, no AI | 10 |
+| 1.3 · Round 2 | From a staff slide to a customer screen | PowerPoint, with Copilot if you like | 12 |
+| 1.4 · Round 2 | A storyline for a yes or no decision | Copilot, or Claude if your account is ready | 15 |
+| 1.5 · Round 2 | Swap tools: one slide, a new judge | A tool your team did not use | 12 |
+| 1.6 · Round 2 | One slide the CEO can read alone | Your chosen tool | 15 |
+| 1.7 · Round 2 | Clean a message before you ask AI | Word or Notepad, no AI | 8 |
 | 1 | Fix the AI first draft | PowerPoint | 10 |
 | 2 | Headline drill: 8 titles in 8 minutes | PowerPoint or Word | 8 |
 | 3 | Brief it three ways | Copilot or Claude | 12 |
@@ -86,6 +92,10 @@ Artifact: Your finished deck, presented in the final showcase
 
 | # | Title | Tool | Minutes |
 |---|---|---|---|
+| 2.1 · Round 2 | Hot seat: the branch team asks | Claude + a partner | 15 |
+| 2.2 · Round 2 | A hook and a close for the wallet | Claude | 12 |
+| 2.3 · Round 2 | Trio round with an interruption | Your deck and a timer | 15 |
+| 2.4 · Round 2 | Cold brief 2: the board version | Any tool | 15 |
 | 5 | Audience switch: the branch staff version | Claude or your deck tool | 12 |
 | 6 | Objection drill | Claude | 12 |
 | 7 | The 60-second version | Your deck and a timer | 8 |
