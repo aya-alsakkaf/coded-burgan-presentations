@@ -71,11 +71,12 @@ Artifact: Your final project: a short talk on a famous banking story
 | 08:50-09:30 | 40 | Block 2 · Meet Claude | The same brief, a different strength · Task 2.2 |
 | 09:30-10:00 | 30 | Block 3 · Know your data and chart it | Which chart for which job · Task 2.3 |
 | 10:00-10:15 | 15 | Break |  |
-| 10:15-10:45 | 30 | Block 4 · Know your audience | Simulate a skeptical CFO with AI · Task 2.4 |
-| 10:45-11:10 | 25 | Block 5 · Openings and closes | A hook first, an ask and a date last · Task 2.5 |
-| 11:10-11:30 | 20 | Block 6 · Safe AI use in a bank | Green, amber, red · Task 2.6 |
+| 10:15-10:35 | 20 | Block 4 · Know your audience | Simulate a skeptical CFO with AI (demo) |
+| 10:35-10:45 | 10 | Block 5 · Openings and closes | A hook first, an ask and a date last |
+| 10:45-10:55 | 10 | Block 6 · Safe AI use in a bank | Green, amber, red |
+| 10:55-11:30 | 35 | Block 7 · Your final project | A famous banking story, in the tool you pick · Task 2.7 |
 | 11:30-11:50 | 20 | Dhuhr break |  |
-| 11:50-12:45 | 55 | Block 7 · Your final project | A famous banking story, in the tool you pick · Task 2.7 |
+| 11:50-12:45 | 55 | Final project, continued | Test it with the CFO prompt, add a hook and a close |
 | 12:45-13:40 | 55 | Final showcase | One presenter per story: 2.5 minutes, then 1 minute of feedback |
 | 13:40-13:50 | 10 | Post-MAP test | Scan the QR code |
 | 13:50-14:00 | 10 | Final survey and close | The second QR code, awards and your workflow |
@@ -90,7 +91,7 @@ Artifact: Your final project: a short talk on a famous banking story
 | 2.4 | Hot seat: answer the CFO | Claude + a partner | 15 | in pairs | Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. | Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. |
 | 2.5 | Rewrite your opening and your close | Claude | 10 | on your own | Write the first 20 words you will say. Then cut them to 12. | Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. |
 | 2.6 | Make a memo safe before AI sees it | Word, no AI | 8 | on your own | Label each of the 7 items green, amber or red, and write why in a few words. | Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. |
-| 2.7 | Final project: tell a famous banking story | The tool you pick: PowerPoint, Gamma or Claude | 45 | on your own | Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. | Add one slide: what this story means for a bank in the Gulf today, with one action and a date. |
+| 2.7 | Final project: tell a famous banking story | The tool you pick: PowerPoint, Gamma or Claude | 90 | on your own | Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. | Add one slide: what this story means for a bank in the Gulf today, with one action and a date. |
 
 **Extra exercises** (lab page, for fast finishers)
 
@@ -111,7 +112,7 @@ Artifact: Your final project: a short talk on a famous banking story
 
 ## Slides
 
-Day 1: 72 slides · Day 2: 49 slides.
+Day 1: 72 slides · Day 2: 44 slides.
 
 ## MAP test
 

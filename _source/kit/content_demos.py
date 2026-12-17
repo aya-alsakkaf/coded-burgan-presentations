@@ -483,8 +483,10 @@ DEMOS["u18"] = dict(_copy.deepcopy(DEMOS["u17"]), skill="2.3", card="Task 2.3", 
  backup=[("p", "Salmiya fell from 33.5 to 29.5 (KWD million) between June and September. Every other branch grew.")],
  answer=[("h", "What good looks like"), ("ul", ["A line or bar chart with Salmiya highlighted and the other branches gray.", "The title states the finding.", "33.5 and 29.5 match the file."])],
  deliverable="One chart with a title that states the point.", fallback="Anyone stuck builds the chart in Excel from the file.", hint="Find the point first. Then pick the chart.")
-DEMOS["u17"].update(skill="2.7", card="Task 2.7", sec=16, tool="The tool you pick: PowerPoint, Gamma or Claude", minutes=45)
+DEMOS["u17"].update(skill="2.7", card="Task 2.7", sec=16, tool="The tool you pick: PowerPoint, Gamma or Claude", minutes=90)
 DEMOS["u17"]["setup"] = [x.replace("Build 6 to 8 slides in any tool", "Build 6 to 8 slides in the tool you pick") for x in DEMOS["u17"]["setup"]]
+# More project time (Aya, 2026-12-17 08:03): the CFO test and the hook and close happen inside the project.
+DEMOS["u17"]["setup"] = DEMOS["u17"]["setup"][:3] + ["Check every number in two sources. Then run the CFO prompt from Task 2.4 on your deck.", "Write a hook for slide 1 and a close with one action and a date."]
 DEMOS["e15"].update(sec=13); DEMOS["e17"].update(sec=14)
 for _k in ("e0", "u15"): DEMOS.pop(_k)
 # The Day 2 cards that stay, renumbered and shortened

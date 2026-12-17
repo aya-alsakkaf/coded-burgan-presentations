@@ -263,11 +263,11 @@
 "silent": "Ask what a board asks that a team does not.",
 "fallback": null,
 "more": [],
-"time": "10:15-10:45",
+"time": "10:15-10:35",
 "t": "c1",
 "k": "story",
 "h": "Block 4 · Know your audience",
-"flat": "10:15-10:45. · Do: Ask: who presents the same deck to different groups? · Expect: Most people. · If the room is silent: Ask what a board asks that a team does not."
+"flat": "10:15-10:35. · Do: Ask: who presents the same deck to different groups? · Expect: Most people. · If the room is silent: Ask what a board asks that a team does not."
 },
 {
 "say": "Ask the same of your audience: who are they, and what must they decide?",
@@ -311,33 +311,17 @@
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: Five hard questions on the source of the numbers, the cost, the downside, the timing and the owner, each linked to a slide. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup questions on the screen. · Say: “Better to hear these questions from Claude today than from the CFO tomorrow.”"
 },
 {
-"say": "Short answers win. If you need a long answer, the slide is missing something.",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "Each person fixes 3 slides and has 5 short answers ready.",
-"silent": null,
-"fallback": "Anyone without deck v1 uses liwan-deck-v1-sample.pptx.",
-"more": [
-"Give the hint at about 5 min.",
-"Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Round 2: Hot seat: the branch team asks: a new goal on the same skill. The steps are in the Round 2 box below."
-],
-"time": "15 min work, then share",
-"t": "c1",
-"k": "task",
-"h": "Your turn 2.4: Hot seat: answer the CFO (15 min, in pairs)",
-"flat": "15 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Each person fixes 3 slides and has 5 short answers ready. · Give the hint at about 5 min. · Fast finishers: Spicy: Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. · Boss: Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. · Round 2: Hot seat: the branch team asks: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone without deck v1 uses liwan-deck-v1-sample.pptx. · Say: “Short answers win. If you need a long answer, the slide is missing something.”"
-},
-{
 "say": null,
 "do": "Ask: what do you do when a talk starts like that?",
 "expect": "Check the phone.",
 "silent": "Admit you do it too.",
 "fallback": null,
 "more": [],
-"time": "10:45-11:10",
+"time": "10:35-10:45",
 "t": "c2",
 "k": "story",
 "h": "Block 5 · Openings and closes",
-"flat": "10:45-11:10. · Do: Ask: what do you do when a talk starts like that? · Expect: Check the phone. · If the room is silent: Admit you do it too."
+"flat": "10:35-10:45. · Do: Ask: what do you do when a talk starts like that? · Expect: Check the phone. · If the room is silent: Admit you do it too."
 },
 {
 "say": null,
@@ -353,37 +337,6 @@
 "k": "scene",
 "h": "The middle fades.",
 "flat": "Do: Trace the curve with your hand. Ask: where does your usual summary slide sit? · Expect: At the end, where the ask should be. · This is the primacy and recency effect. · If the room is silent: Point at the right end of the curve: that is where the ask goes."
-},
-{
-"say": "Claude gives you options. You pick the one you can say with conviction.",
-"do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
-"expect": "Three hooks: a number, a question and a short customer story with no names.",
-"silent": null,
-"fallback": "Show the backup hooks.",
-"more": [
-"This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words."
-],
-"time": "3 to 4 min",
-"t": "c2",
-"k": "player",
-"h": "Prompt playback, Demo 2.5: Three hooks from Claude",
-"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: Three hooks: a number, a question and a short customer story with no names. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup hooks. · Say: “Claude gives you options. You pick the one you can say with conviction.”"
-},
-{
-"say": "People remember the start and the end best. Spend your effort there.",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.”",
-"silent": null,
-"fallback": "Anyone without their own deck uses the Liwan storyline.",
-"more": [
-"Give the hint at about 3 min.",
-"Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Round 2: A hook and a close for the wallet: a new goal on the same skill. The steps are in the Round 2 box below."
-],
-"time": "10 min work, then share",
-"t": "c2",
-"k": "task",
-"h": "Your turn 2.5: Rewrite your opening and your close (10 min, on your own)",
-"flat": "10 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A hook slide and a closing slide like: “Approve the KWD 45,000 win-back campaign today, so it starts on 4 January 2027.” · Give the hint at about 3 min. · Fast finishers: Spicy: Write the first 20 words you will say. Then cut them to 12. · Boss: Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. · Round 2: A hook and a close for the wallet: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone without their own deck uses the Liwan storyline. · Say: “People remember the start and the end best. Spend your effort there.”"
 },
 {
 "say": null,
@@ -407,11 +360,11 @@
 "more": [
 "You have now used all three tools. Decide what each one may see."
 ],
-"time": "11:10-11:30",
+"time": "10:45-10:55",
 "t": "g6",
 "k": "story",
 "h": "Block 6 · Safe AI use in a bank",
-"flat": "11:10-11:30. · Do: Ask: why did he stop? · Expect: Customer data, a free outside account. · You have now used all three tools. Decide what each one may see. · If the room is silent: Ask what the bank's policy says about customer data."
+"flat": "10:45-10:55. · Do: Ask: why did he stop? · Expect: Customer data, a free outside account. · You have now used all three tools. Decide what each one may see. · If the room is silent: Ask what the bank's policy says about customer data."
 },
 {
 "say": "Every AI tool is a visitor. Decide which room it may enter.",
@@ -453,35 +406,6 @@
 "flat": "4 min. · Do: Read each card aloud. The room calls the answer, then tap the card. · Expect: Green: sample report, own titles, public-topic hooks. Amber: internal update or branch totals in an approved tool. Red: customer complaint with names, salary list, confidential board papers. · Fallback: Read the answers from the backup table. · Say: “Before you paste anything, look at the light.”"
 },
 {
-"say": "The story stays. The person disappears.",
-"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "7 items replaced: Customer name (Mr. Faisal Al-Enezi); Customer name (Mrs. Hessa Al-Kandari); Account number (0412-338871-001); Account number (0412-559204-002); Civil ID (289041501234); Mobile number (+965 9988 7766); Salary (KWD 2,350 a month).",
-"silent": null,
-"fallback": "Pairs who finish early check each other's memo.",
-"more": [
-"Give the hint at about 3 min.",
-"Fast finishers: Spicy: Label each of the 7 items green, amber or red, and write why in a few words. · Boss: Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. · Round 2: Clean a message before you ask AI: a new goal on the same skill. The steps are in the Round 2 box below."
-],
-"time": "8 min work, then share",
-"t": "g6",
-"k": "task",
-"h": "Your turn 2.6: Make a memo safe before AI sees it (8 min, on your own)",
-"flat": "8 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 7 items replaced: Customer name (Mr. Faisal Al-Enezi); Customer name (Mrs. Hessa Al-Kandari); Account number (0412-338871-001); Account number (0412-559204-002); Civil ID (289041501234); Mobile number (+965 9988 7766); Salary (KWD 2,350 a month). · Give the hint at about 3 min. · Fast finishers: Spicy: Label each of the 7 items green, amber or red, and write why in a few words. · Boss: Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. · Round 2: Clean a message before you ask AI: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Pairs who finish early check each other's memo. · Say: “The story stays. The person disappears.”"
-},
-{
-"say": null,
-"do": "Ask who found all seven. Then announce the Dhuhr break until 11:50. After it, the final project.",
-"expect": "Most miss the mobile number or the salary.",
-"silent": "Point at the civil ID line.",
-"fallback": null,
-"more": [],
-"time": "2 min",
-"t": "g6",
-"k": "table",
-"h": "Seven items. All gone.",
-"flat": "2 min. · Do: Ask who found all seven. Then announce the Dhuhr break until 11:50. After it, the final project. · Expect: Most miss the mobile number or the salary. · If the room is silent: Point at the civil ID line."
-},
-{
 "say": "A real story makes a lesson stick. Your job is to find the lesson for a bank today.",
 "do": "Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts.",
 "expect": null,
@@ -490,11 +414,11 @@
 "more": [
 "28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story."
 ],
-"time": "11:50-12:45",
+"time": "10:55-12:45, Dhuhr 11:30-11:50",
 "t": "g7",
 "k": "rule",
 "h": "A real bank. A real lesson.",
-"flat": "11:50-12:45. · Do: Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts. · 28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story. · Say: “A real story makes a lesson stick. Your job is to find the lesson for a bank today.”"
+"flat": "10:55-12:45, Dhuhr 11:30-11:50. · Do: Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts. · 28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story. · Say: “A real story makes a lesson stick. Your job is to find the lesson for a bank today.”"
 },
 {
 "say": null,
@@ -529,14 +453,14 @@
 "silent": null,
 "fallback": "Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead.",
 "more": [
-"Give the hint at about 15 min.",
+"Give the hint at about 30 min.",
 "Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
-"time": "45 min work, then share",
+"time": "90 min work, then share",
 "t": "g7",
 "k": "task",
-"h": "Your turn 2.7: Final project: tell a famous banking story (45 min, on your own)",
-"flat": "45 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources. · Give the hint at about 15 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead. · Say: “Real stories, real numbers. AI will mix up dates and amounts, so you check everything.”"
+"h": "Your turn 2.7: Final project: tell a famous banking story (90 min, on your own)",
+"flat": "90 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources. · Give the hint at about 30 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead. · Say: “Real stories, real numbers. AI will mix up dates and amounts, so you check everything.”"
 },
 {
 "say": "This is what the two days were for.",

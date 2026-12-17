@@ -80,11 +80,12 @@ DAYS = {
                ("08:50-09:30", "Block 2 · Meet Claude", "The same brief, a different strength · Task 2.2"),
                ("09:30-10:00", "Block 3 · Know your data and chart it", "Which chart for which job · Task 2.3"),
                ("10:00-10:15", "Break", ""),
-               ("10:15-10:45", "Block 4 · Know your audience", "Simulate a skeptical CFO with AI · Task 2.4"),
-               ("10:45-11:10", "Block 5 · Openings and closes", "A hook first, an ask and a date last · Task 2.5"),
-               ("11:10-11:30", "Block 6 · Safe AI use in a bank", "Green, amber, red · Task 2.6"),
+               ("10:15-10:35", "Block 4 · Know your audience", "Simulate a skeptical CFO with AI (demo)"),
+               ("10:35-10:45", "Block 5 · Openings and closes", "A hook first, an ask and a date last"),
+               ("10:45-10:55", "Block 6 · Safe AI use in a bank", "Green, amber, red"),
+               ("10:55-11:30", "Block 7 · Your final project", "A famous banking story, in the tool you pick · Task 2.7"),
                ("11:30-11:50", "Dhuhr break", ""),
-               ("11:50-12:45", "Block 7 · Your final project", "A famous banking story, in the tool you pick · Task 2.7"),
+               ("11:50-12:45", "Final project, continued", "Test it with the CFO prompt, add a hook and a close"),
                ("12:45-13:40", "Final showcase", "One presenter per story: 2.5 minutes, then 1 minute of feedback"),
                ("13:40-13:50", "Post-MAP test", "Scan the QR code"),
                ("13:50-14:00", "Final survey and close", "The second QR code, awards and your workflow")],
@@ -184,7 +185,7 @@ MAP_KEY = " · ".join(f"{i} {'abcd'[q['a']]}" for i, q in enumerate(MAP, 1))
 assert MAP_KEY == "1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c", MAP_KEY
 
 # ------------------------------------------------------------------ the approved slide plan (the validator checks the decks against it)
-SLIDES = {1: 72, 2: 49}
+SLIDES = {1: 72, 2: 44}
 
 # ------------------------------------------------------------------ MAP tests and the final survey (CODED portal)
 PORTAL = "https://platform.joincoded.com/sv/"
