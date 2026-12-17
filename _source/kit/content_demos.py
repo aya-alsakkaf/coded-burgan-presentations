@@ -20,7 +20,7 @@ ALL_FILES = [FILE_REPORT, FILE_DRAFT, FILE_MEMO, FILE_BAD, FILE_BRIEF, FILE_KPI,
 BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · The 15-minute deck"), 3: (1, "Block 2 · The science of slides"),
          4: (1, "Block 3 · Story before slides"), 5: (1, "Block 4 · Tool face-off"),
          6: (1, "Block 5 · Build sprint"), 7: (1, "Block 6 · Safe AI use in a bank"),
-         12: (2, "Block 1 · Meet Gamma and Claude"), 13: (2, "Block 2 · Story before slides"), 14: (2, "Block 3 · Your final project"),
+         12: (2, "Block 1 · Meet Gamma"), 13: (2, "Block 2 · Meet Claude"), 14: (2, "Block 3 · Know your data and chart it"), 16: (2, "Block 7 · Your final project"),
          8: (2, "Block 4 · Know your audience"), 9: (2, "Block 5 · Openings and closes"), 15: (2, "Block 6 · Safe AI use in a bank")}
 
 DEMOS = {}
@@ -458,6 +458,35 @@ DEMOS["u17"].update(title="Final project: tell a famous banking story", files=[]
 # Block 6 · Safe AI use
 day2_copy("d13", "e13", "2.6", 15)
 day2_copy("t13", "u13", "2.6", 15)
+# Restructure (Aya, 2026-12-17 07:46 Kuwait): Gamma demo then a Gamma task, Claude demo then a Claude task, then data and charts,
+# audience, openings and closes, safety, and the final project to the end of the day. No mistake hunt, no opener, no story block.
+DEMOS["u16"].update(title="Meet Gamma: a deck from one brief", tool="Gamma", minutes=12,
+ setup=[f"Download {FILE_BRIEF} and open it.", "In gamma.app, choose Create new, then Paste in text. Paste the brief prompt and the text of the brief.", "Generate 5 cards. Try one new theme.",
+        "Write one thing Gamma did well and one thing you would fix."],
+ deliverable="A 5-card Gamma deck and two notes: one thing it did well, one thing to fix.",
+ expected="A good-looking 5-card deck in a few minutes. Some text is generic and some images are invented.")
+DEMOS["u16c"] = dict(_copy.deepcopy(DEMOS["u16"]), skill="2.2", card="Task 2.2", sec=13, title="Meet Claude: the same brief", tool="Claude", minutes=12,
+ setup=[f"In claude.ai, start a new chat and attach {FILE_BRIEF} with the paperclip (+).", "Paste the brief prompt. Read the 5 slide titles first.",
+        "Ask: “Now make this a PowerPoint file I can download.” Open the file.", "Score Gamma and Claude on the scorecard. Which tool would you pick for which job?"],
+ deliverable="Claude's 5-slide draft and your scorecard for Gamma and Claude.",
+ expected="Claude writes the strongest titles and storyline. The design is plain. Gamma looks better; Claude reads better.",
+ levels=[("Spicy", "Ask Claude: “Which of my 5 titles is weakest, and why?” Fix it."), ("Boss", "Ask Claude to interview you first: “Ask me 3 questions about my audience before you write.” Compare the two drafts."),
+         ("Round 2", "Paste Gamma's slide titles into Claude and ask it to rewrite them as full-sentence findings.")])
+DEMOS["u18"] = dict(_copy.deepcopy(DEMOS["u17"]), skill="2.3", card="Task 2.3", sec=14, title="Know your data, then chart it", tool="Claude or Excel", minutes=12, files=[FILE_KPI],
+ setup=[f"Download {FILE_KPI}. Read the numbers first: what is the one point?", "Pick the chart type for that point: bar, line, pie, stacked bar, scatter or one big number.",
+        "Paste the chart prompt in Claude, or build the chart in Excel.", "Check four numbers against the file. Write a title that states the point."],
+ prompts=[("Chart prompt", joined(CHART_P))], stretch_prompts=[],
+ levels=[("Spicy", "Build the same data as two chart types. Which one shows the point faster?"), ("Boss", "Remove everything that does not help: legend, grid lines, extra colors. Keep one highlight."),
+         ("Round 2", "Make one big-number slide from the same file. Which number must the room remember?")],
+ expected="One chart where Salmiya stands out in one color and the rest is gray, with a title that states the drop.",
+ say="Know the point before you pick the chart.", point="The point decides the chart.",
+ backup=[("p", "Salmiya fell from 33.5 to 29.5 (KWD million) between June and September. Every other branch grew.")],
+ answer=[("h", "What good looks like"), ("ul", ["A line or bar chart with Salmiya highlighted and the other branches gray.", "The title states the finding.", "33.5 and 29.5 match the file."])],
+ deliverable="One chart with a title that states the point.", fallback="Anyone stuck builds the chart in Excel from the file.", hint="Find the point first. Then pick the chart.")
+DEMOS["u17"].update(skill="2.7", card="Task 2.7", sec=16, tool="The tool you pick: PowerPoint, Gamma or Claude", minutes=45)
+DEMOS["u17"]["setup"] = [x.replace("Build 6 to 8 slides in any tool", "Build 6 to 8 slides in the tool you pick") for x in DEMOS["u17"]["setup"]]
+DEMOS["e15"].update(sec=13); DEMOS["e17"].update(sec=14)
+for _k in ("e0", "u15"): DEMOS.pop(_k)
 # The Day 2 cards that stay, renumbered and shortened
 for _k in ("d21", "t21", "d22", "t22"):
     DEMOS[_k] = renum(DEMOS[_k], DAY2_OLD)
@@ -468,7 +497,7 @@ DEMOS["d22"].update(skill="2.5", card="Demo 2.5"); DEMOS["t22"].update(skill="2.
 COLD_BRIEF = DEMOS.pop("t24")
 for _k in ("d22b", "t23"): DEMOS.pop(_k)
 # Day 2 runs in this order on the lab page and the runbook
-for _k in ("e12", "e0", "u16", "e15", "u15", "e17", "u17", "d21", "t21", "d22", "t22", "e13", "u13"):
+for _k in ("e12", "u16", "e15", "u16c", "e17", "u18", "d21", "t21", "d22", "t22", "e13", "u13", "u17"):
     DEMOS[_k] = DEMOS.pop(_k)
 
 AI_DEMOS = [k for k, v in DEMOS.items() if v.get("kind") in ("player", "showcase")]

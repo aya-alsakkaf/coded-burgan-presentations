@@ -72,16 +72,16 @@
 },
 {
 "say": null,
-"do": "Ask: who has used Gamma or Claude before?",
+"do": "Ask: who has used Gamma before?",
 "expect": "Very few hands.",
-"silent": "Say: in 45 minutes you will have used both.",
+"silent": "Say: in 30 minutes you will have built a deck in it.",
 "fallback": null,
 "more": [],
-"time": "08:15-09:00",
+"time": "08:15-08:50",
 "t": "g1",
 "k": "story",
-"h": "Block 1 · Meet Gamma and Claude",
-"flat": "08:15-09:00. · Do: Ask: who has used Gamma or Claude before? · Expect: Very few hands. · If the room is silent: Say: in 45 minutes you will have used both."
+"h": "Block 1 · Meet Gamma",
+"flat": "08:15-08:50. · Do: Ask: who has used Gamma before? · Expect: Very few hands. · If the room is silent: Say: in 30 minutes you will have built a deck in it."
 },
 {
 "say": null,
@@ -99,7 +99,7 @@
 "flat": "Do: Read the Best at row only. People find the weaknesses themselves in Task 2.1. · Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan. · If the room is silent: Ask who used Copilot yesterday."
 },
 {
-"say": "About ninety seconds for the machine. Now: is it right?",
+"say": "About ninety seconds for the machine. Now you try.",
 "do": "Start Gamma on the trainer laptop. Start the timer at the same moment.",
 "expect": "A good-looking 6-card deck in about 90 seconds.",
 "silent": null,
@@ -109,133 +109,36 @@
 "t": "g1",
 "k": "timer",
 "h": "Gamma builds a deck. Time it.",
-"flat": "2 min. · Do: Start Gamma on the trainer laptop. Start the timer at the same moment. · Expect: A good-looking 6-card deck in about 90 seconds. · Fallback: If Gamma is slow, open liwan-ai-first-draft.pptx. · Say: “About ninety seconds for the machine. Now: is it right?”"
-},
-{
-"say": "It looks finished. Is it right? Let's check every line against the report.",
-"do": "Read each line. The room calls out “match” or “mistake”, then tap.",
-"expect": "A good-looking deck in about 90 seconds that hides four kinds of mistake: one invented, one wrong message, generic titles, one useless chart.",
-"silent": null,
-"fallback": "If Gamma is slow or blocked, open liwan-ai-first-draft.pptx and run the hunt on it.",
-"more": [],
-"time": "5 min",
-"t": "g1",
-"k": "sort",
-"h": "Matches the report, or a mistake?",
-"flat": "5 min. · Do: Read each line. The room calls out “match” or “mistake”, then tap. · Expect: A good-looking deck in about 90 seconds that hides four kinds of mistake: one invented, one wrong message, generic titles, one useless chart. · Fallback: If Gamma is slow or blocked, open liwan-ai-first-draft.pptx and run the hunt on it. · Say: “It looks finished. Is it right? Let's check every line against the report.”"
-},
-{
-"say": null,
-"do": "Ask which mistake would hurt most in front of the area manager.",
-"expect": "The wrong main message.",
-"silent": "Point at the invented 92%: it is in no file.",
-"fallback": null,
-"more": [],
-"time": "3 min",
-"t": "g1",
-"k": "table",
-"h": "Four kinds of mistake in a polished deck.",
-"flat": "3 min. · Do: Ask which mistake would hurt most in front of the area manager. · Expect: The wrong main message. · If the room is silent: Point at the invented 92%: it is in no file."
-},
-{
-"say": "Same tool, same report. Only the brief changed.",
-"do": "Now Claude. Press → for each step.",
-"expect": null,
-"silent": "ask before step 4: would you present this deck to the area manager?",
-"fallback": null,
-"more": [
-"Step 1: the same report in both windows.",
-"Steps 2 and 3: the vague ask and its titles. Read the red flags aloud.",
-"Steps 4 to 7: Goal, Context, Source, Expectations, one per press. Say: no magic words, just what only you know.",
-"Step 8: the briefed storyline. Point at slide 1.",
-"Step 9: the scorecard. Step 10: the lesson, full screen."
-],
-"time": "7 min",
-"t": "g1",
-"k": "showcase",
-"h": "Opener: weak and strong prompt",
-"flat": "7 min. · Do: Now Claude. Press → for each step. · Step 1: the same report in both windows. · Steps 2 and 3: the vague ask and its titles. Read the red flags aloud. · Steps 4 to 7: Goal, Context, Source, Expectations, one per press. Say: no magic words, just what only you know. · Step 8: the briefed storyline. Point at slide 1. · Step 9: the scorecard. Step 10: the lesson, full screen. · If the room is silent: ask before step 4: would you present this deck to the area manager? · Say: “Same tool, same report. Only the brief changed.”"
+"flat": "2 min. · Do: Start Gamma on the trainer laptop. Start the timer at the same moment. · Expect: A good-looking 6-card deck in about 90 seconds. · Fallback: If Gamma is slow, open liwan-ai-first-draft.pptx. · Say: “About ninety seconds for the machine. Now you try.”"
 },
 {
 "say": "Be honest in your demo. The weaknesses are the useful part.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "Two 5-slide drafts per person, one from Gamma and one from Claude, and a scorecard that also rates yesterday's PowerPoint with Copilot. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety.",
+"expect": "A good-looking 5-card deck in a few minutes. Some text is generic and some images are invented.",
 "silent": null,
 "fallback": "If Gamma or Claude will not open on a laptop, that person shares a neighbor's screen for that tool and fills their own scorecard.",
 "more": [
-"Give the hint at about 6 min.",
+"Give the hint at about 4 min.",
 "Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. · Round 2: One slide, a new judge: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
-"time": "20 min work, then share",
+"time": "12 min work, then share",
 "t": "g1",
 "k": "task",
-"h": "Your turn 2.1: Meet Gamma and Claude: one brief, two tools (20 min, on your own)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Two 5-slide drafts per person, one from Gamma and one from Claude, and a scorecard that also rates yesterday's PowerPoint with Copilot. Typical result: Gamma wins speed and look, Claude wins storyline and titles, PowerPoint with Copilot wins template and data safety. · Give the hint at about 6 min. · Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. · Round 2: One slide, a new judge: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: If Gamma or Claude will not open on a laptop, that person shares a neighbor's screen for that tool and fills their own scorecard. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
+"h": "Your turn 2.1: Meet Gamma: a deck from one brief (12 min, on your own)",
+"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A good-looking 5-card deck in a few minutes. Some text is generic and some images are invented. · Give the hint at about 4 min. · Fast finishers: Spicy: Fix the 2 weakest slides yourself. Note what the tool got wrong. · Boss: Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. · Round 2: One slide, a new judge: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: If Gamma or Claude will not open on a laptop, that person shares a neighbor's screen for that tool and fills their own scorecard. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
 },
 {
 "say": null,
-"do": "Vote by hands for each tool and criterion, PowerPoint with Copilot included. Write the totals on the board.",
-"expect": "No tool wins all five.",
-"silent": "Start the vote with data safety.",
+"do": "Show claude.ai on the screen. Point at the paperclip (+) for files.",
+"expect": "Questions about accounts and limits.",
+"silent": "Say: same brief as Gamma, a different strength.",
 "fallback": null,
 "more": [],
-"time": "5 min",
-"t": "g1",
-"k": "table",
-"h": "Score Gamma and Claude against PowerPoint.",
-"flat": "5 min. · Do: Vote by hands for each tool and criterion, PowerPoint with Copilot included. Write the totals on the board. · Expect: No tool wins all five. · If the room is silent: Start the vote with data safety."
-},
-{
-"say": null,
-"do": "Ask: who has been stopped on slide 4?",
-"expect": "Several hands.",
-"silent": "Tell your own story of being stopped.",
-"fallback": null,
-"more": [],
-"time": "09:00-09:45",
+"time": "08:50-09:30",
 "t": "g2",
 "k": "story",
-"h": "Block 2 · Story before slides",
-"flat": "09:00-09:45. · Do: Ask: who has been stopped on slide 4? · Expect: Several hands. · If the room is silent: Tell your own story of being stopped."
-},
-{
-"say": "Your slide titles should read like headlines.",
-"do": "Point at the headline, then the columns. Ask: which part did you read first?",
-"expect": "The headline gives the result, not the method.",
-"silent": null,
-"fallback": null,
-"more": [],
-"time": null,
-"t": "g2",
-"k": "scene",
-"h": "A newspaper puts the news in the headline.",
-"flat": "Do: Point at the headline, then the columns. Ask: which part did you read first? · Expect: The headline gives the result, not the method. · Say: “Your slide titles should read like headlines.”"
-},
-{
-"say": null,
-"do": "Draw a pyramid: one box on top, three below.",
-"expect": "People see that the method goes to the appendix.",
-"silent": "Ask: what is the answer in the Liwan report?",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "g2",
-"k": "term",
-"h": "Start with the answer.",
-"flat": "Do: Draw a pyramid: one box on top, three below. · Expect: People see that the method goes to the appendix. · If the room is silent: Ask: what is the answer in the Liwan report?"
-},
-{
-"say": null,
-"do": "Read each row. Ask the room to fill the Liwan column before you reveal it.",
-"expect": "They find the complication on page 2.",
-"silent": "Give the situation, ask for the complication.",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "g2",
-"k": "table",
-"h": "Four steps to the answer.",
-"flat": "Do: Read each row. Ask the room to fill the Liwan column before you reveal it. · Expect: They find the complication on page 2. · If the room is silent: Give the situation, ask for the complication."
+"h": "Block 2 · Meet Claude",
+"flat": "08:50-09:30. · Do: Show claude.ai on the screen. Point at the paperclip (+) for files. · Expect: Questions about accounts and limits. · If the room is silent: Say: same brief as Gamma, a different strength."
 },
 {
 "say": "Claude reads 2 pages in seconds. It still needs you to tell it who the reader is and what they must decide.",
@@ -253,74 +156,46 @@
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: 8 headline titles that open with Salmiya deposits fell 12% after the refit, give the evidence and end with the ask, each with the line from the report behind it. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup storyline on the screen. · Say: “Claude reads 2 pages in seconds. It still needs you to tell it who the reader is and what they must decide.”"
 },
 {
-"say": "If your partner cannot retell it from the titles, the deck will not work either.",
+"say": "Be honest in your demo. The weaknesses are the useful part.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone.",
+"expect": "Claude writes the strongest titles and storyline. The design is plain. Gamma looks better; Claude reads better.",
 "silent": null,
-"fallback": "Anyone stuck starts from liwan-storyline-sample.docx and adapts it.",
+"fallback": "If Gamma or Claude will not open on a laptop, that person shares a neighbor's screen for that tool and fills their own scorecard.",
 "more": [
-"Give the hint at about 6 min.",
-"Fast finishers: Spicy: Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes. · Round 2: A storyline for a yes or no decision: a new goal on the same skill. The steps are in the Round 2 box below."
+"Give the hint at about 4 min.",
+"Fast finishers: Spicy: Ask Claude: “Which of my 5 titles is weakest, and why?” Fix it. · Boss: Ask Claude to interview you first: “Ask me 3 questions about my audience before you write.” Compare the two drafts. · Round 2: Paste Gamma's slide titles into Claude and ask it to rewrite them as full-sentence findings."
 ],
-"time": "20 min work, then share",
+"time": "12 min work, then share",
 "t": "g2",
 "k": "task",
-"h": "Your turn 2.2: Build your storyline before any slide (20 min, on your own)",
-"flat": "20 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: 6 to 10 headline titles that start with the main message and end with an ask. A partner can retell the story from the titles alone. · Give the hint at about 6 min. · Fast finishers: Spicy: Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. · Boss: Make a 3-slide version for the CEO, who has only 2 minutes. · Round 2: A storyline for a yes or no decision: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone stuck starts from liwan-storyline-sample.docx and adapts it. · Say: “If your partner cannot retell it from the titles, the deck will not work either.”"
+"h": "Your turn 2.2: Meet Claude: the same brief (12 min, on your own)",
+"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Claude writes the strongest titles and storyline. The design is plain. Gamma looks better; Claude reads better. · Give the hint at about 4 min. · Fast finishers: Spicy: Ask Claude: “Which of my 5 titles is weakest, and why?” Fix it. · Boss: Ask Claude to interview you first: “Ask me 3 questions about my audience before you write.” Compare the two drafts. · Round 2: Paste Gamma's slide titles into Claude and ask it to rewrite them as full-sentence findings. · Fallback: If Gamma or Claude will not open on a laptop, that person shares a neighbor's screen for that tool and fills their own scorecard. · Say: “Be honest in your demo. The weaknesses are the useful part.”"
 },
 {
 "say": null,
-"do": "Ask two people to read their best title.",
-"expect": "Titles with a number and a verb.",
-"silent": "Read a strong title from the Liwan storyline.",
+"do": "Vote by hands for each tool and criterion, PowerPoint with Copilot included. Write the totals on the board.",
+"expect": "No tool wins all five.",
+"silent": "Start the vote with data safety.",
 "fallback": null,
 "more": [],
-"time": "3 min",
+"time": "5 min",
 "t": "g2",
-"k": "list",
-"h": "What a strong storyline always has.",
-"flat": "3 min. · Do: Ask two people to read their best title. · Expect: Titles with a number and a verb. · If the room is silent: Read a strong title from the Liwan storyline."
+"k": "table",
+"h": "Score Gamma and Claude against PowerPoint.",
+"flat": "5 min. · Do: Vote by hands for each tool and criterion, PowerPoint with Copilot included. Write the totals on the board. · Expect: No tool wins all five. · If the room is silent: Start the vote with data safety."
 },
 {
-"say": "A real story makes a lesson stick. Your job is to find the lesson for a bank today.",
-"do": "Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts.",
+"say": "Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.",
+"do": "Ask: what is the first thing you do with a spreadsheet before a meeting?",
 "expect": null,
 "silent": null,
 "fallback": null,
-"more": [
-"28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story."
-],
-"time": "10:00-10:35",
+"more": [],
+"time": "09:30-10:00",
 "t": "g3",
 "k": "rule",
-"h": "A real bank. A real lesson.",
-"flat": "10:00-10:35. · Do: Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts. · 28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story. · Say: “A real story makes a lesson stick. Your job is to find the lesson for a bank today.”"
-},
-{
-"say": null,
-"do": "Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.",
-"expect": "The crisis stories go first. Push a few people to the innovation stories.",
-"silent": "Assign stories by table if nobody picks.",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "g3",
-"k": "table",
-"h": "Pick a story. Find the lesson.",
-"flat": "Do: Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board. · Expect: The crisis stories go first. Push a few people to the innovation stories. · If the room is silent: Assign stories by table if nobody picks."
-},
-{
-"say": null,
-"do": "Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.",
-"expect": "The crisis stories go first. Push a few people to the innovation stories.",
-"silent": "Assign stories by table if nobody picks.",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "g3",
-"k": "table",
-"h": "More stories. Same method.",
-"flat": "Do: Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board. · Expect: The crisis stories go first. Push a few people to the innovation stories. · If the room is silent: Assign stories by table if nobody picks."
+"h": "Find the point. Then pick the chart.",
+"flat": "09:30-10:00. · Do: Ask: what is the first thing you do with a spreadsheet before a meeting? · Say: “Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.”"
 },
 {
 "say": null,
@@ -366,20 +241,20 @@
 "flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: If you run late, skip this playback and go straight to the task. · Say: “The chart has one job: make the room see the drop in 10 seconds.”"
 },
 {
-"say": "Real stories, real numbers. AI will mix up dates and amounts, so you check everything.",
+"say": "Know the point before you pick the chart.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources.",
+"expect": "One chart where Salmiya stands out in one color and the rest is gray, with a title that states the drop.",
 "silent": null,
-"fallback": "Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead.",
+"fallback": "Anyone stuck builds the chart in Excel from the file.",
 "more": [
-"Give the hint at about 10 min.",
-"Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below."
+"Give the hint at about 4 min.",
+"Fast finishers: Spicy: Build the same data as two chart types. Which one shows the point faster? · Boss: Remove everything that does not help: legend, grid lines, extra colors. Keep one highlight. · Round 2: Make one big-number slide from the same file. Which number must the room remember?"
 ],
-"time": "30 min work, then share",
+"time": "12 min work, then share",
 "t": "g3",
 "k": "task",
-"h": "Your turn 2.3: Final project: tell a famous banking story (30 min, on your own)",
-"flat": "30 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources. · Give the hint at about 10 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead. · Say: “Real stories, real numbers. AI will mix up dates and amounts, so you check everything.”"
+"h": "Your turn 2.3: Know your data, then chart it (12 min, on your own)",
+"flat": "12 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: One chart where Salmiya stands out in one color and the rest is gray, with a title that states the drop. · Give the hint at about 4 min. · Fast finishers: Spicy: Build the same data as two chart types. Which one shows the point faster? · Boss: Remove everything that does not help: legend, grid lines, extra colors. Keep one highlight. · Round 2: Make one big-number slide from the same file. Which number must the room remember? · Fallback: Anyone stuck builds the chart in Excel from the file. · Say: “Know the point before you pick the chart.”"
 },
 {
 "say": null,
@@ -388,11 +263,11 @@
 "silent": "Ask what a board asks that a team does not.",
 "fallback": null,
 "more": [],
-"time": "10:35-11:00",
+"time": "10:15-10:45",
 "t": "c1",
 "k": "story",
 "h": "Block 4 · Know your audience",
-"flat": "10:35-11:00. · Do: Ask: who presents the same deck to different groups? · Expect: Most people. · If the room is silent: Ask what a board asks that a team does not."
+"flat": "10:15-10:45. · Do: Ask: who presents the same deck to different groups? · Expect: Most people. · If the room is silent: Ask what a board asks that a team does not."
 },
 {
 "say": "Ask the same of your audience: who are they, and what must they decide?",
@@ -458,11 +333,11 @@
 "silent": "Admit you do it too.",
 "fallback": null,
 "more": [],
-"time": "11:00-11:20",
+"time": "10:45-11:10",
 "t": "c2",
 "k": "story",
 "h": "Block 5 · Openings and closes",
-"flat": "11:00-11:20. · Do: Ask: what do you do when a talk starts like that? · Expect: Check the phone. · If the room is silent: Admit you do it too."
+"flat": "10:45-11:10. · Do: Ask: what do you do when a talk starts like that? · Expect: Check the phone. · If the room is silent: Admit you do it too."
 },
 {
 "say": null,
@@ -532,11 +407,11 @@
 "more": [
 "You have now used all three tools. Decide what each one may see."
 ],
-"time": "11:20-11:40",
+"time": "11:10-11:30",
 "t": "g6",
 "k": "story",
 "h": "Block 6 · Safe AI use in a bank",
-"flat": "11:20-11:40. · Do: Ask: why did he stop? · Expect: Customer data, a free outside account. · You have now used all three tools. Decide what each one may see. · If the room is silent: Ask what the bank's policy says about customer data."
+"flat": "11:10-11:30. · Do: Ask: why did he stop? · Expect: Customer data, a free outside account. · You have now used all three tools. Decide what each one may see. · If the room is silent: Ask what the bank's policy says about customer data."
 },
 {
 "say": "Every AI tool is a visitor. Decide which room it may enter.",
@@ -595,7 +470,7 @@
 },
 {
 "say": null,
-"do": "Ask who found all seven. Then announce the Dhuhr break: load your deck on the presenting laptop before 12:00.",
+"do": "Ask who found all seven. Then announce the Dhuhr break until 11:50. After it, the final project.",
 "expect": "Most miss the mobile number or the salary.",
 "silent": "Point at the civil ID line.",
 "fallback": null,
@@ -604,33 +479,64 @@
 "t": "g6",
 "k": "table",
 "h": "Seven items. All gone.",
-"flat": "2 min. · Do: Ask who found all seven. Then announce the Dhuhr break: load your deck on the presenting laptop before 12:00. · Expect: Most miss the mobile number or the salary. · If the room is silent: Point at the civil ID line."
+"flat": "2 min. · Do: Ask who found all seven. Then announce the Dhuhr break until 11:50. After it, the final project. · Expect: Most miss the mobile number or the salary. · If the room is silent: Point at the civil ID line."
+},
+{
+"say": "A real story makes a lesson stick. Your job is to find the lesson for a bank today.",
+"do": "Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts.",
+"expect": null,
+"silent": null,
+"fallback": null,
+"more": [
+"28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story."
+],
+"time": "11:50-12:45",
+"t": "g7",
+"k": "rule",
+"h": "A real bank. A real lesson.",
+"flat": "11:50-12:45. · Do: Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts. · 28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story. · Say: “A real story makes a lesson stick. Your job is to find the lesson for a bank today.”"
 },
 {
 "say": null,
-"do": "Say the Salmiya line fast, then slow with a pause. Ask which works.",
-"expect": "The slow one.",
-"silent": "Do it twice yourself.",
+"do": "Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.",
+"expect": "The crisis stories go first. Push a few people to the innovation stories.",
+"silent": "Assign stories by table if nobody picks.",
 "fallback": null,
 "more": [],
-"time": "12:00-12:10",
-"t": "c5",
-"k": "cards",
-"h": "Three tools you always carry.",
-"flat": "12:00-12:10. · Do: Say the Salmiya line fast, then slow with a pause. Ask which works. · Expect: The slow one. · If the room is silent: Do it twice yourself."
+"time": null,
+"t": "g7",
+"k": "table",
+"h": "Pick a story. Find the lesson.",
+"flat": "Do: Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board. · Expect: The crisis stories go first. Push a few people to the innovation stories. · If the room is silent: Assign stories by table if nobody picks."
 },
 {
-"say": "Stand up. It changes your voice.",
-"do": "Pairs stand up and rehearse their story. Call the swap at 5 minutes.",
-"expect": "People cut text and slow down after one run.",
-"silent": null,
+"say": null,
+"do": "Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.",
+"expect": "The crisis stories go first. Push a few people to the innovation stories.",
+"silent": "Assign stories by table if nobody picks.",
 "fallback": null,
 "more": [],
-"time": "10 min",
-"t": "c5",
-"k": "timer",
-"h": "Two minutes each. One piece of feedback.",
-"flat": "10 min. · Do: Pairs stand up and rehearse their story. Call the swap at 5 minutes. · Expect: People cut text and slow down after one run. · Say: “Stand up. It changes your voice.”"
+"time": null,
+"t": "g7",
+"k": "table",
+"h": "More stories. Same method.",
+"flat": "Do: Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board. · Expect: The crisis stories go first. Push a few people to the innovation stories. · If the room is silent: Assign stories by table if nobody picks."
+},
+{
+"say": "Real stories, real numbers. AI will mix up dates and amounts, so you check everything.",
+"do": "Start the timer. Walk the room. Ask each pair what they found so far.",
+"expect": "A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources.",
+"silent": null,
+"fallback": "Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead.",
+"more": [
+"Give the hint at about 15 min.",
+"Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below."
+],
+"time": "45 min work, then share",
+"t": "g7",
+"k": "task",
+"h": "Your turn 2.7: Final project: tell a famous banking story (45 min, on your own)",
+"flat": "45 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources. · Give the hint at about 15 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead. · Say: “Real stories, real numbers. AI will mix up dates and amounts, so you check everything.”"
 },
 {
 "say": "This is what the two days were for.",
@@ -639,11 +545,11 @@
 "silent": null,
 "fallback": null,
 "more": [],
-"time": "12:10-13:25",
+"time": "12:45-13:40",
 "t": "c5",
 "k": "rule",
 "h": "Your deck. Your room.",
-"flat": "12:10-13:25. · Do: Pick one presenter per story. The first three stand by the screen. · Say: “This is what the two days were for.”"
+"flat": "12:45-13:40. · Do: Pick one presenter per story. The first three stand by the screen. · Say: “This is what the two days were for.”"
 },
 {
 "say": null,
@@ -709,11 +615,11 @@
 "Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it.",
 "Check the response count in the portal before you move on."
 ],
-"time": "13:25-13:50",
+"time": "13:40-13:50",
 "t": "c6",
 "k": "map",
 "h": "MAP test (after) and the final survey",
-"flat": "13:25-13:50. · Do: Phones only. No notes, no search, no AI. It is not graded. · Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it. · Check the response count in the portal before you move on. · Fallback: read out the short link (/post) if a phone cannot scan. · Say: “Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.”"
+"flat": "13:40-13:50. · Do: Phones only. No notes, no search, no AI. It is not graded. · Leave the slide up. Code 1 is the MAP test; code 2 is the final survey, right after it. · Check the response count in the portal before you move on. · Fallback: read out the short link (/post) if a phone cannot scan. · Say: “Answer honestly. If you are not sure, pick your best guess. This measures the workshop, not you.”"
 },
 {
 "say": null,

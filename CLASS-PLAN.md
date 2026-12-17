@@ -67,30 +67,30 @@ Artifact: Your final project: a short talk on a famous banking story
 | Time | Min | Block | What happens |
 |---|---|---|---|
 | 08:00-08:15 | 15 | Welcome and login check | Create your Gamma account and sign in to Claude. Blocked? Sit with a neighbor |
-| 08:15-09:00 | 45 | Block 1 · Meet Gamma and Claude | An AI deck in 90 seconds, a vague ask and a briefed ask · Task 2.1 |
-| 09:00-09:45 | 45 | Block 2 · Story before slides | Answer first, the newspaper headline · Task 2.2 |
-| 09:45-10:00 | 15 | Break |  |
-| 10:00-10:35 | 35 | Block 3 · Your final project | Pick a world banking story, choose the right chart · Task 2.3 |
-| 10:35-11:00 | 25 | Block 4 · Know your audience | The audience map and a skeptical CFO · Task 2.4 |
-| 11:00-11:20 | 20 | Block 5 · Openings and closes | A hook first, an ask and a date last · Task 2.5 |
-| 11:20-11:40 | 20 | Block 6 · Safe AI use in a bank | Green, amber, red · Task 2.6 |
-| 11:40-12:00 | 20 | Dhuhr break | Load your deck on the presenting laptop |
-| 12:00-12:10 | 10 | Pair rehearsal | 2 minutes each, one piece of feedback |
-| 12:10-13:25 | 75 | Final showcase | One presenter per story: 2.5 minutes, then 1 minute of feedback |
-| 13:25-13:40 | 15 | Post-MAP test | Scan the QR code |
-| 13:40-13:50 | 10 | Final survey | The second QR code |
-| 13:50-14:00 | 10 | Close | Awards and your 5-step AI deck workflow |
+| 08:15-08:50 | 35 | Block 1 · Meet Gamma | A deck in 90 seconds, then your own · Task 2.1 |
+| 08:50-09:30 | 40 | Block 2 · Meet Claude | The same brief, a different strength · Task 2.2 |
+| 09:30-10:00 | 30 | Block 3 · Know your data and chart it | Which chart for which job · Task 2.3 |
+| 10:00-10:15 | 15 | Break |  |
+| 10:15-10:45 | 30 | Block 4 · Know your audience | Simulate a skeptical CFO with AI · Task 2.4 |
+| 10:45-11:10 | 25 | Block 5 · Openings and closes | A hook first, an ask and a date last · Task 2.5 |
+| 11:10-11:30 | 20 | Block 6 · Safe AI use in a bank | Green, amber, red · Task 2.6 |
+| 11:30-11:50 | 20 | Dhuhr break |  |
+| 11:50-12:45 | 55 | Block 7 · Your final project | A famous banking story, in the tool you pick · Task 2.7 |
+| 12:45-13:40 | 55 | Final showcase | One presenter per story: 2.5 minutes, then 1 minute of feedback |
+| 13:40-13:50 | 10 | Post-MAP test | Scan the QR code |
+| 13:50-14:00 | 10 | Final survey and close | The second QR code, awards and your workflow |
 
 **Hands-on tasks** (Basic is the steps; Spicy and Boss are on the lab page)
 
 | Task | Title | Tool | Minutes | Grouping | Spicy | Boss |
 |---|---|---|---|---|---|---|
-| 2.1 | Meet Gamma and Claude: one brief, two tools | Gamma, then Claude | 20 | on your own | Fix the 2 weakest slides yourself. Note what the tool got wrong. | Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. |
-| 2.2 | Build your storyline before any slide | Claude | 20 | on your own | Start a new chat. Ask the tool to interview you first: “Before you write, ask me 3 questions about my audience and my goal.” Answer, then compare the two storylines. | Make a 3-slide version for the CEO, who has only 2 minutes. |
-| 2.3 | Final project: tell a famous banking story | Claude, then the tool you pick | 30 | on your own | Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. | Add one slide: what this story means for a bank in the Gulf today, with one action and a date. |
+| 2.1 | Meet Gamma: a deck from one brief | Gamma | 12 | on your own | Fix the 2 weakest slides yourself. Note what the tool got wrong. | Brief the tool on a house style: navy titles, one accent color, one font. Report what it could not do. |
+| 2.2 | Meet Claude: the same brief | Claude | 12 | on your own | Ask Claude: “Which of my 5 titles is weakest, and why?” Fix it. | Ask Claude to interview you first: “Ask me 3 questions about my audience before you write.” Compare the two drafts. |
+| 2.3 | Know your data, then chart it | Claude or Excel | 12 | on your own | Build the same data as two chart types. Which one shows the point faster? | Remove everything that does not help: legend, grid lines, extra colors. Keep one highlight. |
 | 2.4 | Hot seat: answer the CFO | Claude + a partner | 15 | in pairs | Run the Compliance view prompt below. Then answer Dana's 3 questions in one or two sentences each. | Ask Claude for the one question that would make Khaled say no. Change your deck so he never needs to ask it. |
 | 2.5 | Rewrite your opening and your close | Claude | 10 | on your own | Write the first 20 words you will say. Then cut them to 12. | Write two closes for two audiences: the CFO and the branch staff. Same main message, different ask. |
 | 2.6 | Make a memo safe before AI sees it | Word, no AI | 8 | on your own | Label each of the 7 items green, amber or red, and write why in a few words. | Rewrite the memo so a colleague in another bank learns nothing about these customers, but the point stays. |
+| 2.7 | Final project: tell a famous banking story | The tool you pick: PowerPoint, Gamma or Claude | 45 | on your own | Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. | Add one slide: what this story means for a bank in the Gulf today, with one action and a date. |
 
 **Extra exercises** (lab page, for fast finishers)
 
@@ -104,16 +104,16 @@ Artifact: Your final project: a short talk on a famous banking story
 
 **Outcomes**
 
-- Use **Gamma and Claude** on one brief, and say which tool fits which job.
-- Build a **storyline of headline titles**, then a final project deck with **the right chart for the point**.
+- Build a deck in **Gamma** and in **Claude**, and say which tool fits which job.
+- Find the point in the data and pick **the right chart for it**.
 - Test the deck with a **skeptical CFO**, then open with a **hook** and close with **an ask and a date**.
-- Sort bank data into **green, amber or red** before any AI sees it, then present your deck.
+- Sort bank data into **green, amber or red**, then present a **famous banking story** as your final project.
 
 ## Slides
 
-Day 1: 72 slides · Day 2: 56 slides.
+Day 1: 72 slides · Day 2: 49 slides.
 
 ## MAP test
 
-14 knowledge questions (Day 1: 8, Day 2: 6) and 7 confidence ratings. PRE at Day 1 · Wed 16 Dec · 08:10, POST at Day 2 · Thu 17 Dec · 13:25. The answer key lives in the portal description and the staff pages only.
+14 knowledge questions (Day 1: 8, Day 2: 6) and 7 confidence ratings. PRE at Day 1 · Wed 16 Dec · 08:10, POST at Day 2 · Thu 17 Dec · 13:40. The answer key lives in the portal description and the staff pages only.
 

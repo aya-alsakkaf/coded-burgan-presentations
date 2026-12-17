@@ -72,27 +72,26 @@ DAYS = {
                  "Apply <b>research-based slide rules</b>: one message, a headline title, less text.",
                  "Build a <b>storyline of headline titles</b> before any slide, then deck v1 in the right tool."]},
 2: {"title": "Meet the tools, build, present", "claim": "AI drafts the deck. You own the message.",
-    "sub": "Meet Gamma and Claude, build a storyline, tell a famous banking story as your final project, test it with a skeptical CFO, sharpen the opening and the close, and present it.",
-    "brief": "Day 2 starts with the two tools you have not used yet: Gamma and Claude. You run one brief in both and score them against PowerPoint with Copilot from Day 1. Then you build a storyline of headline titles in Claude. For your final project you pick a famous banking story from around the world and build a short talk on it, then let Claude play a skeptical CFO and rewrite your opening and your close. You sort bank data into green, amber and red, rehearse with a partner, and present in the final showcase.",
+    "sub": "Meet Gamma, then Claude. Chart your data, test a deck with a skeptical CFO, sharpen the opening and the close, then build and present a famous banking story.",
+    "brief": "Day 2 starts with the two tools you have not used yet. You see Gamma, then build a deck in it. You see Claude, then run the same brief in it. Then you find the point in a data file and pick the right chart, let Claude play a skeptical CFO, rewrite your opening and your close, and sort bank data into green, amber and red. The rest of the day is your final project: a famous banking story, in the tool you pick, presented in the final showcase.",
     "artifact": "Your final project: a short talk on a famous banking story",
     "blocks": [("08:00-08:15", "Welcome and login check", "Create your Gamma account and sign in to Claude. Blocked? Sit with a neighbor"),
-               ("08:15-09:00", "Block 1 · Meet Gamma and Claude", "An AI deck in 90 seconds, a vague ask and a briefed ask · Task 2.1"),
-               ("09:00-09:45", "Block 2 · Story before slides", "Answer first, the newspaper headline · Task 2.2"),
-               ("09:45-10:00", "Break", ""),
-               ("10:00-10:35", "Block 3 · Your final project", "Pick a world banking story, choose the right chart · Task 2.3"),
-               ("10:35-11:00", "Block 4 · Know your audience", "The audience map and a skeptical CFO · Task 2.4"),
-               ("11:00-11:20", "Block 5 · Openings and closes", "A hook first, an ask and a date last · Task 2.5"),
-               ("11:20-11:40", "Block 6 · Safe AI use in a bank", "Green, amber, red · Task 2.6"),
-               ("11:40-12:00", "Dhuhr break", "Load your deck on the presenting laptop"),
-               ("12:00-12:10", "Pair rehearsal", "2 minutes each, one piece of feedback"),
-               ("12:10-13:25", "Final showcase", "One presenter per story: 2.5 minutes, then 1 minute of feedback"),
-               ("13:25-13:40", "Post-MAP test", "Scan the QR code"),
-               ("13:40-13:50", "Final survey", "The second QR code"),
-               ("13:50-14:00", "Close", "Awards and your 5-step AI deck workflow")],
-    "outcomes": ["Use <b>Gamma and Claude</b> on one brief, and say which tool fits which job.",
-                 "Build a <b>storyline of headline titles</b>, then a final project deck with <b>the right chart for the point</b>.",
+               ("08:15-08:50", "Block 1 · Meet Gamma", "A deck in 90 seconds, then your own · Task 2.1"),
+               ("08:50-09:30", "Block 2 · Meet Claude", "The same brief, a different strength · Task 2.2"),
+               ("09:30-10:00", "Block 3 · Know your data and chart it", "Which chart for which job · Task 2.3"),
+               ("10:00-10:15", "Break", ""),
+               ("10:15-10:45", "Block 4 · Know your audience", "Simulate a skeptical CFO with AI · Task 2.4"),
+               ("10:45-11:10", "Block 5 · Openings and closes", "A hook first, an ask and a date last · Task 2.5"),
+               ("11:10-11:30", "Block 6 · Safe AI use in a bank", "Green, amber, red · Task 2.6"),
+               ("11:30-11:50", "Dhuhr break", ""),
+               ("11:50-12:45", "Block 7 · Your final project", "A famous banking story, in the tool you pick · Task 2.7"),
+               ("12:45-13:40", "Final showcase", "One presenter per story: 2.5 minutes, then 1 minute of feedback"),
+               ("13:40-13:50", "Post-MAP test", "Scan the QR code"),
+               ("13:50-14:00", "Final survey and close", "The second QR code, awards and your workflow")],
+    "outcomes": ["Build a deck in <b>Gamma</b> and in <b>Claude</b>, and say which tool fits which job.",
+                 "Find the point in the data and pick <b>the right chart for it</b>.",
                  "Test the deck with a <b>skeptical CFO</b>, then open with a <b>hook</b> and close with <b>an ask and a date</b>.",
-                 "Sort bank data into <b>green, amber or red</b> before any AI sees it, then present your deck."]},}
+                 "Sort bank data into <b>green, amber or red</b>, then present a <b>famous banking story</b> as your final project."]},}
 
 # ------------------------------------------------------------------ next-word widget: a Liwan sentence that can be fluent and wrong
 LLM_TREE = {
@@ -185,16 +184,16 @@ MAP_KEY = " · ".join(f"{i} {'abcd'[q['a']]}" for i, q in enumerate(MAP, 1))
 assert MAP_KEY == "1 a · 2 c · 3 d · 4 b · 5 c · 6 b · 7 a · 8 c · 9 b · 10 d · 11 b · 12 b · 13 d · 14 c", MAP_KEY
 
 # ------------------------------------------------------------------ the approved slide plan (the validator checks the decks against it)
-SLIDES = {1: 72, 2: 56}
+SLIDES = {1: 72, 2: 49}
 
 # ------------------------------------------------------------------ MAP tests and the final survey (CODED portal)
 PORTAL = "https://platform.joincoded.com/sv/"
 FORMS = {
     "pre":    {"name": "Pre-MAP test", "when": "Day 1 · Wed 16 Dec · 08:10", "slug": "coded-burgan-ai-powered-presentations-map-test-pre-day-1",
                "url": PORTAL + "coded-burgan-ai-powered-presentations-map-test-pre-day-1", "id": "1dc19bae-f60d-43fe-a602-3ff28189f7ef"},
-    "post":   {"name": "Post-MAP test", "when": "Day 2 · Thu 17 Dec · 13:25", "slug": "coded-burgan-ai-powered-presentations-map-test-post-day-2",
+    "post":   {"name": "Post-MAP test", "when": "Day 2 · Thu 17 Dec · 13:40", "slug": "coded-burgan-ai-powered-presentations-map-test-post-day-2",
                "url": PORTAL + "coded-burgan-ai-powered-presentations-map-test-post-day-2", "id": "610ef719-3bd5-4e90-b1e0-5a79422c7152"},
-    "survey": {"name": "Final satisfaction survey", "when": "Day 2 · Thu 17 Dec · 13:40", "slug": "coded-burgan-ai-powered-presentations-final-survey",
+    "survey": {"name": "Final satisfaction survey", "when": "Day 2 · Thu 17 Dec · 13:50", "slug": "coded-burgan-ai-powered-presentations-final-survey",
                "url": PORTAL + "coded-burgan-ai-powered-presentations-final-survey", "id": "e67c9356-5455-465b-9d61-0219f3529132"},
 }
 MAP_MIN = 10
@@ -203,7 +202,7 @@ MAP_MIN = 10
 DAYS[1].update({"cat": "From raw material to a draft", "icon": "doc", "tag": "storyline · deck v1",
                 "bullets": ["What AI gets wrong in a 90-second deck, and safe use of bank data", "What research says makes a good slide", "Story before slides, a three-tool face-off and deck v1"]})
 DAYS[2].update({"cat": "Build and present", "icon": "eye", "tag": "final project · showcase",
-                "bullets": ["Meet Gamma and Claude: one brief, two tools", "Storyline, a famous banking story and a skeptical CFO", "Hooks, safe AI use and the final showcase"]})
+                "bullets": ["Meet Gamma, then Claude", "Charts, a skeptical CFO, hooks and safe AI use", "Final project: a famous banking story"]})
 HUB = {
     "headline": ["AI-Powered", "Presentations"],
     "sub": "A two-day, hands-on workshop for Burgan Bank professionals. Find the message in raw material and apply what research says makes a good slide. Build decks with PowerPoint with Copilot, Gamma and Claude, check what AI gets wrong, and present with confidence.",

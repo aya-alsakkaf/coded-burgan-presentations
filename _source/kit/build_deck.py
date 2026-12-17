@@ -15,11 +15,11 @@ HL = lambda t: f'<span class="hl">{t}</span>'
 
 SECTIONS = {
  1: [("Opening", "g-mark", ["open"]), ("Blocks 1-2", "g-code", ["b1", "b3"]), ("Block 3", "g-frame", ["b4"]), ("Block 4", "g-impact", ["b5"]), ("Blocks 5-6", "g-progress", ["b6", "b2", "close"])],
- 2: [("Opening", "g-mark", ["open"]), ("Blocks 1-2", "g-code", ["g1", "g2"]), ("Blocks 3-4", "g-frame", ["g3", "c1"]), ("Blocks 5-6", "g-impact", ["c2", "g6"]), ("Showcase", "g-progress", ["c5", "c6", "close"])],
+ 2: [("Opening", "g-mark", ["open"]), ("Blocks 1-3", "g-code", ["g1", "g2", "g3"]), ("Blocks 4-6", "g-frame", ["c1", "c2", "g6"]), ("Project", "g-impact", ["g7"]), ("Showcase", "g-progress", ["c5", "c6", "close"])],
 }
 FLOW = {
  1: (["B1", "B2", "B3", "B4", "B5", "B6"], {"b1": 0, "b3": 1, "b4": 2, "b5": 3, "b6": 4, "b2": 5}),
- 2: (["B1", "B2", "B3", "B4", "B5", "B6", "Show"], {"g1": 0, "g2": 1, "g3": 2, "c1": 3, "c2": 4, "g6": 5, "c5": 6}),
+ 2: (["B1", "B2", "B3", "B4", "B5", "B6", "B7", "Show"], {"g1": 0, "g2": 1, "g3": 2, "c1": 3, "c2": 4, "g6": 5, "g7": 6, "c5": 7}),
 }
 COVER_NOTES = {
  1: N(do="Welcome. Introduce yourself and CODED in one minute. This is the last workshop of the Academy series.",
@@ -321,66 +321,37 @@ def day2():
              n=N(do="Walk the room while people sign in. Note who is blocked on which tool.", more=["Yesterday some personal laptops could not reach work accounts, and some work laptops could not be used on campus. Gamma and the CODED Claude accounts work on any laptop with a browser.", "Send Claude sign-in details privately, never on a slide."],
                  expect="A few people need help with the Claude sign-in.", fallback="Anyone still blocked at 08:15 pairs with a neighbor and works on the neighbor's screen.", time="08:00-08:15")),
         rule("c0rule", "open", "Welcome · Day 2", f"Yesterday: PowerPoint with Copilot. {HL('Today: two more tools.')}",
-             "First Gamma and Claude. Then your storyline, your deck, a hard audience and the showcase.",
+             "First Gamma, then Claude. Then data and charts, a hard audience, safe use, and your final project.",
              n=N(do="Ask: what did Copilot do well yesterday, and what did you have to fix?", expect="It keeps the template. The text needed work.", say="Today you meet the two tools you have not used yet, then build your own deck.", time="1 min"))]
     s = opening(2, opener=opener)
-    # Block 1 · Meet Gamma and Claude
-    s.append(story("g1story", "g1", "Block 1 · Meet Gamma and Claude", "Tuesday, 08:15",
-        f"{D.ANALYST} has the Q3 branch report and two new tools. <b>One makes slides fast. One writes and thinks.</b> Which one does he open first?",
-        f"Two tools, {HL('two different jobs.')}", "See what Gamma and Claude do well, and what you must check.",
-        n=N(do="Ask: who has used Gamma or Claude before?", expect="Very few hands.", silent="Say: in 45 minutes you will have used both.", time="08:15-09:00")))
+    # Block 1 · Meet Gamma (Aya, 2026-12-17: Gamma demo, then a Gamma task; no mistake hunt, no opener)
+    s.append(story("g1story", "g1", "Block 1 · Meet Gamma", "Tuesday, 08:15",
+        f"{D.ANALYST} needs a good-looking deck fast. <b>He opens Gamma, pastes one brief and watches the slides appear.</b>",
+        f"Fast slides, {HL('good looks.')}", "See what Gamma does well, then build a deck in it yourself.",
+        n=N(do="Ask: who has used Gamma before?", expect="Very few hands.", silent="Say: in 30 minutes you will have built a deck in it.", time="08:15-08:50")))
     s.append(tslide("g1three", "g1", "Block 1 · three tools", f"Three tools, {HL('three strengths.')}", CD.TOOL_TABLE[0], [[f"<b>{r[0]}</b>"] + r[1:] for r in CD.TOOL_TABLE[1:]],
         "Check every fact in every tool.", cls="tight",
         n=N(do="Read the Best at row only. People find the weaknesses themselves in Task 2.1.", more=["Copilot needs a license; Gamma's free plan adds a badge to exports; Claude for PowerPoint needs a paid plan."], silent="Ask who used Copilot yesterday.")))
     s.append(timer_slide("g1race", "g1", "Demo 2.1 · the race", f"Gamma builds a deck. {HL('Time it.')}",
-        "Gamma gets the vague ask and the report. Watch the clock. Then we check every line.", 2,
-        n=N(do="Start Gamma on the trainer laptop. Start the timer at the same moment.", expect="A good-looking 6-card deck in about 90 seconds.", fallback="If Gamma is slow, open liwan-ai-first-draft.pptx.", say="About ninety seconds for the machine. Now: is it right?")))
-    s.append(sortslide("g1hunt", "g1", "Demo 2.1 · the mistake hunt", f"Matches the report, {HL('or a mistake?')}", CD.DRAFT_LINES, CD.DRAFT_LABELS, did="e12",
-        n=N(do="Read each line. The room calls out “match” or “mistake”, then tap.", time="5 min")))
-    s.append(tslide("g1four", "g1", "Demo 2.1 · debrief", f"Four kinds of mistake in {HL('a polished deck.')}", ["Mistake", "The draft says", "Why it is wrong"],
-        [[f"<b>{a}</b>", b, c] for a, b, c in D.AI_MISTAKES], "It looks finished. It is not checked.",
-        n=N(do="Ask which mistake would hurt most in front of the area manager.", expect="The wrong main message.", silent="Point at the invented 92%: it is in no file.", time="3 min")))
-    s.append(showcase("g1ws", "g1", CD.SHOWCASE, n=N(do="Now Claude. Press → for each step.",
-            more=["Step 1: the same report in both windows.", "Steps 2 and 3: the vague ask and its titles. Read the red flags aloud.",
-                  "Steps 4 to 7: Goal, Context, Source, Expectations, one per press. Say: no magic words, just what only you know.", "Step 8: the briefed storyline. Point at slide 1.",
-                  "Step 9: the scorecard. Step 10: the lesson, full screen."],
-            silent="ask before step 4: would you present this deck to the area manager?", say="Same tool, same report. Only the brief changed.", time="7 min")))
+        "Gamma gets one ask and the report. Watch the clock.", 2,
+        n=N(do="Start Gamma on the trainer laptop. Start the timer at the same moment.", expect="A good-looking 6-card deck in about 90 seconds.", fallback="If Gamma is slow, open liwan-ai-first-draft.pptx.", say="About ninety seconds for the machine. Now you try.")))
     s.append(task("g1task", "g1", "u16"))
-    s.append(tslide("g1score", "g1", "Block 1 · the scorecard", f"Score Gamma and Claude {HL('against PowerPoint.')}", ["Criterion", "The question"],
+    # Block 2 · Meet Claude
+    s.append(story("g2story", "g2", "Block 2 · Meet Claude", "Tuesday, 08:50",
+        f"{D.ANALYST} has the same brief. This time he needs the thinking: <b>the main message, the titles, the hard questions.</b>",
+        f"Gamma makes it look good. {HL('Claude makes it read well.')}", "See what Claude does well, then run the same brief in it.",
+        n=N(do="Show claude.ai on the screen. Point at the paperclip (+) for files.", expect="Questions about accounts and limits.", silent="Say: same brief as Gamma, a different strength.", time="08:50-09:30")))
+    s.append(player("g2pp", "g2", "e15"))
+    s.append(task("g2task", "g2", "u16c"))
+    s.append(tslide("g1score", "g2", "Block 2 · the scorecard", f"Score Gamma and Claude {HL('against PowerPoint.')}", ["Criterion", "The question"],
         [["<b>Speed</b>", "How fast to a usable draft?"], ["<b>Quality</b>", "Are the titles findings, and are the facts right?"], ["<b>Brand control</b>", "Can it use the bank's template?"],
          ["<b>Editing</b>", "How easy to change one slide?"], ["<b>Data safety</b>", "Where does the material go?"]],
         "Vote 1 to 5 on each. Data safety can veto.", cls="tight",
         n=N(do="Vote by hands for each tool and criterion, PowerPoint with Copilot included. Write the totals on the board.", expect="No tool wins all five.", silent="Start the vote with data safety.", time="5 min")))
-    # Block 2 · Story before slides
-    s.append(story("g2story", "g2", "Block 2 · Story before slides", "Tuesday, 09:00",
-        f"{D.ANALYST} has 30 findings and 10 minutes with {D.AREA_MGR_SHORT}. Last quarter he started with the method. <b>She stopped him on slide 4</b> and asked: “So what do you want from me?”",
-        f"Lead with the answer. {HL('Then prove it.')}", "Build a storyline of headline titles before any slide.",
-        n=N(do="Ask: who has been stopped on slide 4?", expect="Several hands.", silent="Tell your own story of being stopped.", time="09:00-09:45")))
-    s.append(picture("g2an", "g2", "Block 2 · the picture", f"A newspaper puts the news {HL('in the headline.')}",
-        "You read the headline and know the story. The detail comes after, for those who want it.", "Your slide title is the headline.", V.NEWSPAPER,
-        n=N(do="Point at the headline, then the columns. Ask: which part did you read first?", expect="The headline gives the result, not the method.", say="Your slide titles should read like headlines.")))
-    s.append(term("g2t1", "g2", "Block 2 · the idea", f"Start with {HL('the answer.')}", "The Pyramid Principle",
-        "Barbara Minto's rule: put the <b>main answer first</b>, then the few points that support it, then the detail.",
-        "Like the newspaper headline…", "…slide 1 is <b>the answer</b>. The evidence follows.", "Answer first. Then prove it.",
-        n=N(do="Draw a pyramid: one box on top, three below.", expect="People see that the method goes to the appendix.", silent="Ask: what is the answer in the Liwan report?")))
-    s.append(tslide("g2scqa", "g2", "Block 2 · SCQA", f"Four steps {HL('to the answer.')}", ["Step", "What it does", "Liwan Bank"],
-        [["<b>Situation</b>", "What everyone agrees on", "Five branches grew in Q3."], ["<b>Complication</b>", "What changed", f"Salmiya fell {D.SALMIYA_PCT}% after the refit."],
-         ["<b>Question</b>", "What the reader now asks", "How do we win the deposits back?"], ["<b>Answer</b>", "Your recommendation", "A 90-day win-back campaign from 4 January."]],
-        "Situation, Complication, Question, Answer.",
-        n=N(do="Read each row. Ask the room to fill the Liwan column before you reveal it.", expect="They find the complication on page 2.", silent="Give the situation, ask for the complication.")))
-    s.append(player("g2pp", "g2", "e15"))
-    s.append(task("g2task", "g2", "u15"))
-    s.append(listslide("g2deb", "g2", "Block 2 · debrief", f"What a strong storyline {HL('always has.')}",
-        ["<b>Slide 1</b> states the main message.", "<b>Every title</b> is a full sentence with a finding.", "<b>Each evidence title</b> carries one number from the source.", "<b>The last title</b> is the ask: what, how much, by when."],
-        "Story before slides.", n=N(do="Ask two people to read their best title.", expect="Titles with a number and a verb.", silent="Read a strong title from the Liwan storyline.", time="3 min")))
-    # Block 3 · Your final project (Aya, 2026-12-17): a famous banking story, the right chart
-    s.append(rule("g3rule", "g3", "Block 3 · Your final project", f"A real bank. {HL('A real lesson.')}",
-        f"Pick one of {ST.N} famous banking stories from around the world. Build a short talk: the lesson first, one chart, and what a bank should do today.",
-        n=N(do="Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts.", more=["28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story."], say="A real story makes a lesson stick. Your job is to find the lesson for a bank today.", time="10:00-10:35")))
-    for part, lo, hi in (("1 to 8", 0, 8), ("9 to 16", 8, 16)):
-        s.append(tslide(f"g3st{lo}", "g3", f"Block 3 · the stories, {part}", f"Pick a story. {HL('Find the lesson.')}" if lo == 0 else f"More stories. {HL('Same method.')}", ["#", "Story", "The question to answer"],
-            [[str(k + 1), f"<b>{t}</b> · {w}", q] for k, (t, w, _x, q, _k) in list(enumerate(ST.STORIES))[lo:hi]], "Lesson first. Then prove it.", cls="tight",
-            n=N(do="Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.", expect="The crisis stories go first. Push a few people to the innovation stories.", silent="Assign stories by table if nobody picks.")))
+    # Block 3 · Know your data and chart it
+    s.append(rule("g3rule", "g3", "Block 3 · Know your data and chart it", f"Find the point. {HL('Then pick the chart.')}",
+        "Read the numbers before you draw anything. One chart, one message: highlight the point, gray the rest.",
+        n=N(do="Ask: what is the first thing you do with a spreadsheet before a meeting?", say="Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.", time="09:30-10:00")))
     s.append(picture("g3types", "g3", "Block 3 · which chart?", f"Pick the chart {HL('for the job.')}", "",
         "The point decides the chart. Highlight the point. Gray the rest.", V.CHART_TYPES, wide=True,
         n=N(do="Walk through the eight tiles. For each, give one bank example.", more=["Bar: deposits by branch. Line: deposits month by month. Pie: share of three products, never ten. Stacked bar: the deposit mix in each branch. Scatter: branch size against new accounts. Waterfall: how profit moved from last year to this year. Big number: 12%. Table: the exact rates."],
@@ -389,12 +360,12 @@ def day2():
         "Highlight the point. Gray the rest.", V.CHARTS, wide=True,
         n=N(do="Ask which chart answers the question “which branch fell?”", expect="The highlighted bars.", silent="Cover the titles and ask again.")))
     s.append(player("g3pp", "g3", "e17", n=N(fallback="If you run late, skip this playback and go straight to the task.")))
-    s.append(task("g3task", "g3", "u17"))
+    s.append(task("g3task", "g3", "u18"))
     # Block 4 · Know your audience
-    s.append(story("c1story", "c1", "Block 4 · Know your audience", "Tuesday, 10:35",
+    s.append(story("c1story", "c1", "Block 4 · Know your audience", "Tuesday, 10:15",
         f"{D.ANALYST} presents the same deck to the board, then to his own team. <b>The board asks about risk. The team asks who does what.</b> The deck answered neither.",
         f"One deck, {HL('two rooms.')}", "Shape a deck for its audience and test it with hard questions.",
-        n=N(do="Ask: who presents the same deck to different groups?", expect="Most people.", silent="Ask what a board asks that a team does not.", time="10:35-11:00")))
+        n=N(do="Ask: who presents the same deck to different groups?", expect="Most people.", silent="Ask what a board asks that a team does not.", time="10:15-10:45")))
     s.append(picture("c1an", "c1", "Block 4 · the picture", f"A tailor, {HL('not a shop rack.')}",
         "The same cloth, cut to fit each person. The same facts, cut to fit each room.", "Measure the room before you cut the deck.", V.TAILOR,
         n=N(do="Ask: what does a tailor ask before cutting?", expect="Measurements, the occasion.", say="Ask the same of your audience: who are they, and what must they decide?")))
@@ -406,10 +377,10 @@ def day2():
     s.append(player("c1pp", "c1", "d21"))
     s.append(task("c1task", "c1", "t21"))
     # Block 5 · Openings and closes
-    s.append(story("c2story", "c2", "Block 5 · Openings and closes", "Tuesday, 11:00",
+    s.append(story("c2story", "c2", "Block 5 · Openings and closes", "Tuesday, 10:45",
         "A second meeting starts. The presenter says: <b>“Good morning, today I will present our Q3 results.”</b> Three people open their email.",
         f"The first 20 seconds {HL('decide if they listen.')}", "Open with a hook and close with one clear ask.",
-        n=N(do="Ask: what do you do when a talk starts like that?", expect="Check the phone.", silent="Admit you do it too.", time="11:00-11:20")))
+        n=N(do="Ask: what do you do when a talk starts like that?", expect="Check the phone.", silent="Admit you do it too.", time="10:45-11:10")))
     s.append(picture("c2curve", "c2", "Block 5 · the picture", f"The middle {HL('fades.')}",
         "People remember the first and the last things best. Memory drops in the middle.", "Put your hook first and your ask last.", V.UCURVE,
         n=N(do="Trace the curve with your hand. Ask: where does your usual summary slide sit?", more=["This is the primacy and recency effect."], expect="At the end, where the ask should be.", silent="Point at the right end of the curve: that is where the ask goes.")))
@@ -418,10 +389,10 @@ def day2():
     s.append(rule("c2close", "c2", "Block 5 · the close", f"End with {HL('an action and a date.')}",
         D.CLOSE_ASK, n=N(do="Ask three people to read their new last slide.", expect="Some still end with Thank you. Push for a date.", silent="Read the Liwan close twice: once fast, once slow.")))
     # Block 6 · Safe AI use in a bank
-    s.append(story("g6story", "g6", "Block 6 · Safe AI use in a bank", "Tuesday, 11:20",
+    s.append(story("g6story", "g6", "Block 6 · Safe AI use in a bank", "Tuesday, 11:10",
         f"{D.ANALYST} wants a slide on a customer complaint. He copies the memo, <b>with two customer names and an account number</b>, into a free AI account. Then he stops.",
         f"The slide might be good. {HL('The decision is wrong.')}", "Sort any material into green, amber or red before you use AI.",
-        n=N(do="Ask: why did he stop?", expect="Customer data, a free outside account.", more=["You have now used all three tools. Decide what each one may see."], silent="Ask what the bank's policy says about customer data.", time="11:20-11:40")))
+        n=N(do="Ask: why did he stop?", expect="Customer data, a free outside account.", more=["You have now used all three tools. Decide what each one may see."], silent="Ask what the bank's policy says about customer data.", time="11:10-11:30")))
     s.append(picture("g6an", "g6", "Block 6 · the picture", f"The front counter and {HL('the back office.')}",
         "Some things you show any visitor. Some stay behind the door. Some never leave the vault.", "AI tools are visitors.", V.COUNTER,
         n=N(do="Ask: what does a visitor see at the counter? Map counter, office and vault to green, amber and red.", expect="People connect red with customer data.", say="Every AI tool is a visitor. Decide which room it may enter.")))
@@ -433,18 +404,20 @@ def day2():
     s.append(task("g6task", "g6", "u13"))
     s.append(tslide("g6deb", "g6", "Task 2.6 · debrief", f"Seven items. {HL('All gone.')}", ["Item", "Replace with"],
         [[a, c] for a, _b, c in D.MEMO_ITEMS], "Remove the person. Keep the point.", cls="tight",
-        n=N(do="Ask who found all seven. Then announce the Dhuhr break: load your deck on the presenting laptop before 12:00.", expect="Most miss the mobile number or the salary.", silent="Point at the civil ID line.", time="2 min")))
-    # Pair rehearsal and the final showcase
-    s.append(cards3("c5voice", "c5", "Pair rehearsal · your voice", f"Three tools {HL('you always carry.')}",
-        [("Pace", "Slow down", "Nerves make you fast. Slow is confident.", "Julian Treasure"), ("Pause", "Stop before the number", "Silence makes the next line land.", "Two seconds"),
-         ("Pitch", "Go down at the end", "A falling end sounds sure. A rising end sounds like a question.", "Say your ask")],
-        "Your voice is part of the slide.", n=N(do="Say the Salmiya line fast, then slow with a pause. Ask which works.", expect="The slow one.", silent="Do it twice yourself.", time="12:00-12:10")))
-    s.append(timer_slide("c5reh", "c5", "Pair rehearsal", f"Two minutes each. {HL('One piece of feedback.')}",
-        "Present your opening, one slide and your close to a partner. They give one thing that worked or one thing to change. Then swap.", 10,
-        n=N(do="Pairs stand up and rehearse their story. Call the swap at 5 minutes.", expect="People cut text and slow down after one run.", say="Stand up. It changes your voice.")))
-    s.append(rule("c5rule", "c5", "Final showcase · 12:10", f"Your deck. {HL('Your room.')}",
+        n=N(do="Ask who found all seven. Then announce the Dhuhr break until 11:50. After it, the final project.", expect="Most miss the mobile number or the salary.", silent="Point at the civil ID line.", time="2 min")))
+    # Block 3 · Your final project (Aya, 2026-12-17): a famous banking story, the right chart
+    s.append(rule("g7rule", "g7", "Block 7 · Your final project", f"A real bank. {HL('A real lesson.')}",
+        f"Pick one of {ST.N} famous banking stories from around the world. Build a short talk: the lesson first, one chart, and what a bank should do today.",
+        n=N(do="Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts.", more=["28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story."], say="A real story makes a lesson stick. Your job is to find the lesson for a bank today.", time="11:50-12:45")))
+    for part, lo, hi in (("1 to 8", 0, 8), ("9 to 16", 8, 16)):
+        s.append(tslide(f"g7st{lo}", "g7", f"Block 7 · the stories, {part}", f"Pick a story. {HL('Find the lesson.')}" if lo == 0 else f"More stories. {HL('Same method.')}", ["#", "Story", "The question to answer"],
+            [[str(k + 1), f"<b>{t}</b> · {w}", q] for k, (t, w, _x, q, _k) in list(enumerate(ST.STORIES))[lo:hi]], "Lesson first. Then prove it.", cls="tight",
+            n=N(do="Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.", expect="The crisis stories go first. Push a few people to the innovation stories.", silent="Assign stories by table if nobody picks.")))
+    s.append(task("g7task", "g7", "u17"))
+    # The final showcase
+    s.append(rule("c5rule", "c5", "Final showcase · 12:45", f"Your deck. {HL('Your room.')}",
         "One presenter per story, picked by the trainer. Two and a half minutes each. Open with the lesson. Close with what a bank should do.",
-        n=N(do="Pick one presenter per story. The first three stand by the screen.", say="This is what the two days were for.", time="12:10-13:25")))
+        n=N(do="Pick one presenter per story. The first three stand by the screen.", say="This is what the two days were for.", time="12:45-13:40")))
     s.append(tslide("c5rules", "c5", "Final showcase · how it runs", f"Sixteen stories. {HL('One presenter each.')}", ["Step", "Time"],
         [["Talk", "2.5 minutes on the screen timer. The timekeeper calls 30 seconds left"], ["Feedback", "1 minute: one thing that worked, one question"], ["Next presenter", "Ready at the side. Everyone else is ready in case they are picked"], ["Votes", "Raised hands at the end, three categories"]],
         "Stop at 2:30. Respect the next speaker.", cls="tight",
@@ -460,7 +433,7 @@ def day2():
          ("Strongest close", "The ask was clear", "You knew what to do, and by when.", "One vote")],
         "Vote for the talk, not the friend.", n=N(do="Read out the shortlist for each award. People raise one hand per award. Count before the post-MAP.", expect="Clear winners in at least two categories.")))
     # Post-MAP, survey and close
-    s.append(mapslide("c6map", "c6", "after", n=N(time="13:25-13:50")))
+    s.append(mapslide("c6map", "c6", "after", n=N(time="13:40-13:50")))
     s.append(listslide("c6flow", "c6", "Close · your workflow", f"My AI deck workflow {HL('in 5 steps.')}",
         [f"<b>{a.split(' · ')[1]}:</b> {b}" for a, b, _c in C.WORKFLOW], "AI drafts the deck. You own the message.",
         n=N(do="Read each step. Ask everyone to pick the one they will use first.", expect="Storyline and Check.", silent="Pick yours aloud.", time="13:50-14:00")))
@@ -479,7 +452,7 @@ def day2():
 
 TOPICS = {1: {"open": "Opening", "b1": "Block 1 · AI basics and the 15-minute deck", "b2": "Block 6 · Safe AI use in a bank", "b3": "Block 2 · What science says makes a good slide",
               "b4": "Block 3 · Story before slides", "b5": "Block 4 · Tool face-off", "b6": "Block 5 · Build sprint", "close": "Close"},
-          2: {"open": "Opening", "g1": "Block 1 · Meet Gamma and Claude", "g2": "Block 2 · Story before slides", "g3": "Block 3 · Your final project",
-              "c1": "Block 4 · Know your audience", "c2": "Block 5 · Openings and closes", "g6": "Block 6 · Safe AI use in a bank",
-              "c5": "Pair rehearsal and final showcase", "c6": "Post-MAP, survey and close", "close": "Close"}}
+          2: {"open": "Opening", "g1": "Block 1 · Meet Gamma", "g2": "Block 2 · Meet Claude", "g3": "Block 3 · Know your data and chart it",
+              "c1": "Block 4 · Know your audience", "c2": "Block 5 · Openings and closes", "g6": "Block 6 · Safe AI use in a bank", "g7": "Block 7 · Your final project",
+              "c5": "Final showcase", "c6": "Post-MAP, survey and close", "close": "Close"}}
 DAYFN = {1: day1, 2: day2}

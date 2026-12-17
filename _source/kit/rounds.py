@@ -101,15 +101,14 @@ def _d2(src, new):
                                                                                         ("1.6 · Round 2", "2.3 · Round 2"), ("1.7 · Round 2", "2.6 · Round 2"))}))
     r["task"] = new
     return r
-_final_r2 = {"task": "u17", "n": "2.3 · Round 2", "title": "Your story in 60 seconds", "tool": "Your deck and a timer", "minutes": 8, "files": [],
+_final_r2 = {"task": "u17", "n": "2.7 · Round 2", "title": "Your story in 60 seconds", "tool": "Your deck and a timer", "minutes": 8, "files": [],
    "steps": ["Start a 60-second timer.", "Tell your story with only three slides: the lesson, the one number, and what a bank should do.", "Do it again and cut one sentence each time until it fits."],
    "hint": "If the lesson does not fit in one breath, it is not clear yet.", "after": "Tell it to a neighbor. Can they say the lesson back to you?",
-   "answer": [("ul", ["A good 60-second version has the lesson, one checked number and one action.", "Same skill as Task 2.3, with a new goal: the shortest possible version."])]}
-ROUNDS[2] = [_d2("t16", "u16"), _d2("t15", "u15"), _final_r2,
+   "answer": [("ul", ["A good 60-second version has the lesson, one checked number and one action.", "Same skill as Task 2.7, with a new goal: the shortest possible version."])]}
+ROUNDS[2] = [_d2("t16", "u16"), _final_r2,
              dict(renum(_old2["t21"], dict(DAY2_OLD, **{"2.1 · Round 2": "2.4 · Round 2"})), task="t21"),
              dict(renum(_old2["t22"], dict(DAY2_OLD, **{"2.2 · Round 2": "2.5 · Round 2"})), task="t22"),
              _d2("t13", "u13")]
-ROUNDS[2][1]["tool"] = "Claude"
 ROUNDS[2][0]["steps"] = [x.replace("Pick the tool that scored best", "Pick the tool that scored best (Gamma, Claude or PowerPoint with Copilot)") for x in ROUNDS[2][0]["steps"]]
 
 LEVEL_ROUND = {r["task"]: r["n"] for d in ROUNDS.values() for r in d}

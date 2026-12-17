@@ -11,7 +11,7 @@
 "08:00-14:00",
 "AI-Powered Presentations for Professionals",
 "Meet the tools, build, present",
-"Meet Gamma and Claude, build a storyline, tell a famous banking story as your final project, test it with a skeptical CFO, sharpen the opening and the close, and present it.",
+"Meet Gamma, then Claude. Chart your data, test a deck with a skeptical CFO, sharpen the opening and the close, then build and present a famous banking story.",
 "CODED Academy Campus, Morning Legacy",
 "Kuwait"
 ],
@@ -50,7 +50,7 @@
 "kit": [
 "Welcome · Day 2",
 "Yesterday: PowerPoint with Copilot. Today: two more tools.",
-"First Gamma and Claude. Then your storyline, your deck, a hard audience and the showcase."
+"First Gamma, then Claude. Then data and charts, a hard audience, safe use, and your final project."
 ],
 "chrome": []
 },
@@ -61,10 +61,10 @@
 "title": "Outcomes",
 "topic": "open",
 "kit": [
-"Use Gamma and Claude on one brief, and say which tool fits which job.",
-"Build a storyline of headline titles, then a final project deck with the right chart for the point.",
+"Build a deck in Gamma and in Claude, and say which tool fits which job.",
+"Find the point in the data and pick the right chart for it.",
 "Test the deck with a skeptical CFO, then open with a hook and close with an ask and a date.",
-"Sort bank data into green, amber or red before any AI sees it, then present your deck."
+"Sort bank data into green, amber or red, then present a famous banking story as your final project."
 ],
 "chrome": [
 "Outcomes for today",
@@ -84,42 +84,36 @@
 "08:00-08:15",
 "Welcome and login check",
 "Create your Gamma account and sign in to Claude. Blocked? Sit with a neighbor",
-"08:15-09:00",
-"Block 1 · Meet Gamma and Claude",
-"An AI deck in 90 seconds, a vague ask and a briefed ask · Task 2.1",
-"09:00-09:45",
-"Block 2 · Story before slides",
-"Answer first, the newspaper headline · Task 2.2",
-"10:00-10:35",
-"Block 3 · Your final project",
-"Pick a world banking story, choose the right chart · Task 2.3",
-"10:35-11:00",
+"08:15-08:50",
+"Block 1 · Meet Gamma",
+"A deck in 90 seconds, then your own · Task 2.1",
+"08:50-09:30",
+"Block 2 · Meet Claude",
+"The same brief, a different strength · Task 2.2",
+"09:30-10:00",
+"Block 3 · Know your data and chart it",
+"Which chart for which job · Task 2.3",
+"10:15-10:45",
 "Block 4 · Know your audience",
-"The audience map and a skeptical CFO · Task 2.4",
-"11:00-11:20",
+"Simulate a skeptical CFO with AI · Task 2.4",
+"10:45-11:10",
 "Block 5 · Openings and closes",
 "A hook first, an ask and a date last · Task 2.5",
-"11:20-11:40",
+"11:10-11:30",
 "Block 6 · Safe AI use in a bank",
 "Green, amber, red · Task 2.6",
-"11:40-12:00",
-"Dhuhr break",
-"Load your deck on the presenting laptop",
-"12:00-12:10",
-"Pair rehearsal",
-"2 minutes each, one piece of feedback",
-"12:10-13:25",
+"11:50-12:45",
+"Block 7 · Your final project",
+"A famous banking story, in the tool you pick · Task 2.7",
+"12:45-13:40",
 "Final showcase",
 "One presenter per story: 2.5 minutes, then 1 minute of feedback",
-"13:25-13:40",
+"13:40-13:50",
 "Post-MAP test",
 "Scan the QR code",
-"13:40-13:50",
-"Final survey",
-"The second QR code",
 "13:50-14:00",
-"Close",
-"Awards and your 5-step AI deck workflow"
+"Final survey and close",
+"The second QR code, awards and your workflow"
 ],
 "chrome": [
 "The shape of Day"
@@ -129,14 +123,14 @@
 "n": 6,
 "id": "g1story",
 "kind": "story",
-"title": "Block 1 · Meet Gamma and Claude",
+"title": "Block 1 · Meet Gamma",
 "topic": "g1",
 "kit": [
-"Block 1 · Meet Gamma and Claude",
+"Block 1 · Meet Gamma",
 "Tuesday, 08:15",
-"Bader has the Q3 branch report and two new tools. One makes slides fast. One writes and thinks. Which one does he open first?",
-"Two tools, two different jobs.",
-"See what Gamma and Claude do well, and what you must check.",
+"Bader needs a good-looking deck fast. He opens Gamma, pastes one brief and watches the slides appear.",
+"Fast slides, good looks.",
+"See what Gamma does well, then build a deck in it yourself.",
 "01"
 ],
 "chrome": [
@@ -181,7 +175,7 @@
 "kit": [
 "Demo 2.1 · the race",
 "Gamma builds a deck. Time it.",
-"Gamma gets the vague ask and the report. Watch the clock. Then we check every line."
+"Gamma gets one ask and the report. Watch the clock."
 ],
 "chrome": [
 "+1 min",
@@ -193,140 +187,6 @@
 },
 {
 "n": 9,
-"id": "g1hunt",
-"kind": "sort",
-"title": "Matches the report, or a mistake?",
-"topic": "g1",
-"kit": [
-"Demo 2.1 · the mistake hunt",
-"Matches the report, or a mistake?",
-"“Total deposits reached KWD 171.0 million”",
-"“All six branches grew in Q3”",
-"“Customer satisfaction rose to 92%”",
-"“Sharq: KWD 42.9 million”",
-"Slide titles “Overview”, “Deposits”, “New Accounts”",
-"A pie chart of new accounts by branch",
-"“Salmiya: KWD 29.5 million”",
-"“Continue the current strategy”",
-"Matches the report",
-"Mistake: fix it"
-],
-"chrome": [
-"tap to reveal"
-]
-},
-{
-"n": 10,
-"id": "g1four",
-"kind": "table",
-"title": "Four kinds of mistake in a polished deck.",
-"topic": "g1",
-"kit": [
-"Demo 2.1 · debrief",
-"Four kinds of mistake in a polished deck.",
-"It looks finished. It is not checked.",
-"Mistake",
-"The draft says",
-"Why it is wrong",
-"Invented number",
-"“Customer satisfaction rose to 92%”",
-"The report has no satisfaction score. The AI made it up.",
-"Wrong main message",
-"“All six branches grew in Q3”",
-"Salmiya fell 12% (KWD 4.0 million). That is the main message.",
-"Topic titles",
-"“Overview”, “Deposits”, “New Accounts”",
-"Each title names a topic. None says what the reader should learn.",
-"A chart with no point",
-"A pie chart of new accounts by branch",
-"Six slices of similar size. It does not show the Salmiya drop."
-],
-"chrome": []
-},
-{
-"n": 11,
-"id": "g1ws",
-"kind": "showcase",
-"title": "Opener · weak and strong prompt",
-"topic": "g1",
-"kit": [
-"Opener · the same report",
-"Same tool. Same report. One brief.",
-"liwan-branch-report-q3-2026.docx",
-"Make a presentation from this report.",
-"Claude",
-"AI is fast, not smart.",
-"No magic words. Give it the goal, the context, the source and what good looks like.",
-"1. Q3 Branch Performance",
-"2. Overview · 3. Deposits · 4. New Accounts",
-"5. Customer Experience · 6. Next Steps",
-"Topics, not findings",
-"No main message",
-"Who decides what?",
-"Goal",
-"Build a storyline for my Q3 branch update: 6 to 10 slide titles, each a full sentence that states one finding.",
-"Context",
-"I present to Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next, so she needs the main message first.",
-"Source",
-"Use only the attached Q3 branch report. If something is not in the report, write NOT IN SOURCE.",
-"Expectations",
-"Slide 1 is the main message, then the evidence, then the ask. Keep each title under 15 words. After the list, quote the line in the report behind each title.",
-"Part",
-"Vague ask",
-"Briefed ask",
-"Slide 1",
-"“Q3 Branch Performance”",
-"“Salmiya deposits fell 12% after the refit”",
-"Evidence",
-"Six branch totals",
-"KWD 4.0 million moved",
-"Last slide",
-"“Next Steps”",
-"Approve the win-back campaign",
-"1. Salmiya deposits fell 12% in Q3 while the other five branches grew.",
-"3. KWD 4.0 million left: customers were sent to Sharq and Hawalli, some went to two other banks.",
-"8. We ask for approval today to start on 4 January 2027.",
-"Answer first",
-"Every title a finding",
-"Ends with an ask",
-"Main message?",
-"Missing",
-"Slide 1",
-"Uses the report?",
-"Totals only",
-"Page 2 finding",
-"Ready to present?",
-"Start again",
-"After a check"
-],
-"chrome": [
-"Same file",
-"Weak prompt",
-"Weak result",
-"Strong result",
-"Compare",
-"The lesson",
-"Strong prompt",
-"Weak",
-"Strong",
-"Message",
-"next",
-"back",
-"replay",
-"Space",
-"Enter",
-"R",
-"Example",
-"typical result",
-"Fictional training data from",
-"W",
-"X",
-"P",
-"PDF"
-]
-},
-{
-"n": 12,
 "id": "g1task",
 "kind": "task",
 "title": "Your turn 2.1",
@@ -334,19 +194,19 @@
 "kit": [
 "Task 2.1",
 "on your own",
-"Gamma, then Claude",
+"Gamma",
 "Check every number against the brief. Tools invent numbers and images.",
 "Spicy and Boss and Round 2 levels are on your lab page.",
 "liwan-digital-branch-brief.docx",
-"Download liwan-digital-branch-brief.docx. Use Gamma first, then Claude.",
-"Paste the same brief prompt in each tool. 10 minutes per tool: build the 5-slide draft, then stop.",
-"For each tool, write one thing it did well and one thing you had to fix.",
-"Score both tools on the scorecard. Then score PowerPoint with Copilot from what you saw yesterday. Which tool would you pick for which job?",
+"Download liwan-digital-branch-brief.docx and open it.",
+"In gamma.app, choose Create new, then Paste in text. Paste the brief prompt and the text of the brief.",
+"Generate 5 cards. Try one new theme.",
+"Write one thing Gamma did well and one thing you would fix.",
 "Brief prompt",
 "Build a 5-slide deck on Liwan Express: the problem, the idea, the numbers, the risks and the decision we need. It goes to the Retail Banking committee at Liwan Bank: five senior managers with 5 minutes, who must approve or reject the pilot. Use only the attached brief. Do not add numbers or images that are not in it. One message per slide, written as a full-sentence title. Little text and one chart for the numbers. Use the bank's template if you can.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
-"Your turn: meet Gamma and Claude: one brief, two tools.",
-"Block 1 · Meet Gamma and Claude"
+"Your turn: meet Gamma: a deck from one brief.",
+"Block 1 · Meet Gamma"
 ],
 "chrome": [
 "Your turn",
@@ -372,46 +232,22 @@
 "B4",
 "B5",
 "B6",
+"B7",
 "Show"
 ]
 },
 {
-"n": 13,
-"id": "g1score",
-"kind": "table",
-"title": "Score Gamma and Claude against PowerPoint.",
-"topic": "g1",
-"kit": [
-"Block 1 · the scorecard",
-"Score Gamma and Claude against PowerPoint.",
-"Vote 1 to 5 on each. Data safety can veto.",
-"Criterion",
-"The question",
-"Speed",
-"How fast to a usable draft?",
-"Quality",
-"Are the titles findings, and are the facts right?",
-"Brand control",
-"Can it use the bank's template?",
-"Editing",
-"How easy to change one slide?",
-"Data safety",
-"Where does the material go?"
-],
-"chrome": []
-},
-{
-"n": 14,
+"n": 10,
 "id": "g2story",
 "kind": "story",
-"title": "Block 2 · Story before slides",
+"title": "Block 2 · Meet Claude",
 "topic": "g2",
 "kit": [
-"Block 2 · Story before slides",
-"Tuesday, 09:00",
-"Bader has 30 findings and 10 minutes with Noura. Last quarter he started with the method. She stopped him on slide 4 and asked: “So what do you want from me?”",
-"Lead with the answer. Then prove it.",
-"Build a storyline of headline titles before any slide.",
+"Block 2 · Meet Claude",
+"Tuesday, 08:50",
+"Bader has the same brief. This time he needs the thinking: the main message, the titles, the hard questions.",
+"Gamma makes it look good. Claude makes it read well.",
+"See what Claude does well, then run the same brief in it.",
 "02"
 ],
 "chrome": [
@@ -420,69 +256,7 @@
 ]
 },
 {
-"n": 15,
-"id": "g2an",
-"kind": "scene",
-"title": "A newspaper puts the news in the headline.",
-"topic": "g2",
-"kit": [
-"Block 2 · the picture",
-"A newspaper puts the news in the headline.",
-"You read the headline and know the story. The detail comes after, for those who want it.",
-"Your slide title is the headline.",
-"THE DAILY LEDGER TUESDAY · BUSINESS EDITION FICTIONAL Salmiya deposits fall 12% after branch refit Every other branch grew. A win-back plan is ready. The headline the story in 3 seconds The columns detail, for those who want it"
-],
-"chrome": []
-},
-{
-"n": 16,
-"id": "g2t1",
-"kind": "term",
-"title": "Start with the answer.",
-"topic": "g2",
-"kit": [
-"Block 2 · the idea",
-"Start with the answer.",
-"The Pyramid Principle",
-"Barbara Minto's rule: put the main answer first, then the few points that support it, then the detail.",
-"Like the newspaper headline…",
-"…slide 1 is the answer. The evidence follows.",
-"Answer first. Then prove it."
-],
-"chrome": [
-"The idea"
-]
-},
-{
-"n": 17,
-"id": "g2scqa",
-"kind": "table",
-"title": "Four steps to the answer.",
-"topic": "g2",
-"kit": [
-"Block 2 · SCQA",
-"Four steps to the answer.",
-"Situation, Complication, Question, Answer.",
-"Step",
-"What it does",
-"Liwan Bank",
-"Situation",
-"What everyone agrees on",
-"Five branches grew in Q3.",
-"Complication",
-"What changed",
-"Salmiya fell 12% after the refit.",
-"Question",
-"What the reader now asks",
-"How do we win the deposits back?",
-"Answer",
-"Your recommendation",
-"A 90-day win-back campaign from 4 January."
-],
-"chrome": []
-},
-{
-"n": 18,
+"n": 11,
 "id": "g2pp",
 "kind": "player",
 "title": "Demo 2.2 · playback",
@@ -558,7 +332,7 @@
 ]
 },
 {
-"n": 19,
+"n": 12,
 "id": "g2task",
 "kind": "task",
 "title": "Your turn 2.2",
@@ -567,21 +341,18 @@
 "Task 2.2",
 "on your own",
 "Claude",
-"Write the ask first, then the main message, then only the evidence that leads there.",
+"Check every number against the brief. Tools invent numbers and images.",
 "Spicy and Boss and Round 2 levels are on your lab page.",
-"liwan-branch-report-q3-2026.docx",
-"liwan-storyline-sample.docx",
-"Download the branch report, or use your own material with sensitive data removed.",
-"In claude.ai, start a new chat, attach the file and paste the storyline prompt. If you use your own material, change the reader and the decision.",
-"Edit the titles yourself until they tell the story with no slides.",
-"Swap with a partner: they read only your titles and retell your story.",
-"Storyline prompt",
-"Build a storyline for my Q3 branch update: 6 to 10 slide titles, each a full sentence that states one finding. I present to Noura Al-Rashidi, the area manager. She has 10 minutes and must decide what to do next, so she needs the main message first. Use only the attached Q3 branch report. If something is not in the report, write NOT IN SOURCE. Slide 1 is the main message, then the evidence, then the ask. Keep each title under 15 words. After the list, quote the line in the report behind each title.",
-"Test the gaps",
-"Read my storyline as the area manager. What would you ask after slide 3? Which title is not supported by the report?",
+"liwan-digital-branch-brief.docx",
+"In claude.ai, start a new chat and attach liwan-digital-branch-brief.docx with the paperclip (+).",
+"Paste the brief prompt. Read the 5 slide titles first.",
+"Ask: “Now make this a PowerPoint file I can download.” Open the file.",
+"Score Gamma and Claude on the scorecard. Which tool would you pick for which job?",
+"Brief prompt",
+"Build a 5-slide deck on Liwan Express: the problem, the idea, the numbers, the risks and the decision we need. It goes to the Retail Banking committee at Liwan Bank: five senior managers with 5 minutes, who must approve or reject the pilot. Use only the attached brief. Do not add numbers or images that are not in it. One message per slide, written as a full-sentence title. Little text and one chart for the numbers. Use the bank's template if you can.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
-"Your turn: build your storyline before any slide.",
-"Block 2 · Story before slides"
+"Your turn: meet Claude: the same brief.",
+"Block 2 · Meet Claude"
 ],
 "chrome": [
 "Your turn",
@@ -607,121 +378,50 @@
 "B4",
 "B5",
 "B6",
+"B7",
 "Show"
 ]
 },
 {
-"n": 20,
-"id": "g2deb",
-"kind": "list",
-"title": "What a strong storyline always has.",
+"n": 13,
+"id": "g1score",
+"kind": "table",
+"title": "Score Gamma and Claude against PowerPoint.",
 "topic": "g2",
 "kit": [
-"Block 2 · debrief",
-"What a strong storyline always has.",
-"Story before slides.",
-"Slide 1 states the main message.",
-"Every title is a full sentence with a finding.",
-"Each evidence title carries one number from the source.",
-"The last title is the ask: what, how much, by when."
+"Block 2 · the scorecard",
+"Score Gamma and Claude against PowerPoint.",
+"Vote 1 to 5 on each. Data safety can veto.",
+"Criterion",
+"The question",
+"Speed",
+"How fast to a usable draft?",
+"Quality",
+"Are the titles findings, and are the facts right?",
+"Brand control",
+"Can it use the bank's template?",
+"Editing",
+"How easy to change one slide?",
+"Data safety",
+"Where does the material go?"
 ],
 "chrome": []
 },
 {
-"n": 21,
+"n": 14,
 "id": "g3rule",
 "kind": "rule",
-"title": "A real bank. A real lesson.",
+"title": "Find the point. Then pick the chart.",
 "topic": "g3",
 "kit": [
-"Block 3 · Your final project",
-"A real bank. A real lesson.",
-"Pick one of 16 famous banking stories from around the world. Build a short talk: the lesson first, one chart, and what a bank should do today."
+"Block 3 · Know your data and chart it",
+"Find the point. Then pick the chart.",
+"Read the numbers before you draw anything. One chart, one message: highlight the point, gray the rest."
 ],
 "chrome": []
 },
 {
-"n": 22,
-"id": "g3st0",
-"kind": "table",
-"title": "Pick a story. Find the lesson.",
-"topic": "g3",
-"kit": [
-"Block 3 · the stories, 1 to 8",
-"Pick a story. Find the lesson.",
-"Lesson first. Then prove it.",
-"#",
-"Story",
-"The question to answer",
-"1",
-"The bank run that went viral: Silicon Valley Bank · 2023 · United States",
-"Why can a bank fail in 48 hours today?",
-"2",
-"The night Lehman Brothers fell · 2008 · United States",
-"What should a bank learn about risk and debt?",
-"3",
-"The queue outside Northern Rock · 2007 · United Kingdom",
-"What makes customers lose trust, and how fast?",
-"4",
-"One trader sinks a bank: Barings · 1995 · Singapore and London",
-"Why do controls and checks matter more than stars?",
-"5",
-"Credit Suisse: the weekend rescue · 2023 · Switzerland",
-"How do many small problems add up to one big loss of trust?",
-"6",
-"Fake accounts at Wells Fargo · 2016 · United States",
-"What happens when targets matter more than customers?",
-"7",
-"The cyber heist at Bangladesh Bank · 2016 · Bangladesh and the US",
-"How should a bank protect its payment systems?",
-"8",
-"The USD 6 billion London Whale · 2012 · United Kingdom and US",
-"How do you report a risk before it grows?"
-],
-"chrome": []
-},
-{
-"n": 23,
-"id": "g3st8",
-"kind": "table",
-"title": "More stories. Same method.",
-"topic": "g3",
-"kit": [
-"Block 3 · the stories, 9 to 16",
-"More stories. Same method.",
-"Lesson first. Then prove it.",
-"#",
-"Story",
-"The question to answer",
-"9",
-"Iceland: three banks in one week · 2008 · Iceland",
-"What happens when banks grow much bigger than their country?",
-"10",
-"Wirecard: the missing billions · 2020 · Germany",
-"Why must every number be checked against its source?",
-"11",
-"M-Pesa: banking on a basic phone · 2007 · Kenya",
-"How can a simple product change a whole country?",
-"12",
-"Grameen Bank and small loans · 1983 · Bangladesh",
-"How can a bank grow by serving people others ignore?",
-"13",
-"The first cash machine · 1967 · London",
-"How did one machine change what customers expect?",
-"14",
-"DBS: a bank that acted like a tech company · 2010s · Singapore",
-"What does a bank have to change to become digital?",
-"15",
-"Nubank: a bank with no branches · 2013 · Brazil",
-"Why did customers leave big banks for an app?",
-"16",
-"The birth of modern Islamic banking · 1975 · Dubai",
-"How did a new idea of banking grow worldwide?"
-],
-"chrome": []
-},
-{
-"n": 24,
+"n": 15,
 "id": "g3types",
 "kind": "scene",
 "title": "Pick the chart for the job.",
@@ -735,7 +435,7 @@
 "chrome": []
 },
 {
-"n": 25,
+"n": 16,
 "id": "g3charts",
 "kind": "scene",
 "title": "Same data. One clear chart.",
@@ -749,7 +449,7 @@
 "chrome": []
 },
 {
-"n": 26,
+"n": 17,
 "id": "g3pp",
 "kind": "player",
 "title": "Demo 2.3 · playback",
@@ -841,7 +541,7 @@
 ]
 },
 {
-"n": 27,
+"n": 18,
 "id": "g3task",
 "kind": "task",
 "title": "Your turn 2.3",
@@ -849,20 +549,19 @@
 "kit": [
 "Task 2.3",
 "on your own",
-"Claude, then the tool you pick",
-"Lead with the lesson, not the history. Every number needs a source.",
+"Claude or Excel",
+"Find the point first. Then pick the chart.",
 "Spicy and Boss and Round 2 levels are on your lab page.",
-"Pick one story from the list below. Tell the trainer.",
-"In claude.ai, paste the storyline prompt with your story. Edit the titles yourself.",
-"Build 6 to 8 slides in any tool, with one chart that fits your point.",
-"Check every number in two public sources. Cut what you cannot check.",
-"Storyline prompt",
-"Build a storyline for a 2.5-minute talk on [story title]: 6 to 8 slide titles, each a full sentence with one finding. My audience is bank colleagues. They want the lesson for a bank today. Use well-known public facts. Name a source for every number and date. Mark anything unsure with CHECK. Slide 1 is the lesson. Then what happened, why, one number for a chart, and what our bank should do.",
-"Which chart?",
-"I want to show: [paste]. Which chart fits best: bar, line, pie, stacked bar, scatter, table or one big number? Say why in one line.",
+"liwan-branch-kpis-2026.xlsx",
+"Download liwan-branch-kpis-2026.xlsx. Read the numbers first: what is the one point?",
+"Pick the chart type for that point: bar, line, pie, stacked bar, scatter or one big number.",
+"Paste the chart prompt in Claude, or build the chart in Excel.",
+"Check four numbers against the file. Write a title that states the point.",
+"Chart prompt",
+"Make one chart that shows how Salmiya deposits moved from June to September 2026 compared with the other five branches. Senior managers will look at it for about 10 seconds. They must see the drop at once. Use the attached file liwan-branch-kpis-2026.xlsx. Use code to read it, and show me the numbers you used. Salmiya in one strong color and the other branches in gray. The title is a full sentence that states the finding.",
 "Tool slow, or a free account at its limit? Continue from the backup.",
-"Your turn: final project: tell a famous banking story.",
-"Block 3 · Your final project"
+"Your turn: know your data, then chart it.",
+"Block 3 · Know your data and chart it"
 ],
 "chrome": [
 "Your turn",
@@ -888,18 +587,19 @@
 "B4",
 "B5",
 "B6",
+"B7",
 "Show"
 ]
 },
 {
-"n": 28,
+"n": 19,
 "id": "c1story",
 "kind": "story",
 "title": "Block 4 · Know your audience",
 "topic": "c1",
 "kit": [
 "Block 4 · Know your audience",
-"Tuesday, 10:35",
+"Tuesday, 10:15",
 "Bader presents the same deck to the board, then to his own team. The board asks about risk. The team asks who does what. The deck answered neither.",
 "One deck, two rooms.",
 "Shape a deck for its audience and test it with hard questions.",
@@ -911,7 +611,7 @@
 ]
 },
 {
-"n": 29,
+"n": 20,
 "id": "c1an",
 "kind": "scene",
 "title": "A tailor, not a shop rack.",
@@ -926,7 +626,7 @@
 "chrome": []
 },
 {
-"n": 30,
+"n": 21,
 "id": "c1map",
 "kind": "cards",
 "title": "Four rooms, four questions.",
@@ -955,7 +655,7 @@
 "chrome": []
 },
 {
-"n": 31,
+"n": 22,
 "id": "c1pp",
 "kind": "player",
 "title": "Demo 2.4 · playback",
@@ -1037,7 +737,7 @@
 ]
 },
 {
-"n": 32,
+"n": 23,
 "id": "c1task",
 "kind": "task",
 "title": "Your turn 2.4",
@@ -1083,18 +783,19 @@
 "B4",
 "B5",
 "B6",
+"B7",
 "Show"
 ]
 },
 {
-"n": 33,
+"n": 24,
 "id": "c2story",
 "kind": "story",
 "title": "Block 5 · Openings and closes",
 "topic": "c2",
 "kit": [
 "Block 5 · Openings and closes",
-"Tuesday, 11:00",
+"Tuesday, 10:45",
 "A second meeting starts. The presenter says: “Good morning, today I will present our Q3 results.” Three people open their email.",
 "The first 20 seconds decide if they listen.",
 "Open with a hook and close with one clear ask.",
@@ -1106,7 +807,7 @@
 ]
 },
 {
-"n": 34,
+"n": 25,
 "id": "c2curve",
 "kind": "scene",
 "title": "The middle fades.",
@@ -1121,7 +822,7 @@
 "chrome": []
 },
 {
-"n": 35,
+"n": 26,
 "id": "c2pp",
 "kind": "player",
 "title": "Demo 2.5 · playback",
@@ -1192,7 +893,7 @@
 ]
 },
 {
-"n": 36,
+"n": 27,
 "id": "c2task",
 "kind": "task",
 "title": "Your turn 2.5",
@@ -1239,11 +940,12 @@
 "B4",
 "B5",
 "B6",
+"B7",
 "Show"
 ]
 },
 {
-"n": 37,
+"n": 28,
 "id": "c2close",
 "kind": "rule",
 "title": "End with an action and a date.",
@@ -1256,14 +958,14 @@
 "chrome": []
 },
 {
-"n": 38,
+"n": 29,
 "id": "g6story",
 "kind": "story",
 "title": "Block 6 · Safe AI use in a bank",
 "topic": "g6",
 "kit": [
 "Block 6 · Safe AI use in a bank",
-"Tuesday, 11:20",
+"Tuesday, 11:10",
 "Bader wants a slide on a customer complaint. He copies the memo, with two customer names and an account number, into a free AI account. Then he stops.",
 "The slide might be good. The decision is wrong.",
 "Sort any material into green, amber or red before you use AI.",
@@ -1275,7 +977,7 @@
 ]
 },
 {
-"n": 39,
+"n": 30,
 "id": "g6an",
 "kind": "scene",
 "title": "The front counter and the back office.",
@@ -1290,7 +992,7 @@
 "chrome": []
 },
 {
-"n": 40,
+"n": 31,
 "id": "g6cards",
 "kind": "cards",
 "title": "Green, amber, red: sort before you type.",
@@ -1315,7 +1017,7 @@
 "chrome": []
 },
 {
-"n": 41,
+"n": 32,
 "id": "g6sort",
 "kind": "sort",
 "title": "Green, amber or red? Tap a card.",
@@ -1340,7 +1042,7 @@
 ]
 },
 {
-"n": 42,
+"n": 33,
 "id": "g6task",
 "kind": "task",
 "title": "Your turn 2.6",
@@ -1380,11 +1082,12 @@
 "B4",
 "B5",
 "B6",
+"B7",
 "Show"
 ]
 },
 {
-"n": 43,
+"n": 34,
 "id": "g6deb",
 "kind": "table",
 "title": "Seven items. All gone.",
@@ -1413,64 +1116,165 @@
 "chrome": []
 },
 {
-"n": 44,
-"id": "c5voice",
-"kind": "cards",
-"title": "Three tools you always carry.",
-"topic": "c5",
+"n": 35,
+"id": "g7rule",
+"kind": "rule",
+"title": "A real bank. A real lesson.",
+"topic": "g7",
 "kit": [
-"Pair rehearsal · your voice",
-"Three tools you always carry.",
-"Your voice is part of the slide.",
-"Pace",
-"Slow down",
-"Nerves make you fast. Slow is confident.",
-"Julian Treasure",
-"Pause",
-"Stop before the number",
-"Silence makes the next line land.",
-"Two seconds",
-"Pitch",
-"Go down at the end",
-"A falling end sounds sure. A rising end sounds like a question.",
-"Say your ask"
+"Block 7 · Your final project",
+"A real bank. A real lesson.",
+"Pick one of 16 famous banking stories from around the world. Build a short talk: the lesson first, one chart, and what a bank should do today."
 ],
 "chrome": []
 },
 {
-"n": 45,
-"id": "c5reh",
-"kind": "timer",
-"title": "Two minutes each. One piece of feedback.",
-"topic": "c5",
+"n": 36,
+"id": "g7st0",
+"kind": "table",
+"title": "Pick a story. Find the lesson.",
+"topic": "g7",
 "kit": [
-"Pair rehearsal",
-"Two minutes each. One piece of feedback.",
-"Present your opening, one slide and your close to a partner. They give one thing that worked or one thing to change. Then swap."
+"Block 7 · the stories, 1 to 8",
+"Pick a story. Find the lesson.",
+"Lesson first. Then prove it.",
+"#",
+"Story",
+"The question to answer",
+"1",
+"The bank run that went viral: Silicon Valley Bank · 2023 · United States",
+"Why can a bank fail in 48 hours today?",
+"2",
+"The night Lehman Brothers fell · 2008 · United States",
+"What should a bank learn about risk and debt?",
+"3",
+"The queue outside Northern Rock · 2007 · United Kingdom",
+"What makes customers lose trust, and how fast?",
+"4",
+"One trader sinks a bank: Barings · 1995 · Singapore and London",
+"Why do controls and checks matter more than stars?",
+"5",
+"Credit Suisse: the weekend rescue · 2023 · Switzerland",
+"How do many small problems add up to one big loss of trust?",
+"6",
+"Fake accounts at Wells Fargo · 2016 · United States",
+"What happens when targets matter more than customers?",
+"7",
+"The cyber heist at Bangladesh Bank · 2016 · Bangladesh and the US",
+"How should a bank protect its payment systems?",
+"8",
+"The USD 6 billion London Whale · 2012 · United Kingdom and US",
+"How do you report a risk before it grows?"
+],
+"chrome": []
+},
+{
+"n": 37,
+"id": "g7st8",
+"kind": "table",
+"title": "More stories. Same method.",
+"topic": "g7",
+"kit": [
+"Block 7 · the stories, 9 to 16",
+"More stories. Same method.",
+"Lesson first. Then prove it.",
+"#",
+"Story",
+"The question to answer",
+"9",
+"Iceland: three banks in one week · 2008 · Iceland",
+"What happens when banks grow much bigger than their country?",
+"10",
+"Wirecard: the missing billions · 2020 · Germany",
+"Why must every number be checked against its source?",
+"11",
+"M-Pesa: banking on a basic phone · 2007 · Kenya",
+"How can a simple product change a whole country?",
+"12",
+"Grameen Bank and small loans · 1983 · Bangladesh",
+"How can a bank grow by serving people others ignore?",
+"13",
+"The first cash machine · 1967 · London",
+"How did one machine change what customers expect?",
+"14",
+"DBS: a bank that acted like a tech company · 2010s · Singapore",
+"What does a bank have to change to become digital?",
+"15",
+"Nubank: a bank with no branches · 2013 · Brazil",
+"Why did customers leave big banks for an app?",
+"16",
+"The birth of modern Islamic banking · 1975 · Dubai",
+"How did a new idea of banking grow worldwide?"
+],
+"chrome": []
+},
+{
+"n": 38,
+"id": "g7task",
+"kind": "task",
+"title": "Your turn 2.7",
+"topic": "g7",
+"kit": [
+"Task 2.7",
+"on your own",
+"The tool you pick: PowerPoint, Gamma or Claude",
+"Lead with the lesson, not the history. Every number needs a source.",
+"Spicy and Boss and Round 2 levels are on your lab page.",
+"Pick one story from the list below. Tell the trainer.",
+"In claude.ai, paste the storyline prompt with your story. Edit the titles yourself.",
+"Build 6 to 8 slides in the tool you pick, with one chart that fits your point.",
+"Check every number in two public sources. Cut what you cannot check.",
+"Storyline prompt",
+"Build a storyline for a 2.5-minute talk on [story title]: 6 to 8 slide titles, each a full sentence with one finding. My audience is bank colleagues. They want the lesson for a bank today. Use well-known public facts. Name a source for every number and date. Mark anything unsure with CHECK. Slide 1 is the lesson. Then what happened, why, one number for a chart, and what our bank should do.",
+"Which chart?",
+"I want to show: [paste]. Which chart fits best: bar, line, pie, stacked bar, scatter, table or one big number? Say why in one line.",
+"Tool slow, or a free account at its limit? Continue from the backup.",
+"Your turn: final project: tell a famous banking story.",
+"Block 7 · Your final project"
 ],
 "chrome": [
+"Your turn",
+"Finished early?",
+"What to look for",
+"Weak prompt",
+"Your rewrite",
+"points",
 "+1 min",
 "Reset",
 "Your time",
 "min",
-"Time"
+"Time",
+"Copy",
+"copy, paste, then check",
+"is on your",
+"lab",
+"If the tool is slow, continue from the backup on the screen.",
+"Where we are",
+"B1",
+"B2",
+"B3",
+"B4",
+"B5",
+"B6",
+"B7",
+"Show"
 ]
 },
 {
-"n": 46,
+"n": 39,
 "id": "c5rule",
 "kind": "rule",
 "title": "Your deck. Your room.",
 "topic": "c5",
 "kit": [
-"Final showcase · 12:10",
+"Final showcase · 12:45",
 "Your deck. Your room.",
 "One presenter per story, picked by the trainer. Two and a half minutes each. Open with the lesson. Close with what a bank should do."
 ],
 "chrome": []
 },
 {
-"n": 47,
+"n": 40,
 "id": "c5rules",
 "kind": "table",
 "title": "Sixteen stories. One presenter each.",
@@ -1493,7 +1297,7 @@
 "chrome": []
 },
 {
-"n": 48,
+"n": 41,
 "id": "c5ready",
 "kind": "list",
 "title": "Four checks in your seat.",
@@ -1510,7 +1314,7 @@
 "chrome": []
 },
 {
-"n": 49,
+"n": 42,
 "id": "c5talk",
 "kind": "timer",
 "title": "Two and a half minutes. Make them act.",
@@ -1529,7 +1333,7 @@
 ]
 },
 {
-"n": 50,
+"n": 43,
 "id": "c5vote",
 "kind": "cards",
 "title": "Three awards. Your votes decide.",
@@ -1554,7 +1358,7 @@
 "chrome": []
 },
 {
-"n": 51,
+"n": 44,
 "id": "c6map",
 "kind": "map",
 "title": "MAP test · after",
@@ -1562,8 +1366,8 @@
 "kit": [
 "Post-MAP test",
 "Final satisfaction survey",
-"Day 2 · Thu 17 Dec · 13:25",
 "Day 2 · Thu 17 Dec · 13:40",
+"Day 2 · Thu 17 Dec · 13:50",
 "14 questions, the same as on Day 1. Not graded. Phone only: no notes, no search, no AI. Then scan the second code for the final survey.",
 "after"
 ],
@@ -1581,7 +1385,7 @@
 ]
 },
 {
-"n": 52,
+"n": 45,
 "id": "c6flow",
 "kind": "list",
 "title": "My AI deck workflow in 5 steps.",
@@ -1599,7 +1403,7 @@
 "chrome": []
 },
 {
-"n": 53,
+"n": 46,
 "id": "c6awards",
 "kind": "rule",
 "title": "Clearest story, best visual, strongest close.",
@@ -1612,7 +1416,7 @@
 "chrome": []
 },
 {
-"n": 54,
+"n": 47,
 "id": "c6take",
 "kind": "cards",
 "title": "Three pages to keep.",
@@ -1637,7 +1441,7 @@
 "chrome": []
 },
 {
-"n": 55,
+"n": 48,
 "id": "w2",
 "kind": "wrap",
 "title": "Wrap-up",
@@ -1662,7 +1466,7 @@
 ]
 },
 {
-"n": 56,
+"n": 49,
 "id": "close2",
 "kind": "close",
 "title": "Close",
