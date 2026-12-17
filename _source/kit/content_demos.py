@@ -20,7 +20,7 @@ ALL_FILES = [FILE_REPORT, FILE_DRAFT, FILE_MEMO, FILE_BAD, FILE_BRIEF, FILE_KPI,
 BLOCK = {1: (1, "Opener"), 2: (1, "Block 1 · The 15-minute deck"), 3: (1, "Block 2 · The science of slides"),
          4: (1, "Block 3 · Story before slides"), 5: (1, "Block 4 · Tool face-off"),
          6: (1, "Block 5 · Build sprint"), 7: (1, "Block 6 · Safe AI use in a bank"),
-         12: (2, "Block 1 · Meet Gamma and Claude"), 13: (2, "Block 2 · Story before slides"), 14: (2, "Block 3 · Build deck v1"),
+         12: (2, "Block 1 · Meet Gamma and Claude"), 13: (2, "Block 2 · Story before slides"), 14: (2, "Block 3 · Your final project"),
          8: (2, "Block 4 · Know your audience"), 9: (2, "Block 5 · Openings and closes"), 15: (2, "Block 6 · Safe AI use in a bank")}
 
 DEMOS = {}
@@ -430,7 +430,31 @@ day2_copy("t15", "u15", "2.2", 13, tool="Claude", minutes=20,
         "Edit the titles yourself until they tell the story with no slides.", "Swap with a partner: they read only your titles and retell your story."])
 # Block 3 · Build deck v1
 day2_copy("d17", "e17", "2.3", 14)
-day2_copy("t17", "u17", "2.3", 14, tool="The tool you pick: PowerPoint with Copilot, Gamma or Claude", minutes=25)
+day2_copy("t17", "u17", "2.3", 14, tool="Claude, then the tool you pick", minutes=30)
+# Final project (Aya, 2026-12-17): Task 2.3 builds a short talk on a real, famous banking story. Aya picks one presenter per story for the showcase.
+import stories as _ST
+FINAL_P = [["Goal", "Build a storyline for a 2.5-minute talk on [story title]: 6 to 8 slide titles, each a full sentence with one finding."],
+           ["Context", "My audience is bank colleagues. They want the lesson for a bank today."],
+           ["Source", "Use well-known public facts. Name a source for every number and date. Mark anything unsure with CHECK."],
+           ["Expectations", "Slide 1 is the lesson. Then what happened, why, one number for a chart, and what our bank should do."]]
+DEMOS["u17"].update(title="Final project: tell a famous banking story", files=[],
+ setup=["Pick one story from the list below. Tell the trainer.", "In claude.ai, paste the storyline prompt with your story. Edit the titles yourself.",
+        "Build 6 to 8 slides in any tool, with one chart that fits your point.", "Check every number in two public sources. Cut what you cannot check."],
+ prompts=[("Storyline prompt", joined(FINAL_P)),
+          ("Which chart?", "I want to show: [paste]. Which chart fits best: bar, line, pie, stacked bar, scatter, table or one big number? Say why in one line.")],
+ stretch_prompts=[(f"The {_ST.N} stories", "\n".join(f"{i}. {t} ({w}). {q}" for i, (t, w, _x, q, _k) in enumerate(_ST.STORIES, 1)))],
+ levels=[("Spicy", "Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself."),
+         ("Boss", "Add one slide: what this story means for a bank in the Gulf today, with one action and a date.")],
+ expected="A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources.",
+ say="Real stories, real numbers. AI will mix up dates and amounts, so you check everything.",
+ point="A real story makes the lesson stick. Check every fact.",
+ backup=[("h", "The stories and the facts to check"), tbl(["#", "Story", "When and where", "Facts to check"], [(str(i), t, w, k) for i, (t, w, _x, _q, k) in enumerate(_ST.STORIES, 1)])],
+ answer=[("h", "Coach checklist"), ("ul", ["Slide 1 states the lesson for a bank today, not the date or the name.", "Every number and date appears in two public sources.", "One chart, and the chart type fits the point.", "The last slide says what a bank should do."]),
+         ("h", "The facts to check"), tbl(["#", "Story", "When and where", "Facts to check"], [(str(i), t, w, k) for i, (t, w, _x, _q, k) in enumerate(_ST.STORIES, 1)]),
+         ("h", "Spicy and Boss levels"), ("ul", ["Spicy: at least three numbers match two sources. Any number the tool could not source is cut.", "Boss: the action fits a bank in Kuwait, has an owner and a date, and links back to the story's lesson."])],
+ deliverable="Your final project deck: 6 to 8 slides on one banking story, ready to present.",
+ fallback="Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead.",
+ hint="Lead with the lesson, not the history. Every number needs a source.")
 # Block 6 · Safe AI use
 day2_copy("d13", "e13", "2.6", 15)
 day2_copy("t13", "u13", "2.6", 15)
@@ -438,7 +462,7 @@ day2_copy("t13", "u13", "2.6", 15)
 for _k in ("d21", "t21", "d22", "t22"):
     DEMOS[_k] = renum(DEMOS[_k], DAY2_OLD)
 DEMOS["d21"].update(skill="2.4", card="Demo 2.4"); DEMOS["t21"].update(skill="2.4", card="Task 2.4", minutes=15)
-DEMOS["t21"]["setup"] = [x.replace("Swap roles after 8 minutes.", "Swap roles after 6 minutes.") for x in DEMOS["t21"]["setup"]]
+DEMOS["t21"]["setup"] = [x.replace("Swap roles after 8 minutes.", "Swap roles after 6 minutes.").replace("your deck v1", "your final project deck") for x in DEMOS["t21"]["setup"]]
 DEMOS["d22"].update(skill="2.5", card="Demo 2.5"); DEMOS["t22"].update(skill="2.5", card="Task 2.5", minutes=10)
 # Cut from Day 2: TED bingo, the trios and the cold brief (the wallet memo stays as a Day 2 extra exercise)
 COLD_BRIEF = DEMOS.pop("t24")

@@ -264,3 +264,57 @@ UCURVE = f'''<svg viewBox="0 0 640 330" role="img" aria-label="A U-shaped curve:
 <g class="pk-pop" {_d(1.4)}><text x="335" y="226" text-anchor="middle" class="pk-m" style="font-size:14px">the middle fades</text></g>
 <g class="pk-pop" {_d(2.4)}><circle cx="574" cy="72" r="8" class="pk-hot"/><text x="558" y="66" text-anchor="end" class="pk-t" style="font:700 17px var(--cd-font-sans)">End: your ask and a date</text></g>
 </svg>'''
+
+# ------------------------------------------------------------------ 10 · chart chooser (Aya, 2026-12-17): which chart for which job
+def _chart_types():
+    tiles = [("Bar", "Compare a few items:", "branches, products, banks."),
+             ("Line", "Show change over time:", "months, quarters, years."),
+             ("Pie or donut", "Parts of one total.", "Use 2 to 4 parts only."),
+             ("Stacked bar", "The mix inside each group:", "for example, deposit types."),
+             ("Scatter", "Do two numbers move", "together? Each dot is one item."),
+             ("Waterfall", "How a start number", "became the end number."),
+             ("One big number", "One fact the room", "must remember."),
+             ("Table", "When people must look", "up exact values.")]
+    W, H, cw, ch = 1240, 470, 290, 220
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Eight chart types and when to use each one">']
+    for i, (name, l1, l2) in enumerate(tiles):
+        x, y = 12 + (i % 4) * (cw + 20), 8 + (i // 4) * (ch + 18)
+        d = f"{0.1 + i * 0.12:.2f}s"
+        out.append(f'<g class="pk-in" style="--d:{d}"><rect x="{x}" y="{y}" width="{cw}" height="{ch}" rx="14" fill="rgba(255,255,255,.05)" stroke="rgba(255,255,255,.18)"/>')
+        gx, gy = x + 24, y + 18          # chart box 242 x 100
+        g = []
+        if i == 0:
+            for k, hgt in enumerate([60, 74, 30, 66, 52]):
+                g.append(f'<rect x="{gx + k * 48}" y="{gy + 100 - hgt}" width="34" height="{hgt}" rx="3" class="{"pk-hot" if k == 2 else ""}" fill="rgba(255,255,255,.32)"/>')
+        elif i == 1:
+            g.append(f'<polyline class="pk-sh" points="{gx},{gy + 80} {gx + 50},{gy + 70} {gx + 100},{gy + 74} {gx + 150},{gy + 46} {gx + 200},{gy + 30} {gx + 240},{gy + 10}"/>')
+            g.append(f'<line class="pk-sd" x1="{gx}" y1="{gy + 100}" x2="{gx + 242}" y2="{gy + 100}"/>')
+        elif i == 2:
+            cx, cy, r = gx + 121, gy + 50, 46
+            g.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="rgba(255,255,255,.32)" stroke-width="26"/>')
+            g.append(f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="var(--cd-accent-soft)" stroke-width="26" stroke-dasharray="{0.3 * 2 * 3.1416 * r:.1f} 999" transform="rotate(-90 {cx} {cy})"/>')
+        elif i == 3:
+            for k, (a, b) in enumerate([(40, 40), (55, 30), (30, 55), (45, 35)]):
+                bx = gx + 10 + k * 58
+                g.append(f'<rect x="{bx}" y="{gy + 100 - a - b}" width="36" height="{b}" fill="var(--cd-accent-soft)"/><rect x="{bx}" y="{gy + 100 - a}" width="36" height="{a}" fill="rgba(255,255,255,.32)"/>')
+        elif i == 4:
+            for px, py in [(10, 88), (40, 76), (62, 80), (90, 60), (118, 58), (140, 44), (170, 40), (196, 22), (226, 14), (80, 70), (156, 30)]:
+                g.append(f'<circle cx="{gx + px}" cy="{gy + py}" r="5" class="pk-hot"/>')
+            g.append(f'<line class="pk-sd" x1="{gx}" y1="{gy + 100}" x2="{gx + 242}" y2="{gy + 100}"/>')
+        elif i == 5:
+            steps = [(0, 30, 70, "rgba(255,255,255,.32)"), (48, 30, 18, "#7FE0A8"), (96, 48, 22, "#7FE0A8"), (144, 50, 20, "#FF8A8A"), (192, 50, 50, "var(--cd-accent-soft)")]
+            for sx, top, hgt, col in steps:
+                g.append(f'<rect x="{gx + sx}" y="{gy + top}" width="38" height="{hgt}" rx="3" fill="{col}"/>')
+        elif i == 6:
+            g.append(f'<text x="{gx + 121}" y="{gy + 76}" text-anchor="middle" class="pk-t" style="font-size:64px;font-weight:800;fill:var(--cd-accent-soft)">12%</text>')
+        else:
+            for r_ in range(4):
+                for c_ in range(3):
+                    g.append(f'<rect x="{gx + c_ * 82}" y="{gy + r_ * 25}" width="76" height="20" rx="3" fill="{"rgba(255,255,255,.28)" if r_ == 0 else "rgba(255,255,255,.12)"}"/>')
+        out += g
+        out.append(f'<text x="{x + 24}" y="{y + 152}" class="pk-t" style="font-size:24px;font-weight:800">{name}</text>')
+        out.append(f'<text x="{x + 24}" y="{y + 180}" class="pk-t" style="font-size:17px;opacity:.85">{l1}</text>')
+        out.append(f'<text x="{x + 24}" y="{y + 202}" class="pk-t" style="font-size:17px;opacity:.85">{l2}</text></g>')
+    out.append('</svg>')
+    return "".join(out)
+CHART_TYPES = _chart_types()

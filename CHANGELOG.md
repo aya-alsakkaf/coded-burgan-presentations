@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 (morning)
+- Final project: 16 famous real banking stories from around the world (SVB, Lehman, Northern Rock, Barings, Credit Suisse, Wells Fargo, Bangladesh Bank, London Whale, Iceland, Wirecard, M-Pesa, Grameen, the first cash machine, DBS, Nubank, Dubai Islamic Bank). Task 2.3 is now "Final project: tell a famous banking story", 30 minutes. Showcase: one presenter per story.
+- New chart chooser slide: bar, line, pie, stacked bar, scatter, waterfall, one big number, table, and when to use each.
+- Class size is 28.
+
 ## 2026-12-16 (evening)
 - Day 2 rebuilt after Day 1 ran late. It opens with a login check (Gamma account, Claude sign-in), then Meet Gamma and Claude (the 90-second Gamma deck and mistake hunt, the vague and briefed ask in Claude, Task 2.1: one brief in Gamma and Claude, 10 minutes each, scored against PowerPoint), Story before slides (Task 2.2, storyline in Claude), Build deck v1 (Task 2.3), Know your audience (Task 2.4, CFO hot seat, 15 minutes), Openings and closes (Task 2.5, 10 minutes), Safe AI use (Task 2.6), a 10-minute pair rehearsal and the showcase at 2.5 minutes each plus 1 minute of feedback.
 - Cut from Day 2: TED bingo, the practice trios, the cold brief (kept as Day 2 extra exercise 8) and the Hasson clip. Round 2 and the extra exercises stay on the lab pages. Day 1 pages stay as delivered.

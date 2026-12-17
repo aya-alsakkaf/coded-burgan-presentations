@@ -282,17 +282,60 @@
 "flat": "3 min. · Do: Ask two people to read their best title. · Expect: Titles with a number and a verb. · If the room is silent: Read a strong title from the Liwan storyline."
 },
 {
-"say": "Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.",
-"do": "Show the Salmiya bar in red next to five gray bars.",
+"say": "A real story makes a lesson stick. Your job is to find the lesson for a bank today.",
+"do": "Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts.",
 "expect": null,
 "silent": null,
 "fallback": null,
-"more": [],
+"more": [
+"28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story."
+],
 "time": "10:00-10:35",
 "t": "g3",
 "k": "rule",
-"h": "One chart, one message.",
-"flat": "10:00-10:35. · Do: Show the Salmiya bar in red next to five gray bars. · Say: “Cole Knaflic's rule from Storytelling with Data: if they need to search, the chart failed.”"
+"h": "A real bank. A real lesson.",
+"flat": "10:00-10:35. · Do: Say: these are real, public stories, so every number must be checked in two sources. AI mixes up dates and amounts. · 28 people, 16 stories: two people may share a story. At the showcase, pick one presenter per story. · Say: “A real story makes a lesson stick. Your job is to find the lesson for a bank today.”"
+},
+{
+"say": null,
+"do": "Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.",
+"expect": "The crisis stories go first. Push a few people to the innovation stories.",
+"silent": "Assign stories by table if nobody picks.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "g3",
+"k": "table",
+"h": "Pick a story. Find the lesson.",
+"flat": "Do: Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board. · Expect: The crisis stories go first. Push a few people to the innovation stories. · If the room is silent: Assign stories by table if nobody picks."
+},
+{
+"say": null,
+"do": "Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board.",
+"expect": "The crisis stories go first. Push a few people to the innovation stories.",
+"silent": "Assign stories by table if nobody picks.",
+"fallback": null,
+"more": [],
+"time": null,
+"t": "g3",
+"k": "table",
+"h": "More stories. Same method.",
+"flat": "Do: Read the titles fast. Ask people to call out their pick. Write the names next to the stories on the board. · Expect: The crisis stories go first. Push a few people to the innovation stories. · If the room is silent: Assign stories by table if nobody picks."
+},
+{
+"say": null,
+"do": "Walk through the eight tiles. For each, give one bank example.",
+"expect": "People default to pie charts. Ask: is it parts of one total, with 4 parts or fewer?",
+"silent": "Ask: which chart for SVB's deposits leaving in one day? (A line or one big number.)",
+"fallback": null,
+"more": [
+"Bar: deposits by branch. Line: deposits month by month. Pie: share of three products, never ten. Stacked bar: the deposit mix in each branch. Scatter: branch size against new accounts. Waterfall: how profit moved from last year to this year. Big number: 12%. Table: the exact rates."
+],
+"time": "4 min",
+"t": "g3",
+"k": "scene",
+"h": "Pick the chart for the job.",
+"flat": "4 min. · Do: Walk through the eight tiles. For each, give one bank example. · Expect: People default to pie charts. Ask: is it parts of one total, with 4 parts or fewer? · Bar: deposits by branch. Line: deposits month by month. Pie: share of three products, never ten. Stacked bar: the deposit mix in each branch. Scatter: branch size against new accounts. Waterfall: how profit moved from last year to this year. Big number: 12%. Table: the exact rates. · If the room is silent: Ask: which chart for SVB's deposits leaving in one day? (A line or one big number.)"
 },
 {
 "say": null,
@@ -312,7 +355,7 @@
 "do": "Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud.",
 "expect": "A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence.",
 "silent": null,
-"fallback": "Show the backup table and draw the chart in PowerPoint live.",
+"fallback": "If you run late, skip this playback and go straight to the task.",
 "more": [
 "This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words."
 ],
@@ -320,36 +363,23 @@
 "t": "g3",
 "k": "player",
 "h": "Prompt playback, Demo 2.3: One chart, one message",
-"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: Show the backup table and draw the chart in PowerPoint live. · Say: “The chart has one job: make the room see the drop in 10 seconds.”"
+"flat": "3 to 4 min. · Do: Press → once per part and ask the room what each part adds. After Send, point to the table first, then the bullets. Read the decision line aloud. · Expect: A highlighted chart where only Salmiya drops between June and September and the five other branches rise; the heading states the drop as a sentence. · This is the ideal run. Then run the same prompt live from the prompt sheet; the live answer may use other words. · Fallback: If you run late, skip this playback and go straight to the task. · Say: “The chart has one job: make the room see the drop in 10 seconds.”"
 },
 {
-"say": null,
-"do": "Leave this on screen while people start.",
-"expect": "People keep the list open in a second tab.",
-"silent": "Ask: which line will you fail first?",
-"fallback": null,
-"more": [],
-"time": null,
-"t": "g3",
-"k": "list",
-"h": "Before you call it version 1.",
-"flat": "Do: Leave this on screen while people start. · Expect: People keep the list open in a second tab. · If the room is silent: Ask: which line will you fail first?"
-},
-{
-"say": "This is version 1. Tomorrow it meets an audience.",
+"say": "Real stories, real numbers. AI will mix up dates and amounts, so you check everything.",
 "do": "Start the timer. Walk the room. Ask each pair what they found so far.",
-"expect": "Deck v1: 8 to 10 slides, full-sentence titles, one data slide with a highlighted chart, every number traceable to the source.",
+"expect": "A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources.",
 "silent": null,
-"fallback": "Anyone far behind starts from liwan-storyline-sample.docx and builds 5 slides.",
+"fallback": "Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead.",
 "more": [
-"Give the hint at about 8 min.",
-"Fast finishers: Spicy: Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. · Boss: Add a 3-slide appendix that answers the 3 hardest questions Noura could ask. · Round 2: One slide the CEO can read alone: a new goal on the same skill. The steps are in the Round 2 box below."
+"Give the hint at about 10 min.",
+"Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below."
 ],
-"time": "25 min work, then share",
+"time": "30 min work, then share",
 "t": "g3",
 "k": "task",
-"h": "Your turn 2.3: Build deck v1 (25 min, on your own)",
-"flat": "25 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: Deck v1: 8 to 10 slides, full-sentence titles, one data slide with a highlighted chart, every number traceable to the source. · Give the hint at about 8 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with the line in the source behind it. Then check its check against the file. · Boss: Add a 3-slide appendix that answers the 3 hardest questions Noura could ask. · Round 2: One slide the CEO can read alone: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone far behind starts from liwan-storyline-sample.docx and builds 5 slides. · Say: “This is version 1. Tomorrow it meets an audience.”"
+"h": "Your turn 2.3: Final project: tell a famous banking story (30 min, on your own)",
+"flat": "30 min work, then share. · Do: Start the timer. Walk the room. Ask each pair what they found so far. · Expect: A 6 to 8 slide deck on one real banking story: slide 1 states the lesson, one chart with one point, a last slide with an action for a bank today, every number checked in two sources. · Give the hint at about 10 min. · Fast finishers: Spicy: Ask the tool to list every number in your deck with its source. Open two sources and check three of the numbers yourself. · Boss: Add one slide: what this story means for a bank in the Gulf today, with one action and a date. · Round 2: Your story in 60 seconds: a new goal on the same skill. The steps are in the Round 2 box below. · Fallback: Anyone who cannot reach the internet builds the Liwan deck v1 from liwan-storyline-sample.docx instead. · Say: “Real stories, real numbers. AI will mix up dates and amounts, so you check everything.”"
 },
 {
 "say": null,
@@ -591,7 +621,7 @@
 },
 {
 "say": "Stand up. It changes your voice.",
-"do": "Pairs stand up. Call the swap at 5 minutes.",
+"do": "Pairs stand up and rehearse their story. Call the swap at 5 minutes.",
 "expect": "People cut text and slow down after one run.",
 "silent": null,
 "fallback": null,
@@ -600,11 +630,11 @@
 "t": "c5",
 "k": "timer",
 "h": "Two minutes each. One piece of feedback.",
-"flat": "10 min. · Do: Pairs stand up. Call the swap at 5 minutes. · Expect: People cut text and slow down after one run. · Say: “Stand up. It changes your voice.”"
+"flat": "10 min. · Do: Pairs stand up and rehearse their story. Call the swap at 5 minutes. · Expect: People cut text and slow down after one run. · Say: “Stand up. It changes your voice.”"
 },
 {
 "say": "This is what the two days were for.",
-"do": "Announce the order. The first three presenters stand by the screen.",
+"do": "Pick one presenter per story. The first three stand by the screen.",
 "expect": null,
 "silent": null,
 "fallback": null,
@@ -613,7 +643,7 @@
 "t": "c5",
 "k": "rule",
 "h": "Your deck. Your room.",
-"flat": "12:10-13:25. · Do: Announce the order. The first three presenters stand by the screen. · Say: “This is what the two days were for.”"
+"flat": "12:10-13:25. · Do: Pick one presenter per story. The first three stand by the screen. · Say: “This is what the two days were for.”"
 },
 {
 "say": null,
@@ -625,7 +655,7 @@
 "time": null,
 "t": "c5",
 "k": "table",
-"h": "Twenty talks. Seventy-five minutes.",
+"h": "Sixteen stories. One presenter each.",
 "flat": "Do: Name the timekeeper. Show the timer slide. · Expect: Nervous laughter. · If the room is silent: Go first as a model if nobody volunteers."
 },
 {
@@ -648,13 +678,13 @@
 "silent": null,
 "fallback": "If a deck will not open, the presenter talks from the storyline.",
 "more": [
-"Twenty talks: about 70 minutes plus a 5-minute buffer."
+"Sixteen talks: about 56 minutes, so there is time for questions."
 ],
 "time": "3 min",
 "t": "c5",
 "k": "timer",
 "h": "Two and a half minutes. Make them act.",
-"flat": "3 min. · Do: Reset with R for each presenter. Call time at 2:30, when the timer shows 0:30 left. · Twenty talks: about 70 minutes plus a 5-minute buffer. · Fallback: If a deck will not open, the presenter talks from the storyline."
+"flat": "3 min. · Do: Reset with R for each presenter. Call time at 2:30, when the timer shows 0:30 left. · Sixteen talks: about 56 minutes, so there is time for questions. · Fallback: If a deck will not open, the presenter talks from the storyline."
 },
 {
 "say": null,
@@ -699,8 +729,8 @@
 "flat": "13:50-14:00. · Do: Read each step. Ask everyone to pick the one they will use first. · Expect: Storyline and Check. · If the room is silent: Pick yours aloud."
 },
 {
-"say": "Every one of you stood up and made a case.",
-"do": "Announce the three winners. Applause for all twenty.",
+"say": "Every one of you built a case. Some of you made it in front of the room.",
+"do": "Announce the three winners. Applause for everyone who built a story.",
 "expect": null,
 "silent": null,
 "fallback": null,
@@ -709,7 +739,7 @@
 "t": "c6",
 "k": "rule",
 "h": "Clearest story, best visual, strongest close.",
-"flat": "Do: Announce the three winners. Applause for all twenty. · Say: “Every one of you stood up and made a case.”"
+"flat": "Do: Announce the three winners. Applause for everyone who built a story. · Say: “Every one of you built a case. Some of you made it in front of the room.”"
 },
 {
 "say": null,
